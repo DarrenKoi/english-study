@@ -845,6 +845,7 @@
 - [exactly this, nothing more](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [exactly what is interesting](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [exactly where the symptom lands](daily/2026-09-12/new-expressions.md) — 2026-09-12
+- [Execution-Level Replayable Memory](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [exercise (a code path)](daily/2026-06-20/new-expressions.md) — 2026-06-20
 - [exist to prevent (X)](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [Existing drift elsewhere doesn't authorize a new instance.](daily/2026-08-23/new-expressions.md) — 2026-08-23
@@ -1335,6 +1336,7 @@
 - [kill switch](daily/2026-06-18/new-expressions.md) — 2026-06-18
 - [knobs with one sensible value](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [know about (a key that only the page adds)](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [Knowing When to STOP, RECOVER, and SEARCH](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [knowingly overrides (the coupling objection)](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [Known and intentional, do not report:](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [Known consequence, accepted](daily/2026-08-06/new-expressions.md) — 2026-08-06
@@ -1360,6 +1362,7 @@
 - [Lean already. Ship.](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [lean fully into your angle](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [lean on X for Y](daily/2026-10-10/new-expressions.md) — 2026-10-10
+- [learning ... from demonstrations](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [leave (points) on the table](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [leave (something) alone](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [leave it as is](daily/2026-09-12/new-expressions.md) — 2026-09-12
@@ -1389,6 +1392,7 @@
 - [line up with](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [link dead-ends in both directions](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [lives in the ledger, not in your memory](daily/2026-09-19/new-expressions.md) — 2026-09-19
+- [LLMs as Tuning Experts](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [load them in bulk, not one-by-one](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [load-bearing](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [load-bearing (vs a lean safety net)](daily/2026-06-17/new-expressions.md) — 2026-06-17
@@ -1502,6 +1506,7 @@
 - [Mystery solved](daily/2026-07-22/new-expressions.md) — 2026-07-22
 - [(N) lines lighter](daily/2026-10-26/new-expressions.md) — 2026-10-26
 - [nail down (the ordering)](daily/2026-07-09/new-expressions.md) — 2026-07-09
+- [naive comparison](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [Name the cheaper alternative concretely.](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [Name the simpler form that does the same job.](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [names the thing it removes](daily/2026-09-22/new-expressions.md) — 2026-09-22
@@ -1555,6 +1560,7 @@
 - [No restating the handoff.](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [No shared helper exists yet.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [no stray staged files](daily/2026-07-15/new-expressions.md) — 2026-07-15
+- [no visible change](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [nobody gets locked out](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [nobody was listening](daily/2026-08-04/new-expressions.md) — 2026-08-04
 - [noise next to the VLM/OCR calls](daily/2026-10-03/new-expressions.md) — 2026-10-03
@@ -1566,6 +1572,7 @@
 - [not a hard enforcement layer](daily/2026-09-16/new-expressions.md) — 2026-09-16
 - [not a secondary write-up of them](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [not a stylistic preference](daily/2026-08-24/new-expressions.md) — 2026-08-24
+- [Not at all confident … Extremely confident](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [not confirmed from the hunk whether …](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [Not hunting for correctness bugs — skip those.](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [Not in scope:](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -1579,6 +1586,7 @@
 - [not re-rendered after the final removal](daily/2026-11-19/new-expressions.md) — 2026-11-19
 - [(not requested explicitly)](daily/2026-11-28/new-expressions.md) — 2026-11-28
 - [not retroactive](daily/2026-09-03/new-expressions.md) — 2026-09-03
+- [not sure / unclear / cannot verify](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [not swap-safe](daily/2026-08-31/new-expressions.md) — 2026-08-31
 - [not truly ready until both pass](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [Not verified: real office data.](daily/2026-10-21/new-expressions.md) — 2026-10-21
@@ -1748,6 +1756,7 @@
 - [over-suppress](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [overfit / rank-deficient](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [override X where they conflict](daily/2026-07-19/new-expressions.md) — 2026-07-19
+- [Overseeing Agents Without Constant Oversight](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [overshoot](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [own the diff directly](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [own this signal](daily/2026-08-13/new-expressions.md) — 2026-08-13
@@ -1809,6 +1818,7 @@
 - [preach to the choir](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [predates the diff](daily/2026-08-11/new-expressions.md) — 2026-08-11
 - [predates the final zip-test fix](daily/2026-10-09/new-expressions.md) — 2026-10-09
+- [prefer a false negative over a false positive](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [Prefer no backend change.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [premature coupling](daily/2026-08-29/new-expressions.md) — 2026-08-29
 - [premised on a wrong model](daily/2026-08-13/new-expressions.md) — 2026-08-13
@@ -1825,6 +1835,7 @@
 - [promise a guarantee (that) X does not make](daily/2026-08-01/new-expressions.md) — 2026-08-01
 - [promote X to blocking](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [proof from outside your own work](daily/2026-10-20/new-expressions.md) — 2026-10-20
+- [proof of concept project for research](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [Provable by the next acquisition succeeding](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [prove a CV change in workflow_2 → port only the verified change into workflow_3](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [prove out (end to end)](daily/2026-07-21/new-expressions.md) — 2026-07-21
@@ -1907,6 +1918,7 @@
 - [reasoned from the spec, not observed](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [recommend, don't just offer](daily/2026-09-08/new-expressions.md) — 2026-09-08
 - [reconcile (the three)](daily/2026-10-26/new-expressions.md) — 2026-10-26
+- [record-and-replay](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [recorded as your decision](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [Red for the right reason.](daily/2026-08-25/new-expressions.md) — 2026-08-25
 - [red-capable](daily/2026-10-17/new-expressions.md) — 2026-10-17
@@ -1970,6 +1982,7 @@
 - [right after the cover](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [Right call given the data](daily/2026-06-24/new-expressions.md) — 2026-06-24
 - [right there and wrong here](daily/2026-07-31/new-expressions.md) — 2026-07-31
+- [Right Tools, Wrong Amount](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [right-size (task right-sizing)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [ripple through](daily/2026-07-21/new-expressions.md) — 2026-07-21
 - [rise above (Minor)](daily/2026-07-18/new-expressions.md) — 2026-07-18
@@ -2266,6 +2279,7 @@
 - [targeting sub-position](daily/2026-10-30/new-expressions.md) — 2026-10-30
 - [tautological (test)](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [teach a relationship the data does not have](daily/2026-08-06/new-expressions.md) — 2026-08-06
+- [Teaching AI Agents to Explore](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [tear down](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [Teardown as its own step.](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [tee up a concrete restart](daily/2026-08-10/new-expressions.md) — 2026-08-10
@@ -2866,6 +2880,8 @@
 - [wiring it into (HardwareView)](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [with a scroll-position fallback when unavailable](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [with consolidated scope](daily/2026-10-31/new-expressions.md) — 2026-10-31
+- [with Imperfect AI](daily/2026-11-29/new-expressions.md) — 2026-11-29
+- [with more than a thousand CAD parameters](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [with no backend change](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [with one sharpening](daily/2026-07-03/new-expressions.md) — 2026-07-03
 - [with room to spare](daily/2026-07-24/new-expressions.md) — 2026-07-24

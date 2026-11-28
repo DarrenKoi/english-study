@@ -2614,3 +2614,27 @@
   - 예: At a branch point we ask the VLM a closed question — is this screen state A, B, or unknown? — and never let it generate a free-form action.
 - **with the summary block stripped** — 요약 블록을 떼어 낸 채로. `with + 명사 + 과거분사` 부대상황. ≈ minus the summary block. ↔ with the summary block intact. [→ daily](../../daily/2026-11-28/new-expressions.md)
   - 예: I saved the report to `docs/` with the HUMANIZE-SUMMARY block stripped, so the committed file holds only the prose.
+- **Knowing When to STOP, RECOVER, and SEARCH** — 언제 멈추고·복구하고·검색할지 아는 것. `know when to` 는 방법이 아니라 타이밍 판단. ≈ judging when to. ↔ not knowing when to quit. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: A good on-call engineer knows when to stop debugging alone and escalate.
+- **Right Tools, Wrong Amount** — 도구는 맞고 양이 틀렸다. `Right A, Wrong B` 대구로 무엇이 맞고 틀렸는지 동사 없이 가른다. ≈ directionally correct. ↔ wrong tool entirely. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: The fix was right idea, wrong layer: the retry belongs in the client, not in the database driver.
+- **LLMs as Tuning Experts** — 튜닝 전문가 역할의 LLM. `A as B` 역할 부여 구조. ≈ LLMs serving as, LLM-as-a-judge. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: In this setup we treat the LLM as a tuning expert that suggests a direction, not as the optimizer itself.
+- **Teaching AI Agents to Explore** — agent 가 탐색하도록 가르치기. `train` 보다 습관·전략을 익힌다는 느낌. ≈ training agents to. ↔ teaching agents to exploit. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: We want to teach the agent to explore alternatives before it commits to the first plausible action.
+- **learning ... from demonstrations** — 사람이 해 보인 시연에서 배우기(LfD). ≈ programming by demonstration, imitation learning. ↔ learning by trial and error. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: The tool learns the workflow from a single demonstration and replays it with no model calls.
+- **Execution-Level Replayable Memory** — 실행 수준에서 재생 가능한 기억. 명사 앞에 하이픈 복합 형용사를 쌓아 관계절을 피한다. ≈ replayable procedures. ↔ prompt-level memory. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: Unlike prompt-level notes, execution-level replayable memory stores the clicks themselves, so a known task runs without asking the model again.
+- **record-and-replay** — 녹화한 그대로 재생하는 자동화 방식. `just record-and-replay` 는 살짝 낮춰 부름. ≈ macro recording, capture-replay. ↔ model-driven execution. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: Classic record-and-replay breaks as soon as the window moves or the resolution changes.
+- **prefer a false negative over a false positive** — 애매하면 거짓 음성 쪽으로 판정한다. ≈ err on the side of caution, when in doubt, reject. ↔ give the benefit of the doubt. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: When the evidence is ambiguous, the judge should prefer a false negative over a false positive and keep the task open.
+- **naive comparison** — 보정·통제 없이 한 단순 비교. 기술 영어의 `naive` 는 "가장 단순하게 한". ≈ an apples-to-oranges comparison. ↔ a controlled comparison. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: The authors call it a naive comparison because the baseline ran with a different memory budget.
+- **no visible change** — 눈에 보이는 변화 없음. 관찰 범위를 한정해 단정을 피한다. ≈ no observable effect, nothing happens. ↔ a visible confirmation. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: After the click there was no visible change, so the agent waited a second and looked again instead of clicking twice.
+- **not sure / unclear / cannot verify** — 확신 없음을 드러내는 헤지 셋. 각각 화자 심리·대상 상태·검증 수단 부재. ≈ I can't tell, it remains unconfirmed. ↔ verified on screen. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: I cannot verify that the file was saved, because the dialog closed before the status bar updated.
+- **with more than a thousand CAD parameters** — CAD 파라미터가 천 개 넘는. 제목에서 `1,000+` 를 글로 푼 꼴. ≈ with over a thousand, with 1,000+. ↔ with only a handful of. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: The model we deploy handles assemblies with more than a thousand parts without manual setup.

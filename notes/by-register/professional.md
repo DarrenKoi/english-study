@@ -3052,3 +3052,11 @@
   - 예: Three remaining patterns were kept intentionally, because rewriting them would have changed the meaning of the table captions.
 - **(not requested explicitly)** — (명시적으로 요청받지 않음). 할 일 목록에서 범위 밖 선택 작업 표시. ≈ (nice to have), (only if asked). ↔ (required). [→ daily](../../daily/2026-11-28/new-expressions.md)
   - 예: Optional: sync the humanized text back into the shared doc (not explicitly requested).
+- **Overseeing Agents Without Constant Oversight** — 내내 지켜보지 않으면서 agent 를 감독하기. `oversee`/`oversight` 말장난이고 `oversight` 는 "빠뜨림" 뜻도 있다. ≈ hands-off supervision. ↔ constant monitoring. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: The new review dashboard lets one lead oversee five agents without constant oversight of every step.
+- **with Imperfect AI** — 완벽하지 않은 AI 로. 모델이 틀린다는 전제를 먼저 까는 설계 태도. ≈ with fallible models. ↔ assuming a perfect model. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: We designed the pipeline to work with imperfect AI, so a wrong suggestion costs one wasted trial instead of a broken part.
+- **proof of concept project for research** — 연구용 개념 검증 프로젝트. 명사 앞에선 `proof-of-concept` 로 하이픈. ≈ a prototype, a research spike. ↔ a production-ready system. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: This repository is a proof-of-concept project for research and is not meant for production use.
+- **Not at all confident … Extremely confident** — 확신 7점 척도의 양 끝 이름. ≈ strongly disagree … strongly agree. [→ daily](../../daily/2026-11-29/new-expressions.md)
+  - 예: Participants rated their confidence on a seven-point scale from "Not at all confident" to "Extremely confident."
