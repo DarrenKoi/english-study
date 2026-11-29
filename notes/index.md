@@ -136,6 +136,7 @@
 - [a lookup table nobody maintains](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [a maintenance liability](daily/2026-07-12/new-expressions.md) — 2026-07-12
 - [(a Map keyed once) would do](daily/2026-10-11/new-expressions.md) — 2026-10-11
+- [A Manual-Reading Database Tuning System](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [a memory of traps, not a wrapper](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [a merge blocker](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [a misattribution](daily/2026-08-29/new-expressions.md) — 2026-08-29
@@ -253,6 +254,7 @@
 - [A/B (동사)](daily/2026-08-25/new-expressions.md) — 2026-08-25
 - [abbreviated notes ending in noun forms](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [aborts the whole run](daily/2026-10-03/new-expressions.md) — 2026-10-03
+- [absent-fact probe](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [abstain](daily/2026-06-21/new-expressions.md) — 2026-06-21
 - [acceptable, or propose cheaper that is still trustworthy](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [Accepted guesses are free tokens.](daily/2026-09-09/new-expressions.md) — 2026-09-09
@@ -278,6 +280,7 @@
 - [Agreed, and that is cleaner given X.](daily/2026-09-28/new-expressions.md) — 2026-09-28
 - [agreeing the seams up front](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [Agreement is high-signal.](daily/2026-10-31/new-expressions.md) — 2026-10-31
+- [AI fallback](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [Aim for one pass from request to opened deck](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [aim the fix](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [alert liberally; page judiciously](daily/2026-10-11/new-expressions.md) — 2026-10-11
@@ -567,6 +570,7 @@
 - [close that one by hand](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [close the codex pane](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [close the loop on X](daily/2026-07-24/new-expressions.md) — 2026-07-24
+- [Closed-Loop](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [closeness in time does not prove that the earlier action caused the change](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [closer to the real thing rather than a regression](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [co-location](daily/2026-09-02/new-expressions.md) — 2026-09-02
@@ -651,6 +655,7 @@
 - [cut a real corner with a known ceiling](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [cut at the right depth](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [Cuts token usage ~75% by dropping filler, articles, and pleasantries](daily/2026-11-24/new-expressions.md) — 2026-11-24
+- [Data availability](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [data-hungry](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [de-facto (threshold)](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [de-risk (something) first](daily/2026-06-26/new-expressions.md) — 2026-06-26
@@ -820,9 +825,11 @@
 - [edited in PowerPoint without fighting it](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [editing existing notes still means driving the app's UI](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [Either is allowed.](daily/2026-10-20/new-expressions.md) — 2026-10-20
+- [Enabling complex workflows](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [encode a state that expires](daily/2026-07-23/new-expressions.md) — 2026-07-23
 - [end up (somewhere)](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [endpoint ergonomics](daily/2026-08-05/new-expressions.md) — 2026-08-05
+- [enhancing ... with modern AI tools](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [environment-coupled](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [err on the side of X](daily/2026-07-07/new-expressions.md) — 2026-07-07
 - [escalate to (a second opinion / a human)](daily/2026-06-28/new-expressions.md) — 2026-06-28
@@ -1347,6 +1354,7 @@
 - [land inside (the chart range)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [land off-target](daily/2026-08-25/new-expressions.md) — 2026-08-25
 - [Landed today on main](daily/2026-11-07/new-expressions.md) — 2026-11-07
+- [Large Language Models as Optimizers](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [last resort](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [last write wins](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [latch onto](daily/2026-08-29/new-expressions.md) — 2026-08-29
@@ -1396,10 +1404,12 @@
 - [load them in bulk, not one-by-one](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [load-bearing](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [load-bearing (vs a lean safety net)](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [Load-dependent friction measurement](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [lock (someone) out](daily/2026-08-01/new-expressions.md) — 2026-08-01
 - [lock down (a bug)](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [lock in (the approved result)](daily/2026-09-18/new-expressions.md) — 2026-09-18
 - [lock onto (something)](daily/2026-08-13/new-expressions.md) — 2026-08-13
+- [Long-Horizon](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [longest match wins](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [Look before you assert.](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [Look before you write](daily/2026-10-18/new-expressions.md) — 2026-10-18
@@ -2033,6 +2043,7 @@
 - [scope creep](daily/2026-07-01/new-expressions.md) — 2026-07-01
 - [scores are the authors' own; none were reproduced](daily/2026-11-07/new-expressions.md) — 2026-11-07
 - [scrape the floor](daily/2026-08-29/new-expressions.md) — 2026-08-29
+- [screen tenure](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [scroll away](daily/2026-08-22/new-expressions.md) — 2026-08-22
 - [scrub (the URL)](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [Search-around can't fix a wrong gate.](daily/2026-09-29/new-expressions.md) — 2026-09-29
@@ -2111,6 +2122,7 @@
 - [Skip hedging boilerplate.](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [Skipped, needs your call.](daily/2026-09-11/new-expressions.md) — 2026-09-11
 - [slated for (update)](daily/2026-07-18/new-expressions.md) — 2026-07-18
+- [sleepwalking](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [slip back in](daily/2026-09-27/new-expressions.md) — 2026-09-27
 - [slip past (a check)](daily/2026-07-27/new-expressions.md) — 2026-07-27
 - [slip through](daily/2026-07-19/new-expressions.md) — 2026-07-19
@@ -2161,6 +2173,7 @@
 - [speak in terms of (X)](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [Specific beats complete.](daily/2026-07-22/new-expressions.md) — 2026-07-22
 - [Speculative Generality](daily/2026-08-19/new-expressions.md) — 2026-08-19
+- [speculative multi-action](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [spell out](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [Spend attention where it compounds](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [Spend disproportionate effort here.](daily/2026-09-01/new-expressions.md) — 2026-09-01
@@ -2243,6 +2256,7 @@
 - [sufficient until proven otherwise](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [sunk cost fallacy](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [supersede](daily/2026-07-18/new-expressions.md) — 2026-07-18
+- [support qualification but do not necessarily generalize to unseen tasks](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [suppress (a finding)](daily/2026-08-18/new-expressions.md) — 2026-08-18
 - [suppress X while preserving Y](daily/2026-08-13/new-expressions.md) — 2026-08-13
 - [surface as (a JSON error)](daily/2026-07-16/new-expressions.md) — 2026-07-16
@@ -2271,6 +2285,7 @@
 - [take its clock from one injectable place](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [take its own word for it](daily/2026-09-17/new-expressions.md) — 2026-09-17
 - [take on](daily/2026-10-02/new-expressions.md) — 2026-10-02
+- [Take over / Return control](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [take precedence over this reminder](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [Take the one that's correct on edge cases.](daily/2026-11-13/new-expressions.md) — 2026-11-13
 - [take your hands off](daily/2026-09-30/new-expressions.md) — 2026-09-30

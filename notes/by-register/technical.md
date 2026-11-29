@@ -2638,3 +2638,27 @@
   - 예: I cannot verify that the file was saved, because the dialog closed before the status bar updated.
 - **with more than a thousand CAD parameters** — CAD 파라미터가 천 개 넘는. 제목에서 `1,000+` 를 글로 푼 꼴. ≈ with over a thousand, with 1,000+. ↔ with only a handful of. [→ daily](../../daily/2026-11-29/new-expressions.md)
   - 예: The model we deploy handles assemblies with more than a thousand parts without manual setup.
+- **support qualification but do not necessarily generalize to unseen tasks** — 적격성 검증엔 쓸 만하지만 처음 보는 과제로 꼭 일반화되지는 않는다. `not necessarily` 로 과잉 일반화만 막는다. ≈ useful for X but not for Y. ↔ generalize well. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Our internal test suite supports release qualification but does not necessarily predict how the tool behaves on customer data.
+- **Large Language Models as Optimizers** — `A as B` — A 를 B 역할로 재정의하는 제목 틀. ≈ using X as Y, repurposing X as Y. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: In this talk, I will treat spreadsheets as databases and show where that view breaks down.
+- **screen tenure** — 화면 점유 시간. 주의(attention)가 아니라 창이 맨 앞에 있던 시간만 잰다. ≈ foreground time, time on screen. ↔ active attention. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: The metric measures screen tenure, not attention, so it still counts the minutes when the user has walked away from the desk.
+- **sleepwalking** — agent 가 지시 밖 동작을 관성으로 이어가는 현상(AILA). ≈ going off-script, overreach. ↔ staying on task. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: The agent started sleepwalking through the setup and launched a full scan that nobody had asked for.
+- **Take over / Return control** — 자동화 중 조작권을 넘겨받기 / 돌려주기(UI 버튼). ≈ take the wheel / hand back the wheel, step in / step back. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: When the agent gets stuck on the login page, click Take over, sign in yourself, and then click Return control.
+- **AI fallback** — 결정론 경로가 실패할 때만 모델로 내려가는 예비 경로. 동사는 `fall back to`. ≈ backup path, escape hatch. ↔ primary path. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Cached scripts handle the routine runs, and the system only falls back to the model when a selector no longer matches.
+- **A Manual-Reading Database Tuning System** — `명사-ing` 복합 형용사(능동, 매뉴얼을 읽는). `GPT-Guided` 는 `명사-ed`(수동). ≈ a system that reads manuals. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: We built a log-reading assistant that flags anomalies before the morning stand-up.
+- **Long-Horizon** — 단계가 많아 결과가 한참 뒤에 드러나는. ≈ multi-step, end-to-end. ↔ short-horizon, single-step. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Most agents look fine on single clicks but fall apart on long-horizon tasks that need fifty correct steps in a row.
+- **Closed-Loop** — 측정→판단→실행이 다시 측정으로 이어지는 폐루프. 명사 앞에서만 하이픈. ≈ feedback-driven. ↔ open-loop. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Once the camera feedback was wired in, the dispenser ran in a closed-loop mode without anyone adjusting the ratios.
+- **absent-fact probe** — 데이터에 없는 사실을 지어내는지 떠보는 평가 질문. ≈ negative probe, unanswerable question. ↔ grounded question. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: We added twenty absent-fact probes to the eval set, and the summarizer invented an answer for six of them.
+- **speculative multi-action** — 모델 호출 한 번에 여러 동작을 미리 내는 최적화. `speculative execution` 에서 온 말. ≈ batched actions, action chunking. ↔ one action per step. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Speculative multi-action cuts the number of model calls, but every predicted step still has to be checked against the screen.
+- **Load-dependent friction measurement** — `명사-dependent` — ~에 따라 달라지는. ≈ as a function of load, friction versus load. ↔ load-independent. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: The drift turned out to be temperature-dependent, so we repeated the run with the chamber held at 23 °C.

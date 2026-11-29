@@ -3060,3 +3060,9 @@
   - 예: This repository is a proof-of-concept project for research and is not meant for production use.
 - **Not at all confident … Extremely confident** — 확신 7점 척도의 양 끝 이름. ≈ strongly disagree … strongly agree. [→ daily](../../daily/2026-11-29/new-expressions.md)
   - 예: Participants rated their confidence on a seven-point scale from "Not at all confident" to "Extremely confident."
+- **Data availability** — 논문의 데이터 공개 절 이름. 단골 문구 `available ... upon reasonable request`. ≈ data access, code and data availability. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: The raw images are not public, and the data availability statement says they are available from the authors upon reasonable request.
+- **Enabling complex workflows** — 단순 조작 다음에 "그래서 무엇이 가능해지나"로 넘어가는 절 제목. ≈ making X possible, supporting X. ↔ limiting to simple operations. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: Section 4 moves from single commands to enabling complex workflows that chain imaging, analysis, and stage moves.
+- **enhancing ... with modern AI tools** — 기존 장비를 바꾸지 않고 AI 로 보강한다는 겸손한 프레임. ≈ augmenting X with Y, adding Y to X. ↔ replacing X with Y. [→ daily](../../daily/2026-11-30/new-expressions.md)
+  - 예: The proposal focuses on enhancing our existing inspection line with modern AI tools rather than replacing it.
