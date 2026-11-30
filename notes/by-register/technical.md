@@ -2662,3 +2662,7 @@
   - 예: Speculative multi-action cuts the number of model calls, but every predicted step still has to be checked against the screen.
 - **Load-dependent friction measurement** — `명사-dependent` — ~에 따라 달라지는. ≈ as a function of load, friction versus load. ↔ load-independent. [→ daily](../../daily/2026-11-30/new-expressions.md)
   - 예: The drift turned out to be temperature-dependent, so we repeated the run with the chamber held at 23 °C.
+- **can't take global installs** — `take` = 받아 주다. 도구·시스템이 어떤 방식을 지원하지 않는다는 구어 표현. ≈ doesn't support, won't accept. ↔ handles X fine. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: The old build server can't take more than two parallel jobs, so the nightly run queues up after midnight.
+- **must be globally unique** — 이름·ID 가 시스템 전체에서 겹치면 안 됨. ≈ must not collide across X. ↔ only locally unique. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Bucket names must be globally unique, so we prefix every one with the team code.

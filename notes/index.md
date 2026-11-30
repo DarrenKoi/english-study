@@ -38,6 +38,7 @@
 - [a cold fetch](daily/2026-09-02/new-expressions.md) — 2026-09-02
 - [a cold read](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [a commitment, not a preview](daily/2026-07-23/new-expressions.md) — 2026-07-23
+- [a common enough task that a skill likely exists](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [a completely different animal](daily/2026-06-29/new-expressions.md) — 2026-06-29
 - [a confident done report](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [a conflict minefield](daily/2026-08-15/new-expressions.md) — 2026-08-15
@@ -390,8 +391,10 @@
 - [baked into (a plan/decision)](daily/2026-06-23/new-expressions.md) — 2026-06-23
 - [barely better than no loop](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [bars on a truncated axis exaggerate small differences](daily/2026-09-29/new-expressions.md) — 2026-09-29
+- [based solely on](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [battle-tested](daily/2026-08-29/new-expressions.md) — 2026-08-29
 - [be adversarial, look for real defects](daily/2026-08-10/new-expressions.md) — 2026-08-10
+- [Be cautious with anything under 100.](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [Be decisive and concise](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [Be dense and factual](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [be due to (expire)](daily/2026-09-21/new-expressions.md) — 2026-09-21
@@ -509,6 +512,7 @@
 - [can't be copied into this repo as-is](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [can't outlive](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [can't quietly revert](daily/2026-08-07/new-expressions.md) — 2026-08-07
+- [can't take global installs](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [cancel each other out](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [cancel out](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [candor over sycophancy](daily/2026-10-09/new-expressions.md) — 2026-10-09
@@ -769,6 +773,7 @@
 - [does no harm](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [does not improve by waiting](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [does not look sorted as one list](daily/2026-11-09/new-expressions.md) — 2026-11-09
+- [doesn't cover the user's need](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [doesn't exist anywhere in the raw data](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [doesn't reopen the rejected design](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [dominate](daily/2026-09-21/new-expressions.md) — 2026-09-21
@@ -861,6 +866,7 @@
 - [Expected failure (old assumption).](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [Expected values must be hand-worked literals.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [Explanation the user explicitly asked for is not debt.](daily/2026-11-17/new-expressions.md) — 2026-11-17
+- [expresses interest in](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [extra dependency surface](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [extract it when a third appears](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [extrapolate from X](daily/2026-08-16/new-expressions.md) — 2026-08-16
@@ -1099,6 +1105,7 @@
 - [I drew the expressions from X](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [I followed the code.](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [I found one problem my fix didn't cause](daily/2026-10-23/new-expressions.md) — 2026-10-23
+- [I haven't added it; tell me if you want it.](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [I haven't checked that it's active yet](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [I haven't committed or pushed, because finalize handles that.](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [I left it alone.](daily/2026-08-24/new-expressions.md) — 2026-08-24
@@ -1147,6 +1154,7 @@
 - [if the itch is X, the cheaper fix is Y](daily/2026-09-01/new-expressions.md) — 2026-09-01
 - [if the user is AFK](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [If the wiki adds work for the user, it has failed](daily/2026-06-18/new-expressions.md) — 2026-06-18
+- [If this is something you do often](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [if X changes materially](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [If you catch yourself (doing X), stop](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [If you expected changes here, they are not in this working tree](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1394,6 +1402,7 @@
 - [lets the engineer look; it must not decide for them](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [Level persists until changed or session end.](daily/2026-11-17/new-expressions.md) — 2026-11-17
 - [Likely causes, most likely first](daily/2026-10-02/new-expressions.md) — 2026-10-02
+- [limit it to explicit requests](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [limits the damage only if …](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [line for line](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [line up at every boundary](daily/2026-07-13/new-expressions.md) — 2026-07-13
@@ -1499,6 +1508,7 @@
 - [move under someone](daily/2026-07-30/new-expressions.md) — 2026-07-30
 - [muscle memory carries over](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [must be explainable](daily/2026-09-30/new-expressions.md) — 2026-09-30
+- [must be globally unique](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [must be treated with appropriate caution](daily/2026-09-16/new-expressions.md) — 2026-09-16
 - [must implement these contracts identically](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [must keep showing up until it is actually done](daily/2026-10-07/new-expressions.md) — 2026-10-07
@@ -1613,6 +1623,7 @@
 - [nothing backfills them](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [Nothing blocked the build.](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [Nothing else moves.](daily/2026-09-05/new-expressions.md) — 2026-09-05
+- [Nothing else was affected.](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [Nothing errors — the log just gets corrupted.](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [Nothing further to report.](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [Nothing in the project justifies an edit to a file outside it](daily/2026-11-21/new-expressions.md) — 2026-11-21
@@ -2077,6 +2088,7 @@
 - [short-circuit (the None case)](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [shotgun across (two components)](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [should be treated as unverified](daily/2026-10-15/new-expressions.md) — 2026-10-15
+- [should be treated with skepticism](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [should not be treated as another X](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [should not be trended together](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [Should the contract carry … instead?](daily/2026-10-06/new-expressions.md) — 2026-10-06
@@ -2315,6 +2327,7 @@
 - [that answer leans toward however the question was framed](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [that call belongs in the spec](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [That cancels the one thing this advisor is for](daily/2026-11-16/new-expressions.md) — 2026-11-16
+- [That could clash with your workflow.](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [that count undercounts](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [that distinction was paid for](daily/2026-08-22/new-expressions.md) — 2026-08-22
 - [that duplication is deliberate and ends in Task 7](daily/2026-08-27/new-expressions.md) — 2026-08-27
@@ -2805,6 +2818,7 @@
 - [was not pinned down](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [was offered … — not confirmed](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [wasn't read back](daily/2026-10-17/new-expressions.md) — 2026-10-17
+- [Watch out:](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [watertight](daily/2026-07-12/new-expressions.md) — 2026-07-12
 - [we are only just scratching the surface](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [we have no evidence X ever breaks](daily/2026-09-22/new-expressions.md) — 2026-09-22
@@ -2893,6 +2907,7 @@
 - [wins over (X) instead of falling back to it](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [wire up (X to Y)](daily/2026-07-21/new-expressions.md) — 2026-07-21
 - [wiring it into (HardwareView)](daily/2026-10-23/new-expressions.md) — 2026-10-23
+- [wish they had help with](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [with a scroll-position fallback when unavailable](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [with consolidated scope](daily/2026-10-31/new-expressions.md) — 2026-10-31
 - [with Imperfect AI](daily/2026-11-29/new-expressions.md) — 2026-11-29

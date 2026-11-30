@@ -1426,3 +1426,19 @@
   - 예: I didn't touch the `core/` changes, which belong to other work.
 - **I adjusted the scope to …** — 범위를 ~에 맞게 조정했다. 바뀐 조건을 `to` 뒤에 나열. ≈ I narrowed the scope to, I switched gears to. ↔ I widened the scope. [→ daily](../../daily/2026-11-28/new-expressions.md)
   - 예: You added the vLLM-only condition, so I adjusted the scope to small open-weight models that run on our own GPUs.
+- **can't take global installs** — `take` = 받아 주다. 도구·시스템이 어떤 방식을 지원하지 않는다는 구어 표현. ≈ doesn't support, won't accept. ↔ handles X fine. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: The old build server can't take more than two parallel jobs, so the nightly run queues up after midnight.
+- **That could clash with your workflow.** — 새 도구·규칙이 상대의 기존 방식과 부딪칠 수 있다는 정중한 경고. ≈ conflict with, get in the way of. ↔ fit in with. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Turning on auto-format at save could clash with the linter rules your team already uses.
+- **I haven't added it; tell me if you want it.** — 제안만 하고 실행은 보류, 결정권을 넘기는 맺음말. ≈ Let me know if you'd like me to add it, Your call. ↔ I went ahead and added it. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: I drafted the reply to the vendor but haven't sent it; tell me if you want it to go out today.
+- **Watch out:** — 보고 중간에 주의 사항을 띄우는 글머리 꼬리표. ≈ Heads-up:, Caution:, Gotcha:. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Watch out: the staging database is shared, so a cleanup script there wipes everyone's test data.
+- **Be cautious with anything under 100.** — `anything under + 수치` 로 기준선 긋고 그 아래는 조심하라기. ≈ be careful with, think twice about. ↔ a safe bet. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Prefer packages with recent releases, and be cautious with anything that hasn't been updated in two years.
+- **a common enough task that a skill likely exists** — `a + 형용사 + enough + 명사 + that 절` — 이 정도로 흔하면 이미 있겠다는 추론. ≈ so common that. ↔ niche enough that nothing exists yet. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Date parsing is a common enough problem that the standard library almost certainly handles it.
+- **wish they had help with** — `wish + 과거형` — 지금은 없는 도움을 바람. ≈ could use some help with, would benefit from support with. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: A lot of new hires wish they had help with the internal tools during their first week.
+- **If this is something you do often** — 반복 작업이면 도구화를 권하는 완충 표현. ≈ If you find yourself doing this a lot, If this is a recurring task. ↔ If it's a one-off. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: If this is something you do often, it might be worth writing a small script for it.

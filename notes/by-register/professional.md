@@ -3066,3 +3066,21 @@
   - 예: Section 4 moves from single commands to enabling complex workflows that chain imaging, analysis, and stage moves.
 - **enhancing ... with modern AI tools** — 기존 장비를 바꾸지 않고 AI 로 보강한다는 겸손한 프레임. ≈ augmenting X with Y, adding Y to X. ↔ replacing X with Y. [→ daily](../../daily/2026-11-30/new-expressions.md)
   - 예: The proposal focuses on enhancing our existing inspection line with modern AI tools rather than replacing it.
+- **Nothing else was affected.** — 오류 보고 직후 피해 범위를 닫는 문장. ≈ The impact was limited to X, Everything else is fine. ↔ It cascaded to X. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: The migration failed on one table, but we rolled it back within minutes and nothing else was affected.
+- **That could clash with your workflow.** — 새 도구·규칙이 상대의 기존 방식과 부딪칠 수 있다는 정중한 경고. ≈ conflict with, get in the way of. ↔ fit in with. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Turning on auto-format at save could clash with the linter rules your team already uses.
+- **limit it to explicit requests** — 자동 동작을 요청할 때만 일어나게 좁히기. `limit A to B`. ≈ restrict it to, make it opt-in. ↔ run it by default. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: We limited the export button to explicit requests from admins, so nobody triggers a full dump by accident.
+- **I haven't added it; tell me if you want it.** — 제안만 하고 실행은 보류, 결정권을 넘기는 맺음말. ≈ Let me know if you'd like me to add it, Your call. ↔ I went ahead and added it. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: I drafted the reply to the vendor but haven't sent it; tell me if you want it to go out today.
+- **should be treated with skepticism** — 곧이곧대로 믿지 말고 의심부터 하라는 격식 권고. ≈ be taken with a grain of salt, warrant caution. ↔ be taken at face value. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Benchmark numbers published only by the vendor should be treated with skepticism until we reproduce them.
+- **based solely on** — 오직 ~만 근거로. 부정 명령과 붙어 근거 하나짜리 판단을 막음. ≈ based only on, purely on the basis of. ↔ taking everything into account. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: We don't rank candidates based solely on their test scores; the interview carries equal weight.
+- **Be cautious with anything under 100.** — `anything under + 수치` 로 기준선 긋고 그 아래는 조심하라기. ≈ be careful with, think twice about. ↔ a safe bet. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Prefer packages with recent releases, and be cautious with anything that hasn't been updated in two years.
+- **expresses interest in** — 관심을 말·행동으로 드러냈다는 관찰 서술(회의록·기록). ≈ show interest in, voice interest in. ↔ show no interest in. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: Two of the fab engineers expressed interest in joining the pilot once the dashboard is stable.
+- **doesn't cover the user's need** — 기존 자료·기능이 요구를 다 채우지 못함(fallback 조건절). ≈ doesn't meet the need, falls short. ↔ covers it. [→ daily](../../daily/2026-12-01/new-expressions.md)
+  - 예: If the built-in report doesn't cover your need, you can export the raw data and build your own view.
