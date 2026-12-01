@@ -1191,7 +1191,10 @@
     "-Users-daeyoung-Codes-english-study/ac52eacb-c8c9-48e3-bfa9-2bab3a2a3806.jsonl": 157,
     "-Users-daeyoung-Codes-english-study/7f65657c-58b7-4772-a54a-b82d85265146.jsonl": 232,
     "-Users-daeyoung-Codes-arc-engine/466d352b-b92e-4fa9-8932-45e1673cc78f/subagents/agent-aa8524d2d3ff83ca0.jsonl": 32,
-    "-Users-daeyoung-Codes-pm-notes/1306f35f-fb2f-4ebe-9be8-083470681bf4.jsonl": 116
+    "-Users-daeyoung-Codes-pm-notes/1306f35f-fb2f-4ebe-9be8-083470681bf4.jsonl": 116,
+    "-Users-daeyoung-Codes-pm-notes/a1081942-78ab-4214-8e21-d79b6dcaefd6.jsonl": 256,
+    "-Users-daeyoung-Codes-english-study/cc4da406-8f73-46e9-ab7e-1063c8741d2b.jsonl": 316,
+    "-Users-daeyoung-Codes-pm-notes/255840c1-4305-4cd4-947b-15c26e929ee2/subagents/agent-a30b136f13071ef75.jsonl": 60
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1907,5 +1910,5 @@
     "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/02-raw-data-search.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/02-raw-data-search.md:1796021581.0883224:9067",
     "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/01-skewvoir-fields.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/01-skewvoir-fields.md:1796021581.0882347:11942"
   },
-  "last_run": "2026-12-01"
+  "last_run": "2026-12-02"
 }

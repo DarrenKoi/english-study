@@ -3084,3 +3084,23 @@
   - 예: Two of the fab engineers expressed interest in joining the pilot once the dashboard is stable.
 - **doesn't cover the user's need** — 기존 자료·기능이 요구를 다 채우지 못함(fallback 조건절). ≈ doesn't meet the need, falls short. ↔ covers it. [→ daily](../../daily/2026-12-01/new-expressions.md)
   - 예: If the built-in report doesn't cover your need, you can export the raw data and build your own view.
+- **mark anything you couldn't confirm as unconfirmed** — 확인 못 한 내용은 숨기지 말고 '미확인' 딱지를 붙이라는 요청(`mark A as B`). ≈ flag anything you couldn't verify, note which items remain unverified. ↔ state it as fact. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Please review the vendor list and mark anything you couldn't confirm as unconfirmed so we know what still needs a phone call.
+- **Report only what the pages say** — 추측·배경지식 없이 자료에 적힌 것만 전하라는 지시. 문서는 `say` 한다. ≈ stick to what the source says, limit your summary to the documented facts. ↔ read between the lines. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Report only what the logs say, and leave your theory about the root cause for the meeting.
+- **with the URL each fact came from** — 사실마다 출처를 붙이라는 형식 지정. 전치사 `from` 이 끝에 남음. ≈ with a source link for each fact, citing the source of each claim. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Send me the three numbers with the dashboard each one came from, so I can double-check them later.
+- **as stated on docs.gitlab.com** — 공식 문서에 명시된 대로(`as stated on + 사이트`, `in + 문서`). ≈ according to the docs, per the documentation. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: The free plan allows five users, as stated on the pricing page.
+- **Focus on ones available on Self-Managed.** — 긴 목록에서 해당하는 것만 보라고 범위 좁히기. `ones` 가 앞 명사를 받음. ≈ concentrate on, stick to. ↔ cover everything. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: There are forty settings in that panel, so focus on the ones that affect performance.
+- **may differ from what you expect** — 예상과 다를 가능성을 부드럽게 경고(문서·안내문). ≈ might not be what you expect, your mileage may vary. ↔ is exactly what you'd expect. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Results on production data may differ from what you saw in the demo.
+- **define the operational boundaries** — 어디까지 해도 되는지를 규정한다(무생물 주어, 격식). ≈ set the limits, draw the line. ↔ leave it open-ended. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: The service agreement and the data policy together define the operational boundaries for the pilot.
+- **Use the read source that matches the task** — 선택지 중 용도에 맞는 것을 고르라는 안내. `match` 는 전치사 없이 목적어. ≈ the one that fits the job, the appropriate X for the task. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Pick the chart type that matches the question you're trying to answer.
+- **See the full URL before following any link.** — 링크는 `follow` 한다. `before + -ing` 로 순서를 못 박는 보안 수칙. ≈ Check where a link goes before you click it, Hover before you click. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Check the sender's address before opening any attachment.
+- **awaiting user decision** — 상대의 결정을 기다리는 상태 표시. `await` 는 전치사 없이 목적어. ≈ pending user decision, waiting on the user. ↔ signed off. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: The migration script is ready and tested, awaiting a go-ahead from the database team.

@@ -1442,3 +1442,11 @@
   - 예: A lot of new hires wish they had help with the internal tools during their first week.
 - **If this is something you do often** — 반복 작업이면 도구화를 권하는 완충 표현. ≈ If you find yourself doing this a lot, If this is a recurring task. ↔ If it's a one-off. [→ daily](../../daily/2026-12-01/new-expressions.md)
   - 예: If this is something you do often, it might be worth writing a small script for it.
+- **Is there any non-admin way for a regular user to see …?** — 권한 없이 확인할 방법이 있는지 묻기(`a way for A to B`). ≈ Can a regular user see … without admin rights?, How would a non-admin check …? [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Is there any way for a contractor to see the build logs without getting full repo access?
+- **Focus on ones available on Self-Managed.** — 긴 목록에서 해당하는 것만 보라고 범위 좁히기. `ones` 가 앞 명사를 받음. ≈ concentrate on, stick to. ↔ cover everything. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: There are forty settings in that panel, so focus on the ones that affect performance.
+- **ends it early** — 다 끝나기 전에 도중에서 끊다. ≈ cut it short, abort, terminate prematurely. ↔ let it run to completion. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: If the first ten rows already look wrong, press Ctrl+C and end the run early.
+- **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: I try not to switch context in the morning, so I answer messages after lunch.

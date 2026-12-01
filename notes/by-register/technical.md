@@ -2666,3 +2666,19 @@
   - 예: The old build server can't take more than two parallel jobs, so the nightly run queues up after midnight.
 - **must be globally unique** — 이름·ID 가 시스템 전체에서 겹치면 안 됨. ≈ must not collide across X. ↔ only locally unique. [→ daily](../../daily/2026-12-01/new-expressions.md)
   - 예: Bucket names must be globally unique, so we prefix every one with the team code.
+- **with the URL each fact came from** — 사실마다 출처를 붙이라는 형식 지정. 전치사 `from` 이 끝에 남음. ≈ with a source link for each fact, citing the source of each claim. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Send me the three numbers with the dashboard each one came from, so I can double-check them later.
+- **Is there any non-admin way for a regular user to see …?** — 권한 없이 확인할 방법이 있는지 묻기(`a way for A to B`). ≈ Can a regular user see … without admin rights?, How would a non-admin check …? [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Is there any way for a contractor to see the build logs without getting full repo access?
+- **Absolute paths are generally the most reliable** — 명령 대신 `generally` + 이유로 권장하는 문서 화법. ≈ are usually your safest bet, tend to be more robust. ↔ are error-prone. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Explicit column names are generally the most reliable because column order can change between exports.
+- **define the operational boundaries** — 어디까지 해도 되는지를 규정한다(무생물 주어, 격식). ≈ set the limits, draw the line. ↔ leave it open-ended. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: The service agreement and the data policy together define the operational boundaries for the pilot.
+- **ends it early** — 다 끝나기 전에 도중에서 끊다. ≈ cut it short, abort, terminate prematurely. ↔ let it run to completion. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: If the first ten rows already look wrong, press Ctrl+C and end the run early.
+- **Use the read source that matches the task** — 선택지 중 용도에 맞는 것을 고르라는 안내. `match` 는 전치사 없이 목적어. ≈ the one that fits the job, the appropriate X for the task. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Pick the chart type that matches the question you're trying to answer.
+- **when colors and terminal styling are evidence** — 겉모습 자체가 판단 근거일 때. `evidence` 는 불가산이라 복수형 없음. ≈ when X matters, when X carries meaning. ↔ when X is just decoration. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: Keep the original timestamps when the order of events is evidence.
+- **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02/new-expressions.md)
+  - 예: I try not to switch context in the morning, so I answer messages after lunch.
