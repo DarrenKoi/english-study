@@ -1450,3 +1450,27 @@
   - 예: If the first ten rows already look wrong, press Ctrl+C and end the run early.
 - **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02/new-expressions.md)
   - 예: I try not to switch context in the morning, so I answer messages after lunch.
+- **covers some of the same ground as** — 다루는 범위가 일부 겹친다. `cover ground` 는 범위를 다룬다는 뜻. ≈ overlaps with, does a lot of what X already does. ↔ picks up where X leaves off. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The new onboarding guide covers some of the same ground as the wiki page, so we should decide which one to keep.
+- **I'm reading them in chunks** — 한 번에 못 다뤄 조각조각 나눠 읽는다. `in chunks` 는 덩어리 단위로. ≈ piece by piece, in batches. ↔ in one go, all at once. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The export is too big to load at once, so I'm reading it in chunks of 10,000 rows.
+- **which clashes with the always-on ponytail mode** — 방침·규칙이 서로 부딪친다. 쉼표 + `which` 가 앞 절 전체를 받는다. ≈ conflicts with, is at odds with, goes against. ↔ fits in with. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The vendor wants weekly releases, which clashes with our rule of freezing changes before month-end.
+- **the agent will improvise a reviewer** — 준비된 게 없어 즉석에서 꾸며 쓴다. `improvise` 는 목적어를 바로 받는다. ≈ make do with, wing it. ↔ follow the plan, go by the book. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The projector died five minutes before the meeting, so we had to improvise a screen with a laptop and a white wall.
+- **wasn't touched** — 작업 범위 밖이라 손대지 않았다고 안심시키는 말. ≈ was left alone, remains intact, is unaffected. ↔ was overwritten, got wiped. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: I only cleaned up the staging tables, so the production data wasn't touched.
+- **checking for anything pstack left behind** — 삭제·이전 뒤 남기고 간 것이 없는지 살핀다. `check for X` 는 X가 있는지 보다. ≈ leftovers, remnants, stray files. ↔ a clean uninstall. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: Before we close the old server, let's check for anything the migration left behind.
+- **three ship tests in a row bring nothing better** — 세 번 연속으로 나아진 게 없다. `in a row` 는 숫자 + 복수 명사 뒤에. ≈ consecutive, back to back. ↔ every other time, on and off. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The nightly build has failed three times in a row, so someone should look at it before the next run.
+- **when the clock has no room** — 남은 시간에 한 번 더 할 여유가 없을 때. `room` 은 불가산 '여유'. ≈ we're out of time, the schedule has no slack. ↔ there's time to spare. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: I'd like to add one more test case, but there's no room on the clock before the demo.
+- **why the judge held any back** — 심사에서 통과시키지 않고 보류한 이유. 대명사는 `hold` 와 `back` 사이. ≈ block, put on hold, keep from shipping. ↔ wave through, give the green light. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: QA held the release back because two payment tests were still failing.
+- **a short note says what is what** — 뭐가 뭔지 알려 주는 짧은 메모. `what's what` 은 전체 사정. ≈ which is which, the lay of the land, a quick rundown. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: I left a README in the folder so the next person can tell what's what.
+- **talk it through** — 결론 내기 전에 말로 차근차근 짚어 본다. `through` 가 '끝까지 훑어서'. ≈ walk me through it, think out loud, hash it out. ↔ just decide. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: I'm not sure about the schema yet, so can we talk it through before I write any code?
+- **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: Nothing gets deployed until the team lead says go.

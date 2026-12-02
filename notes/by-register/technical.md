@@ -2682,3 +2682,11 @@
   - 예: Keep the original timestamps when the order of events is evidence.
 - **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02/new-expressions.md)
   - 예: I try not to switch context in the morning, so I answer messages after lunch.
+- **I'm reading them in chunks** — 한 번에 못 다뤄 조각조각 나눠 읽는다. `in chunks` 는 덩어리 단위로. ≈ piece by piece, in batches. ↔ in one go, all at once. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The export is too big to load at once, so I'm reading it in chunks of 10,000 rows.
+- **was already gone from disk** — 기록엔 남았는데 실제 파일은 이미 없는 상태. `be gone` 은 결과, `was deleted` 는 행위. ≈ no longer existed on disk, was missing. ↔ was still on disk. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The config still pointed to the old log folder, but the folder was already gone from disk.
+- **wasn't touched** — 작업 범위 밖이라 손대지 않았다고 안심시키는 말. ≈ was left alone, remains intact, is unaffected. ↔ was overwritten, got wiped. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: I only cleaned up the staging tables, so the production data wasn't touched.
+- **checking for anything pstack left behind** — 삭제·이전 뒤 남기고 간 것이 없는지 살핀다. `check for X` 는 X가 있는지 보다. ≈ leftovers, remnants, stray files. ↔ a clean uninstall. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: Before we close the old server, let's check for anything the migration left behind.

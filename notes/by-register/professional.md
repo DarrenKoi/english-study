@@ -3104,3 +3104,17 @@
   - 예: Check the sender's address before opening any attachment.
 - **awaiting user decision** — 상대의 결정을 기다리는 상태 표시. `await` 는 전치사 없이 목적어. ≈ pending user decision, waiting on the user. ↔ signed off. [→ daily](../../daily/2026-12-02/new-expressions.md)
   - 예: The migration script is ready and tested, awaiting a go-ahead from the database team.
+- **covers some of the same ground as** — 다루는 범위가 일부 겹친다. `cover ground` 는 범위를 다룬다는 뜻. ≈ overlaps with, does a lot of what X already does. ↔ picks up where X leaves off. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The new onboarding guide covers some of the same ground as the wiki page, so we should decide which one to keep.
+- **which clashes with the always-on ponytail mode** — 방침·규칙이 서로 부딪친다. 쉼표 + `which` 가 앞 절 전체를 받는다. ≈ conflicts with, is at odds with, goes against. ↔ fits in with. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The vendor wants weekly releases, which clashes with our rule of freezing changes before month-end.
+- **the agent will improvise a reviewer** — 준비된 게 없어 즉석에서 꾸며 쓴다. `improvise` 는 목적어를 바로 받는다. ≈ make do with, wing it. ↔ follow the plan, go by the book. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: The projector died five minutes before the meeting, so we had to improvise a screen with a laptop and a white wall.
+- **making 100x take its place** — 빠진 것의 자리를 다른 것이 잇게 한다. `make + 목적어 + 동사 원형`. ≈ replace A with B, swap A out for B, B supersedes A. ↔ leave A as is. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: When Mina moved to the platform team, Jun took her place as the release manager.
+- **why the judge held any back** — 심사에서 통과시키지 않고 보류한 이유. 대명사는 `hold` 와 `back` 사이. ≈ block, put on hold, keep from shipping. ↔ wave through, give the green light. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: QA held the release back because two payment tests were still failing.
+- **as a stranger would** — 처음 보는 사람이 보듯이. `as + 주어 + would` 뒤 동사는 생략. ≈ with fresh eyes, from an outsider's point of view. ↔ with the benefit of the doubt. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: Read your own pull request as a stranger would before you ask anyone to review it.
+- **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03/new-expressions.md)
+  - 예: Nothing gets deployed until the team lead says go.
