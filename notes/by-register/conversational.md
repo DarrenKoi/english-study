@@ -1474,3 +1474,13 @@
   - 예: I'm not sure about the schema yet, so can we talk it through before I write any code?
 - **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03/new-expressions.md)
   - 예: Nothing gets deployed until the team lead says go.
+- **call (a run) off** — 사람이 판단해서 진행 중인 것을 취소하다. ≈ cancel, scrap. ↔ go ahead with. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The vendor demo clashed with the release, so we called it off.
+- **a plugin, not a peer** — 대등한 존재가 아니라 딸린 존재다(우선순위 근거). ≈ subordinate to. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Our team is a support function, not a peer of the product org.
+- **nothing broke, somebody decided** — 고장이 아니라 누군가의 결정이다. ≈ It was intentional, by design. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The batch didn't fail last night — nothing broke, somebody decided to pause it.
+- **hands back** — (함수·서비스가) 돌려준다 — returns 의 구어. ≈ gives back, yields. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The login endpoint hands back a short-lived token and a refresh token.
+- **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The rate limiter doesn't block you; it just says "not now" and asks you to retry.

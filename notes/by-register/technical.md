@@ -2690,3 +2690,25 @@
   - 예: I only cleaned up the staging tables, so the production data wasn't touched.
 - **checking for anything pstack left behind** — 삭제·이전 뒤 남기고 간 것이 없는지 살핀다. `check for X` 는 X가 있는지 보다. ≈ leftovers, remnants, stray files. ↔ a clean uninstall. [→ daily](../../daily/2026-12-03/new-expressions.md)
   - 예: Before we close the old server, let's check for anything the migration left behind.
+- **comes due** — 기한·차례가 돌아오다(원래 청구·만기). ≈ fall due, kicks in. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The license renewal comes due in March.
+- **distinct from** — ~와 구별되는, 섞이지 않게 따로 분류된. ≈ separate from, as opposed to. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: A timeout is logged as a failure, distinct from a run the user cancelled on purpose.
+- **the Herdr meaning wins** — 충돌하면 이쪽이 우선한다. `X wins` ≈ takes precedence, overrides. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: If the environment variable and the config file disagree, the environment variable wins.
+- **owns its quoting** — 그 선택의 뒷감당까지 스스로 책임진다(`own` = 떠맡다). ≈ is responsible for, is on the hook for. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: If you add a custom hook, you own its maintenance when the API changes.
+- **without being confused with (a crash)** — ~로 오인되지 않고(수동 동명사). ≈ without being mistaken for. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The status code lets the client retry without being confused with a permanent error.
+- **a silent skip would hide a broken check forever** — 조용히 건너뛰면 고장이 영영 묻힌다 — 크게 실패시키는 근거. ≈ fail silently. ↔ fail loudly. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Catching every exception here would hide a broken connection forever, so we let it fail loudly.
+- **Revisit if a real use appears.** — 실제 쓸 곳이 생기면 다시 본다(ADR 메모체). ≈ Deferred pending a concrete use case. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: We're not adding PDF export yet; revisit if a customer actually asks for it.
+- **dropped, never queued** — 버릴 뿐 대기열에 쌓지 않는다(정책 선언). ≈ discarded rather than buffered. ↔ backlogged. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Alerts that arrive during maintenance are dropped, never queued.
+- **spends agent quota** — 에이전트 사용 한도를 소모한다. ≈ burns through, eats into. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Every empty run still spends agent quota, so we added a precheck.
+- **hands back** — (함수·서비스가) 돌려준다 — returns 의 구어. ≈ gives back, yields. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The login endpoint hands back a short-lived token and a refresh token.
+- **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The rate limiter doesn't block you; it just says "not now" and asks you to retry.

@@ -160,6 +160,7 @@
 - [a placeholder posed as a pick](daily/2026-09-19/new-expressions.md) — 2026-09-19
 - [a planted `json.py` runs on `import json`](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [a plausible-but-wrong guess](daily/2026-07-01/new-expressions.md) — 2026-07-01
+- [a plugin, not a peer](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [a poor carrier for X](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [a poor diagnostic surface](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [a pre-read has to carry the whole narrative itself](daily/2026-11-15/new-expressions.md) — 2026-11-15
@@ -207,6 +208,7 @@
 - [a short note says what is what](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [a shortened path is read against the working directory and leads nowhere](daily/2026-11-24/new-expressions.md) — 2026-11-24
 - [a sign-in may still be good](daily/2026-11-23/new-expressions.md) — 2026-11-23
+- [a silent skip would hide a broken check forever](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [a single source of truth](daily/2026-07-17/new-expressions.md) — 2026-07-17
 - [a singleton, injected once](daily/2026-07-17/new-expressions.md) — 2026-07-17
 - [a skeleton implies data is coming](daily/2026-08-19/new-expressions.md) — 2026-08-19
@@ -504,6 +506,7 @@
 - [byte-identical](daily/2026-06-23/new-expressions.md) — 2026-06-23
 - [(bytes released)](daily/2026-10-30/new-expressions.md) — 2026-10-30
 - [calibration-fragile ↔ calibration-light](daily/2026-06-26/new-expressions.md) — 2026-06-26
+- [call (a run) off](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [call it out](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [call it out / surface it](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [Call out anything whose since date is several days old](daily/2026-11-04/new-expressions.md) — 2026-11-04
@@ -601,6 +604,7 @@
 - [come for free](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [come from sources I can't vouch for](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [comes close to 100%](daily/2026-11-07/new-expressions.md) — 2026-11-07
+- [comes due](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [Commit 2 itself demonstrates the hazard](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [commit fully or keep it simple throughout](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [commit-message material sitting in the code forever](daily/2026-09-11/new-expressions.md) — 2026-09-11
@@ -747,6 +751,7 @@
 - [disregard it, no action needed](daily/2026-08-30/new-expressions.md) — 2026-08-30
 - [distill this session into](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [distinct enough (from X) to justify Y](daily/2026-08-30/new-expressions.md) — 2026-08-30
+- [distinct from](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [distinguishable after the fact](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [dive straight in](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [divergence-prone (-prone)](daily/2026-07-12/new-expressions.md) — 2026-07-12
@@ -816,6 +821,7 @@
 - [drop straight into (something)](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [drop the sentence if false](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [dropped out of the viewer](daily/2026-10-07/new-expressions.md) — 2026-10-07
+- [dropped, never queued](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [Dropping silently was rejected.](daily/2026-08-24/new-expressions.md) — 2026-08-24
 - [drops everything after it as a fragment](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [drops out of](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1032,6 +1038,7 @@
 - [hand-wavy](daily/2026-07-02/new-expressions.md) — 2026-07-02
 - [hand-worked literals, not recomputed with the same formula](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [handed to you the moment it downloads, then dropped](daily/2026-10-19/new-expressions.md) — 2026-10-19
+- [hands back](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [hands over state](daily/2026-11-06/new-expressions.md) — 2026-11-06
 - [hang off (a fixed anchor)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [hang together](daily/2026-09-21/new-expressions.md) — 2026-09-21
@@ -1400,6 +1407,14 @@
 - [Leave the calibration knob](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [leave the test notes in place](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [leaving it invites someone to restore the field](daily/2026-08-31/new-expressions.md) — 2026-08-31
+- [nothing broke, somebody decided](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [owns its quoting](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [Revisit if a real use appears.](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [say "not now"](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [spends agent quota](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [the Herdr meaning wins](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [the unit the user thinks in](daily/2026-12-04/new-expressions.md) — 2026-12-04
+- [without being confused with (a crash)](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - […, leaving the alert window open](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [leaving X alone](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [left ... residue behind](daily/2026-09-02/new-expressions.md) — 2026-09-02

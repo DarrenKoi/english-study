@@ -3118,3 +3118,27 @@
   - 예: Read your own pull request as a stranger would before you ask anyone to review it.
 - **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03/new-expressions.md)
   - 예: Nothing gets deployed until the team lead says go.
+- **call (a run) off** — 사람이 판단해서 진행 중인 것을 취소하다. ≈ cancel, scrap. ↔ go ahead with. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The vendor demo clashed with the release, so we called it off.
+- **comes due** — 기한·차례가 돌아오다(원래 청구·만기). ≈ fall due, kicks in. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The license renewal comes due in March.
+- **distinct from** — ~와 구별되는, 섞이지 않게 따로 분류된. ≈ separate from, as opposed to. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: A timeout is logged as a failure, distinct from a run the user cancelled on purpose.
+- **the Herdr meaning wins** — 충돌하면 이쪽이 우선한다. `X wins` ≈ takes precedence, overrides. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: If the environment variable and the config file disagree, the environment variable wins.
+- **a plugin, not a peer** — 대등한 존재가 아니라 딸린 존재다(우선순위 근거). ≈ subordinate to. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Our team is a support function, not a peer of the product org.
+- **owns its quoting** — 그 선택의 뒷감당까지 스스로 책임진다(`own` = 떠맡다). ≈ is responsible for, is on the hook for. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: If you add a custom hook, you own its maintenance when the API changes.
+- **without being confused with (a crash)** — ~로 오인되지 않고(수동 동명사). ≈ without being mistaken for. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The status code lets the client retry without being confused with a permanent error.
+- **a silent skip would hide a broken check forever** — 조용히 건너뛰면 고장이 영영 묻힌다 — 크게 실패시키는 근거. ≈ fail silently. ↔ fail loudly. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Catching every exception here would hide a broken connection forever, so we let it fail loudly.
+- **Revisit if a real use appears.** — 실제 쓸 곳이 생기면 다시 본다(ADR 메모체). ≈ Deferred pending a concrete use case. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: We're not adding PDF export yet; revisit if a customer actually asks for it.
+- **nothing broke, somebody decided** — 고장이 아니라 누군가의 결정이다. ≈ It was intentional, by design. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: The batch didn't fail last night — nothing broke, somebody decided to pause it.
+- **spends agent quota** — 에이전트 사용 한도를 소모한다. ≈ burns through, eats into. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: Every empty run still spends agent quota, so we added a precheck.
+- **the unit the user thinks in** — 사용자가 머릿속에서 다루는 기본 단위. ≈ the user's mental model. [→ daily](../../daily/2026-12-04/new-expressions.md)
+  - 예: For our customers, the project is the unit they think in, not the individual file.
