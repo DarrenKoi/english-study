@@ -1484,3 +1484,31 @@
   - 예: The login endpoint hands back a short-lived token and a refresh token.
 - **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04/new-expressions.md)
   - 예: The rate limiter doesn't block you; it just says "not now" and asks you to retry.
+- **when you boil it down** — 핵심만 추리면, 결국 따지고 보면. ≈ in a nutshell. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: When you boil it down, most system design interviews are just users, a server, and a database.
+- **underneath the hood (= under the hood)** — 내부적으로, 속을 들여다보면. ≈ internally, behind the scenes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Under the hood, Cassandra writes everything to a memtable before flushing it to disk.
+- **scale to the moon** — 한없이 확장되다(농담조, 문서·면접에선 피함). ≈ scale indefinitely. ↔ hit a ceiling. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: DynamoDB will scale to the moon, but you pay for every read.
+- **tack on (more RAM)** — 대충 덧붙이다, 얹다(근본 해결 아님). ≈ bolt on, add on. ↔ strip out. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: We can't keep tacking on more RAM; at some point we need a second server.
+- **it caps out** — 상한에 걸리다. ≈ max out, plateau. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: A single Postgres instance caps out at around ten thousand writes per second on this hardware.
+- **worst case, you just come across as really smart** — 최악이어도 똑똑해 보이는 정도 — 손해 볼 거 없다는 화법. ≈ it can't hurt. ↔ it could backfire. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Mention the write-ahead log anyway; worst case, you come across as someone who reads the docs.
+- **by all means** — 얼마든지, 꼭 그렇게 하세요. ≈ feel free to, please do. ↔ by no means. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: If you have time before the review, by all means take a look at chapter three.
+- **get you up to speed** — 필요한 수준까지 따라잡게 해 주다. ≈ fill someone in, bring up to date. ↔ fall behind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Let me spend ten minutes getting you up to speed on how the review loop works.
+- **it's worth knowing** — 알아 둘 만하다(worth + -ing). ≈ good to know, worth keeping in mind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: It's worth knowing that B-trees update pages in place while LSM trees only append.
+- **when it comes to (actually doing it)** — ~에 관해서라면, 막상 ~하는 단계가 되면(to + 동명사). ≈ as for, in terms of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: When it comes to picking a database, start from how the data will be read.
+- **the bulk of what you're going to get asked** — ~의 대부분. ≈ most of, the lion's share of. ↔ a fraction of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: The bulk of the work was rewriting chapter three after the review.
+- **aren't stepping on (each other)** — 서로 침범·간섭하지 않다(ACID 격리성의 구어 풀이). ≈ interfere with, step on someone's toes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Each worker gets its own branch so the agents aren't stepping on each other's files.
+- **if you happen to be interviewing at** — 혹시·마침 ~하게 된다면(happen to + 동사). ≈ if by any chance, should you. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: If you happen to be in the office tomorrow, could you check the build machine?
+- **a little bit of a flair** — 약간의 내 색깔(철자 flair; flare 는 섬광). ≈ a personal touch, my own spin. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: I kept the book's structure but added a little bit of a flair from my own interviews.

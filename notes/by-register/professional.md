@@ -3142,3 +3142,15 @@
   - 예: Every empty run still spends agent quota, so we added a precheck.
 - **the unit the user thinks in** — 사용자가 머릿속에서 다루는 기본 단위. ≈ the user's mental model. [→ daily](../../daily/2026-12-04/new-expressions.md)
   - 예: For our customers, the project is the unit they think in, not the individual file.
+- **by all means** — 얼마든지, 꼭 그렇게 하세요. ≈ feel free to, please do. ↔ by no means. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: If you have time before the review, by all means take a look at chapter three.
+- **get you up to speed** — 필요한 수준까지 따라잡게 해 주다. ≈ fill someone in, bring up to date. ↔ fall behind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Let me spend ten minutes getting you up to speed on how the review loop works.
+- **it's worth knowing** — 알아 둘 만하다(worth + -ing). ≈ good to know, worth keeping in mind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: It's worth knowing that B-trees update pages in place while LSM trees only append.
+- **when it comes to (actually doing it)** — ~에 관해서라면, 막상 ~하는 단계가 되면(to + 동명사). ≈ as for, in terms of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: When it comes to picking a database, start from how the data will be read.
+- **the bulk of what you're going to get asked** — ~의 대부분. ≈ most of, the lion's share of. ↔ a fraction of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: The bulk of the work was rewriting chapter three after the review.
+- **at scale** — 대규모 환경에서(작을 땐 안 보이던 문제가 드러난다는 함의). ≈ under heavy load. ↔ on a single machine. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: At scale, a one-in-a-million bug happens several times a day.

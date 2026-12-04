@@ -2712,3 +2712,11 @@
   - 예: The login endpoint hands back a short-lived token and a refresh token.
 - **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04/new-expressions.md)
   - 예: The rate limiter doesn't block you; it just says "not now" and asks you to retry.
+- **underneath the hood (= under the hood)** — 내부적으로, 속을 들여다보면. ≈ internally, behind the scenes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Under the hood, Cassandra writes everything to a memtable before flushing it to disk.
+- **it caps out** — 상한에 걸리다. ≈ max out, plateau. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: A single Postgres instance caps out at around ten thousand writes per second on this hardware.
+- **at scale** — 대규모 환경에서(작을 땐 안 보이던 문제가 드러난다는 함의). ≈ under heavy load. ↔ on a single machine. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: At scale, a one-in-a-million bug happens several times a day.
+- **aren't stepping on (each other)** — 서로 침범·간섭하지 않다(ACID 격리성의 구어 풀이). ≈ interfere with, step on someone's toes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+  - 예: Each worker gets its own branch so the agents aren't stepping on each other's files.
