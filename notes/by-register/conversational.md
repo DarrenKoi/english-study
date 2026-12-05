@@ -1512,3 +1512,7 @@
   - 예: If you happen to be in the office tomorrow, could you check the build machine?
 - **a little bit of a flair** — 약간의 내 색깔(철자 flair; flare 는 섬광). ≈ a personal touch, my own spin. [→ daily](../../daily/2026-12-05/new-expressions.md)
   - 예: I kept the book's structure but added a little bit of a flair from my own interviews.
+- **go back and forth with (someone) on (something)** — 몇 차례 의견을 주고받으며 좁혀 가다(with 사람, on 주제). ≈ hash it out, iterate with. ↔ settle it in one pass. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: We went back and forth with the vendor on the column names for a week.
+- **out of credits until (time)** — 사용 한도에 걸려 그 시각까지 못 쓴다. ≈ hit its usage limit, rate-limited. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: The API key is out of credits until midnight, so the nightly job will run tomorrow.

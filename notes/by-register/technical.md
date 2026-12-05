@@ -2720,3 +2720,17 @@
   - 예: At scale, a one-in-a-million bug happens several times a day.
 - **aren't stepping on (each other)** — 서로 침범·간섭하지 않다(ACID 격리성의 구어 풀이). ≈ interfere with, step on someone's toes. [→ daily](../../daily/2026-12-05/new-expressions.md)
   - 예: Each worker gets its own branch so the agents aren't stepping on each other's files.
+- **fast-forward the branch onto main** — merge commit 없이 브랜치를 main 끝에 이어 붙이다. ≈ merge into main, land on main. ↔ keep it on its own branch. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: Once the reviewer signs off, I'll fast-forward the branch onto main and delete it.
+- **Main moved since the branch started** — 브랜치를 딴 뒤 main 에 새 커밋이 쌓였다. ≈ main is ahead of the branch. ↔ the branch is up to date with main. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: Main has moved since you branched, so rebase before you open the PR.
+- **comes back as a bare 500 (with no message)** — 설명 없이 상태 코드만 덩그러니 돌아온다. ≈ an opaque error. ↔ a descriptive error. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: If the index is missing, the request comes back as a bare 500 and the user has no idea why.
+- **superseded by** — ~로 대체됨(철자 -sede). ≈ replaced by, deprecated in favor of. ↔ still in use. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: The unique recipe list is superseded by the in_snapshot flag and will be removed next release.
+- **refuses to boot unless ...** — 전제 조건이 없으면 일부러 기동을 거부한다. ≈ won't start without, fails fast. ↔ starts anyway with defaults. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: The service refuses to start unless the database URL is set.
+- **I kept both sides** — 머지 충돌에서 양쪽 변경을 다 살렸다. ≈ combined the changes. ↔ took ours / took theirs. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: Both branches added a row to the same table, so I kept both sides.
+- **work test-first** — 테스트를 먼저 쓰고 실패를 본 뒤 구현하다. ≈ TDD, write the test first. ↔ add tests after the fact. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: I worked test-first, so every new branch in the parser has a test that failed before the fix.

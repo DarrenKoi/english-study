@@ -3154,3 +3154,17 @@
   - 예: The bulk of the work was rewriting chapter three after the review.
 - **at scale** — 대규모 환경에서(작을 땐 안 보이던 문제가 드러난다는 함의). ≈ under heavy load. ↔ on a single machine. [→ daily](../../daily/2026-12-05/new-expressions.md)
   - 예: At scale, a one-in-a-million bug happens several times a day.
+- **changes that reach outside the feature** — 기능 경계를 넘어 공용 코드까지 닿는 변경. ≈ touch shared code, a wider blast radius. ↔ stay inside the feature. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: Most of the diff is local, but the change to the shared search helper reaches outside the feature.
+- **send (it) back to the author before merging** — 리뷰 지적을 작성자에게 돌려보내 고치게 하다. ≈ bounce it back, request changes. ↔ approve it as is. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: The tests don't cover the empty case, so I'm sending it back to the author.
+- **That report was written before my correction reached the author** — 그 보고는 내 정정이 닿기 전에 쓰인 것이다(시점 차이만 짚는 완곡한 말). ≈ our messages crossed, that's out of date. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: That report was written before my correction reached the author, so I'll wait for the next one.
+- **What still needs an answer** — 아직 답이 필요한 것(보고 끝 소제목). ≈ open questions, pending confirmation. ↔ settled items. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: What still needs an answer from the vendor: the exact family names and the unit of dur_min.
+- **Every finding is verified fixed and nothing regressed** — 지적은 모두 고쳐진 게 확인됐고 회귀도 없다. ≈ all clear, no regressions found. ↔ a regression slipped in. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: Every finding is verified fixed and nothing regressed, so this is ready to merge.
+- **take each one through review as soon as it finishes** — 끝나는 대로 하나씩 리뷰 절차에 태우다. ≈ run each one through. ↔ batch them up. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: I'll take each branch through review as soon as its tests pass.
+- **on its first fix round** — 리뷰→수정 첫 회차 중이다. ≈ iteration, pass. ↔ final round. [→ daily](../../daily/2026-12-06/new-expressions.md)
+  - 예: The PR is on its second fix round, and the reviewer has only two nits left.
