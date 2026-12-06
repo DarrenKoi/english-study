@@ -2734,3 +2734,11 @@
   - 예: Both branches added a row to the same table, so I kept both sides.
 - **work test-first** — 테스트를 먼저 쓰고 실패를 본 뒤 구현하다. ≈ TDD, write the test first. ↔ add tests after the fact. [→ daily](../../daily/2026-12-06/new-expressions.md)
   - 예: I worked test-first, so every new branch in the parser has a test that failed before the fix.
+- **point the prompt at what's actually there** — 설정·프롬프트가 실제 존재하는 대상을 보도록 고치다. point A at B = A 를 B 로 향하게. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The config still points at the old database, so let's point it at the new one before we deploy.
+- **pick up X first** — (PATH·설정 순서상) X 를 먼저 잡다. ≈ resolve to X. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: Cron jobs don't load your shell profile, so they pick up the system Python first.
+- **No name clash** — 이름 충돌 없음(메모체). ≈ name collision, naming conflict. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: I checked the existing plugins first: no name clash, so we can keep the name.
+- **leftover worktrees** — 정리되지 않고 남은 worktree 들. leftover = 쓰고 남은. ≈ stray, orphaned. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: I removed the leftover containers from yesterday's test run.

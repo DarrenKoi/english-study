@@ -3168,3 +3168,13 @@
   - 예: I'll take each branch through review as soon as its tests pass.
 - **on its first fix round** — 리뷰→수정 첫 회차 중이다. ≈ iteration, pass. ↔ final round. [→ daily](../../daily/2026-12-06/new-expressions.md)
   - 예: The PR is on its second fix round, and the reviewer has only two nits left.
+- **should still work, but I haven't tried it** — 아마 될 텐데 직접 확인은 안 했다. 추정과 검증을 분리하는 보고. ↔ I've confirmed it works. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The old export button should still work, but I haven't tried it since the upgrade.
+- **as you chose** — 선택하신 대로. 하지 않은 일이 상대 선택에 따른 것임을 밝힘. ≈ as you asked, as agreed. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: I left the old branch in place, as you chose, so nothing has been deleted.
+- **Two fixes would work: ...** — 두 가지 해결책이 가능하다(선택은 상대에게). would 로 아직 안 했음을 표시. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: Two fixes would work: raise the timeout, or split the job into smaller batches.
+- **stale statements that contradict today's edits** — 최신 수정과 모순되는 낡은 서술. stale = 시효 지난. ≈ outdated. ↔ up to date. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The README still has stale statements that contradict the new install steps.
+- **nothing blocking was found** — 진행을 막을 문제는 발견되지 않았다. ≈ no blockers. ↔ found a blocker. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: I reviewed the migration, and nothing blocking was found, just two minor naming nits.

@@ -1516,3 +1516,17 @@
   - 예: We went back and forth with the vendor on the column names for a week.
 - **out of credits until (time)** — 사용 한도에 걸려 그 시각까지 못 쓴다. ≈ hit its usage limit, rate-limited. [→ daily](../../daily/2026-12-06/new-expressions.md)
   - 예: The API key is out of credits until midnight, so the nightly job will run tomorrow.
+- **which is suspiciously fast** — 결과가 너무 좋아 오히려 의심스럽다. ≈ too good to be true. ↔ about what I'd expect. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The test suite passed in two seconds, which is suspiciously fast for 400 tests.
+- **It isn't stuck. It's slow because ...** — 멈춘 게 아니라 ~때문에 느린 것. 오해를 먼저 부정하고 원인을 댄다. ↔ it's hung. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The page isn't broken. It's slow because it loads every image at full size.
+- **carries on after each failure** — 실패해도 멈추지 않고 계속 진행한다. ≈ keeps going. ↔ bails out, fails fast. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The import script logs the bad rows and carries on with the rest of the file.
+- **so you haven't noticed** — 그래서 지금까지 못 느끼셨던 것. 상대가 몰랐던 이유를 구조 탓으로 돌리는 배려. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: The backup job writes to a separate disk, so you haven't noticed it failing.
+- **from start to finish** — 처음부터 끝까지(전 과정). ≈ end to end, all the way through. [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: Let's walk through the signup flow from start to finish before the demo.
+- **That's fine for X like these that ...** — 이런 조건의 X 라면 괜찮다(범위 한정 허용). ↔ I wouldn't do that for X that ... [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: Skipping the review is fine for typo fixes like these that don't touch any logic.
+- **Want me to?** — 제가 해 드릴까요?(이유를 댄 뒤 짧은 허락 요청). ≈ Shall I?, Should I go ahead? [→ daily](../../daily/2026-12-07/new-expressions.md)
+  - 예: I can clean up the old branches too. Want me to?
