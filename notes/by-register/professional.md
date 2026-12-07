@@ -3178,3 +3178,25 @@
   - 예: The README still has stale statements that contradict the new install steps.
 - **nothing blocking was found** — 진행을 막을 문제는 발견되지 않았다. ≈ no blockers. ↔ found a blocker. [→ daily](../../daily/2026-12-07/new-expressions.md)
   - 예: I reviewed the migration, and nothing blocking was found, just two minor naming nits.
+- **a conclusion, not a table of contents** — 목차가 아니라 결론. 요약 줄 작성 원칙. ≈ lead with the takeaway. ↔ a list of topics. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Your executive summary should be a conclusion, not a table of contents, so lead with what we decided.
+- **This applies beyond one doc** — 문서 하나에만 해당하지 않는다, 공통 규칙으로 올리자. ≈ this isn't specific to X. ↔ a one-off. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: This applies beyond the login page, so let's move the validation into the shared form component.
+- **stay as reported** — 이미 보고한 그대로 남는다. ≈ remain as submitted. ↔ get revised. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: We only fixed the typo, so the figures stay as reported to the board last week.
+- **overstated** — 과장된(근거 대비 주장이 큼). ≈ inflated, a stretch. ↔ understated, conservative. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The deck overstated the savings, since automating 90% of requests doesn't cut 90% of the hours.
+- **traces back to a specific deliverable** — 숫자마다 근거 산출물로 거슬러 올라간다. ≈ is backed by, maps to. ↔ pulled out of thin air. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Every number in the forecast traces back to a signed contract.
+- **before drafting** — 초안 쓰기 전에(자료부터 읽는다). ≈ before writing it up, prior to drafting. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: I'm going through last quarter's notes before drafting the proposal.
+- **quoting the page where possible** — 가능한 곳은 원문을 인용해서. ≈ citing the source, with direct quotes. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Summarize the policy changes, quoting the handbook where possible.
+- **answer precisely** — 정확하게 답하라. ≈ be specific, give an exact answer. ↔ give a ballpark. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Please answer precisely: which version introduced the change?
+- **markup over the provider's price** — 공급자 가격에 얹는 웃돈. ≈ margin, surcharge. ↔ discount, at cost. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The reseller adds a 10% markup over the list price.
+- **pay-as-you-go beyond the included credits** — 포함 크레딧을 넘으면 쓴 만큼 지불. ≈ usage-based billing, metered. ↔ flat-rate, prepaid. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Once you use up the free tier, you pay as you go at the standard rate.
+- **not meaningful for a PoC report** — PoC 보고서에는 의미 없는(지표를 빼는 이유). ≈ doesn't tell us much, not a useful signal. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: I dropped the page-view chart because it isn't meaningful for an internal tool.

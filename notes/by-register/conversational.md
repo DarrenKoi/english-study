@@ -1530,3 +1530,13 @@
   - 예: Skipping the review is fine for typo fixes like these that don't touch any logic.
 - **Want me to?** — 제가 해 드릴까요?(이유를 댄 뒤 짧은 허락 요청). ≈ Shall I?, Should I go ahead? [→ daily](../../daily/2026-12-07/new-expressions.md)
   - 예: I can clean up the old branches too. Want me to?
+- **This applies beyond one doc** — 문서 하나에만 해당하지 않는다, 공통 규칙으로 올리자. ≈ this isn't specific to X. ↔ a one-off. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: This applies beyond the login page, so let's move the validation into the shared form component.
+- **slightly overflows at the bottom** — 아래쪽이 조금 넘친다(레이아웃). ≈ spill over, get clipped. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The last cell slightly overflows at the bottom, so I'll drop the font to 12pt.
+- **runs past the bottom of** — ~의 아래 끝선을 넘어간다. ≈ extends beyond, goes off the edge. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The chart legend runs past the bottom of the card on small screens.
+- **pushed off the slide** — 다른 요소에 밀려 장표 밖으로 나갔다. ≈ bumped off, displaced. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Adding the third row pushed the caption off the page.
+- **pay-as-you-go beyond the included credits** — 포함 크레딧을 넘으면 쓴 만큼 지불. ≈ usage-based billing, metered. ↔ flat-rate, prepaid. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Once you use up the free tier, you pay as you go at the standard rate.

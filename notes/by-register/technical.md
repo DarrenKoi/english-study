@@ -2742,3 +2742,17 @@
   - 예: I checked the existing plugins first: no name clash, so we can keep the name.
 - **leftover worktrees** — 정리되지 않고 남은 worktree 들. leftover = 쓰고 남은. ≈ stray, orphaned. [→ daily](../../daily/2026-12-07/new-expressions.md)
   - 예: I removed the leftover containers from yesterday's test run.
+- **changed nothing else** — 리빌드·수정 뒤 다른 곳은 안 바뀌었다는 확인. ≈ had no side effects. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: I diffed the output to confirm the refactor changed nothing else.
+- **slightly overflows at the bottom** — 아래쪽이 조금 넘친다(레이아웃). ≈ spill over, get clipped. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The last cell slightly overflows at the bottom, so I'll drop the font to 12pt.
+- **runs past the bottom of** — ~의 아래 끝선을 넘어간다. ≈ extends beyond, goes off the edge. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: The chart legend runs past the bottom of the card on small screens.
+- **pushed off the slide** — 다른 요소에 밀려 장표 밖으로 나갔다. ≈ bumped off, displaced. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Adding the third row pushed the caption off the page.
+- **quoting the page where possible** — 가능한 곳은 원문을 인용해서. ≈ citing the source, with direct quotes. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Summarize the policy changes, quoting the handbook where possible.
+- **breaking change** — 하위 호환을 깨는 변경. ≈ backward-incompatible change. ↔ backward-compatible change. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Removing the `msr` field would be a breaking change for every downstream consumer.
+- **stop tracking ... (local-only)** — git 관리에서 빼다(파일은 남김). ≈ untrack, remove from version control. ↔ start tracking. [→ daily](../../daily/2026-12-08/new-expressions.md)
+  - 예: Let's stop tracking the build folder and add it to `.gitignore`.

@@ -1202,7 +1202,10 @@
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/2e73220c-7e72-482e-86c0-c33715235408.jsonl": 2154,
     "-Users-daeyoung-Codes-pm-notes/4cf1d714-be20-491e-93e7-3effcc1dcc52.jsonl": 476,
     "-Users-daeyoung-Codes-english-study/02f2f874-0eeb-43e7-984a-1ed2aee6b240.jsonl": 231,
-    "-Users-daeyoung-Codes-pm-notes/41894f2d-fec3-4528-bbe9-e665dd07357d/subagents/agent-a77af388532554f10.jsonl": 50
+    "-Users-daeyoung-Codes-pm-notes/41894f2d-fec3-4528-bbe9-e665dd07357d/subagents/agent-a77af388532554f10.jsonl": 50,
+    "-Users-daeyoung-Codes-pm-notes/3fe27d29-e626-4524-8134-ccba2d2e643a.jsonl": 1214,
+    "-Users-daeyoung-Codes-auto-recipe-creator/723f136e-5410-4985-b920-89385d490809/subagents/agent-aa4df1c70126ed435.jsonl": 25,
+    "-Users-daeyoung-Codes-auto-recipe-creator/723f136e-5410-4985-b920-89385d490809/subagents/agent-aa4630031d6c77bbd.jsonl": 25
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1457,7 +1460,7 @@
     "pm_notes/docs/superpowers/specs/2026-07-28-ai-terms-html-reader-design.md": "pm_notes/docs/superpowers/specs/2026-07-28-ai-terms-html-reader-design.md:1791182032.318329:10672",
     "skewnono_v3_nuxt/docs/superpowers/specs/2026-07-28-idp-image-info-boolean-columns-design.md": "skewnono_v3_nuxt/docs/superpowers/specs/2026-07-28-idp-image-info-boolean-columns-design.md:1785222925.159243:11835",
     "skewnono_v3_nuxt/docs/datatables/skewnono_logging.txt": "skewnono_v3_nuxt/docs/datatables/skewnono_logging.txt:1787174554.3008296:10728",
-    "skewnono_v3_nuxt/docs/datatables/README.md": "skewnono_v3_nuxt/docs/datatables/README.md:1796022578.9968429:13521",
+    "skewnono_v3_nuxt/docs/datatables/README.md": "skewnono_v3_nuxt/docs/datatables/README.md:1796623106.500768:13874",
     "skewnono_v3_nuxt/docs/handoff/handoff-2026-07-27-opensearch-logging-activity.md": "skewnono_v3_nuxt/docs/handoff/handoff-2026-07-27-opensearch-logging-activity.md:1785153297.394354:9556",
     "skewnono_v3_nuxt/docs/superpowers/plans/2026-07-27-opensearch-logging-activity.md": "skewnono_v3_nuxt/docs/superpowers/plans/2026-07-27-opensearch-logging-activity.md:1785131816.754487:74126",
     "skewnono_v3_nuxt/docs/superpowers/plans/2026-07-29-skewvoir-fdc-graph-view-toggle.md": "skewnono_v3_nuxt/docs/superpowers/plans/2026-07-29-skewvoir-fdc-graph-view-toggle.md:1785323228.7908304:30628",
@@ -1601,7 +1604,7 @@
     "auto_recipe_creator/docs/project_script/align_tuning_agent_1p.md": "auto_recipe_creator/docs/project_script/align_tuning_agent_1p.md:1787704665.409081:3809",
     "skewnono_v3_nuxt/docs/superpowers/plans/2026-08-01-scheduler-runtime.md": "skewnono_v3_nuxt/docs/superpowers/plans/2026-08-01-scheduler-runtime.md:1787483776.6639402:92330",
     "skewnono_v3_nuxt/docs/datatables/hitachi/chat_rag_contract.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/chat_rag_contract.txt:1791674309.2187054:33780",
-    "skewnono_v3_nuxt/docs/datatables/hitachi/meas_hist.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/meas_hist.txt:1793775306.4103665:27201",
+    "skewnono_v3_nuxt/docs/datatables/hitachi/meas_hist.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/meas_hist.txt:1796623106.5009918:27256",
     "skewnono_v3_nuxt/docs/datatables/veritysem/README.md": "skewnono_v3_nuxt/docs/datatables/veritysem/README.md:1796022578.9971874:3580",
     "skewnono_v3_nuxt/docs/datatables/provision/README.md": "skewnono_v3_nuxt/docs/datatables/provision/README.md:1796022578.9969873:3628",
     "skewnono_v3_nuxt/docs/datatables/hitachi/storage_ppid.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/storage_ppid.txt:1787483776.6622112:2059",
@@ -1913,11 +1916,14 @@
     "arc-engine/docs/reference/aila.md": "arc-engine/docs/reference/aila.md:1795815184.4620802:9894",
     "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hw_monitor.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hw_monitor.txt:1796022578.9972703:3949",
     "skewnono_v3_nuxt/docs/datatables/provision/provision_hw_monitor.txt": "skewnono_v3_nuxt/docs/datatables/provision/provision_hw_monitor.txt:1796022578.9970772:1335",
-    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/README.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/README.md:1796196298.1200323:5084",
+    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/README.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/README.md:1796624549.1277528:5340",
     "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/03-loader-spec.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/03-loader-spec.md:1796021581.0884323:8243",
     "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/02-raw-data-search.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/02-raw-data-search.md:1796021581.0883224:9067",
     "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/01-skewvoir-fields.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/01-skewvoir-fields.md:1796021581.0882347:11942",
-    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/04-loader-checklist.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/04-loader-checklist.md:1796196298.119688:25499"
+    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/04-loader-checklist.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/04-loader-checklist.md:1796196298.119688:25499",
+    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/reply-log.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/reply-log.md:1796624549.1280417:4260",
+    "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/05-home-connection-check.md": "skewnono_v3_nuxt/docs/office-migration/amat-skewvoir-261130/05-home-connection-check.md:1796624549.1274433:6425",
+    "skewnono_v3_nuxt/docs/datatables/veritysem/meas_hist.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/meas_hist.txt:1796623106.5011532:4059"
   },
-  "last_run": "2026-12-07"
+  "last_run": "2026-12-08"
 }
