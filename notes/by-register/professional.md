@@ -3200,3 +3200,13 @@
   - 예: Once you use up the free tier, you pay as you go at the standard rate.
 - **not meaningful for a PoC report** — PoC 보고서에는 의미 없는(지표를 빼는 이유). ≈ doesn't tell us much, not a useful signal. [→ daily](../../daily/2026-12-08/new-expressions.md)
   - 예: I dropped the page-view chart because it isn't meaningful for an internal tool.
+- **end with that question in a paragraph of its own** — 승인 질문을 따로 떼어 단독 문단으로 끝맺어라. ≈ on its own line, set it apart. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Put the decision you need from them in a paragraph of its own at the end of the email.
+- **Edits that look harmless can let changes merge unreviewed.** — 무해해 보이는 수정이 리뷰 없는 병합을 허용한다. `let + O + 동사원형`. ≈ innocuous-looking changes. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Settings that look harmless can let traffic bypass the firewall, so review them like code.
+- **the costliest reviews** — 가장 비싼(시간·자원) 리뷰. ≈ the most expensive, the heaviest. ↔ the cheapest. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Full regression runs are the costliest checks we have, so we only trigger them before a release.
+- **as closely as what we know allows** — 아는 범위가 허락하는 만큼 가깝게. 노력의 상한을 지식으로 긋는다. ≈ to the extent our knowledge permits. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: We matched the production config as closely as our access allowed.
+- **none of which apply to** — 목록 전체를 받아 '하나도 해당 없음'으로 맺는 관계대명사. ≈ we need none of these. ↔ all of which apply. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: The library supports sharding, replication and offline sync, none of which we need yet.

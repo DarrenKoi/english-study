@@ -1540,3 +1540,15 @@
   - 예: Adding the third row pushed the caption off the page.
 - **pay-as-you-go beyond the included credits** — 포함 크레딧을 넘으면 쓴 만큼 지불. ≈ usage-based billing, metered. ↔ flat-rate, prepaid. [→ daily](../../daily/2026-12-08/new-expressions.md)
   - 예: Once you use up the free tier, you pay as you go at the standard rate.
+- **I couldn't summarize it because there is no README.md at the repo root.** — 결과→원인 순으로 못 한 일을 보고. ≈ I wasn't able to ~. ↔ I've summarized it below. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: I couldn't run the migration because the staging database was still locked by last night's backup.
+- **Tell me the right file name or path, or let me run a quick `ls` to find it** — 정보를 주거나, 내가 직접 찾게 허락하거나 두 길 제시. ≈ Either point me to X, or I can ~. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Send me the exact error message, or let me take a quick look at the logs myself.
+- **what this repo holds** — 이 저장소에 무엇이 들어 있는지. `hold` = 담고 있다(구어). ≈ what's in ~, what ~ contains. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Before we archive the old drive, can you check what each folder holds?
+- **This changes how you ask, not how often.** — 방식을 바꾸는 거지 횟수를 바꾸는 게 아니다. 생략으로 범위를 좁힌다. ≈ This affects the format, not the frequency. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: The new template changes how you report incidents, not how often.
+- **in plain words** — 쉬운 말로, 꾸밈없이. ≈ in plain English, in layman's terms. ↔ in jargon. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Explain the outage to the sales team in plain words; they don't need the stack trace.
+- **don't skip because it 'looks like a one-liner'** — 간단해 보인다고 절차를 건너뛰지 마라. ≈ just because it seems trivial. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Write a test for it anyway; even fixes that look like one-liners break things.

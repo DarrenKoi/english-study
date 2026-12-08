@@ -2756,3 +2756,13 @@
   - 예: Removing the `msr` field would be a breaking change for every downstream consumer.
 - **stop tracking ... (local-only)** — git 관리에서 빼다(파일은 남김). ≈ untrack, remove from version control. ↔ start tracking. [→ daily](../../daily/2026-12-08/new-expressions.md)
   - 예: Let's stop tracking the build folder and add it to `.gitignore`.
+- **search for other spellings** — 대소문자·표기 변형까지 찾아보다. ≈ variants, case variations. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: The search came back empty, so try other spellings like "e-mail" and "E-Mail" before we assume the field is missing.
+- **Never call it yourself: only a line that the user types starts it.** — 직접 호출 금지, 사용자 입력만이 트리거. ≈ user-initiated only. ↔ runs automatically. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Don't deploy this from the scheduler: only a release tag pushed by a maintainer starts it.
+- **a picture of a chart loses hover, data inspection and per-value comments** — 차트를 그림으로 만들면 상호작용을 잃는다. 무생물 주어 + `lose`. ≈ gets flattened. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: A screenshot of the dashboard loses the live filters and drill-down, so share the link instead.
+- **tear the worktree down** — 임시 환경을 걷어내다. 대명사면 `tear it down`. ≈ clean up. ↔ set up / spin up. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: The test fixture creates a temporary database and tears it down after each run.
+- **sweeps another session's half-finished edits into your commit** — 남의 미완성 수정까지 쓸어 담는다. ≈ pull in, drag in. [→ daily](../../daily/2026-12-09/new-expressions.md)
+  - 예: Running `git add .` swept my debug prints into the release commit.

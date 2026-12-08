@@ -159,6 +159,7 @@
 - [A pass is not proof of a valid file](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [a PASS only proves the script ran](daily/2026-08-28/new-expressions.md) — 2026-08-28
 - [a pass-through, not a reimplementation](daily/2026-09-25/new-expressions.md) — 2026-09-25
+- [a picture of a chart loses hover, data inspection and per-value comments](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [a placeholder posed as a pick](daily/2026-09-19/new-expressions.md) — 2026-09-19
 - [a planted `json.py` runs on `import json`](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [a plausible-but-wrong guess](daily/2026-07-01/new-expressions.md) — 2026-07-01
@@ -360,6 +361,7 @@
 - [arm / disarm (a timer)](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [arming a waiter on it](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [as a stranger would](daily/2026-12-03/new-expressions.md) — 2026-12-03
+- [as closely as what we know allows](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [as decisions crystallise](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [as many times as you like](daily/2026-10-01/new-expressions.md) — 2026-10-01
 - [as of the generation time](daily/2026-11-06/new-expressions.md) — 2026-11-06
@@ -817,6 +819,7 @@
 - [don't over-read (it)](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [Don't silently work around it.](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [Don't skimp on size contrast](daily/2026-11-15/new-expressions.md) — 2026-11-15
+- [don't skip because it 'looks like a one-liner'](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [double-shifted](daily/2026-09-02/new-expressions.md) — 2026-09-02
 - [doubles as](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [downstream consumer](daily/2026-06-28/new-expressions.md) — 2026-06-28
@@ -856,10 +859,12 @@
 - [edit the fleet without a code deploy](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [edited in PowerPoint without fighting it](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [editing existing notes still means driving the app's UI](daily/2026-11-25/new-expressions.md) — 2026-11-25
+- [Edits that look harmless can let changes merge unreviewed.](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [Either is allowed.](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [Enabling complex workflows](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [encode a state that expires](daily/2026-07-23/new-expressions.md) — 2026-07-23
 - [end up (somewhere)](daily/2026-09-20/new-expressions.md) — 2026-09-20
+- [end with that question in a paragraph of its own](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [endpoint ergonomics](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [ends it early](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [enhancing ... with modern AI tools](daily/2026-11-30/new-expressions.md) — 2026-11-30
@@ -1131,6 +1136,7 @@
 - [I am siding with the minority](daily/2026-11-16/new-expressions.md) — 2026-11-16
 - [I can't tell (from home) whether it should read A or B](daily/2026-10-26/new-expressions.md) — 2026-10-26
 - [I checked this by reading the config, not by building the offline bundle.](daily/2026-10-21/new-expressions.md) — 2026-10-21
+- [I couldn't summarize it because there is no README.md at the repo root.](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [I did not invent a cadence.](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [I did not observe a 429.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [I did not re-run the browser check, since the change is sentence text in a pure function.](daily/2026-10-22/new-expressions.md) — 2026-10-22
@@ -1172,6 +1178,7 @@
 - [I'm leaving out X because …](daily/2026-11-11/new-expressions.md) — 2026-11-11
 - [I'm reading them in chunks](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [I'm torn between X and Y](daily/2026-11-23/new-expressions.md) — 2026-11-23
+- [in plain words](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [It isn't stuck. It's slow because ...](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [I've got the full picture.](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [I've mapped the flow](daily/2026-10-23/new-expressions.md) — 2026-10-23
@@ -1430,6 +1437,15 @@
 - [Leave the calibration knob](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [leave the test notes in place](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [leaving it invites someone to restore the field](daily/2026-08-31/new-expressions.md) — 2026-08-31
+- [Never call it yourself: only a line that the user types starts it.](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [none of which apply to](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [search for other spellings](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [sweeps another session's half-finished edits into your commit](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [tear the worktree down](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [Tell me the right file name or path, or let me run a quick `ls` to find it](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [the costliest reviews](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [This changes how you ask, not how often.](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [what this repo holds](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - […, leaving the alert window open](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [leaving X alone](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [left ... residue behind](daily/2026-09-02/new-expressions.md) — 2026-09-02
