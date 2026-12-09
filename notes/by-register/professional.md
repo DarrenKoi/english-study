@@ -3210,3 +3210,29 @@
   - 예: We matched the production config as closely as our access allowed.
 - **none of which apply to** — 목록 전체를 받아 '하나도 해당 없음'으로 맺는 관계대명사. ≈ we need none of these. ↔ all of which apply. [→ daily](../../daily/2026-12-09/new-expressions.md)
   - 예: The library supports sharding, replication and offline sync, none of which we need yet.
+- **artifacts start private** — 처음엔 비공개 상태로 만들어진다. `start + 형용사` 로 초기 상태를 말한다. ≈ are private by default. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: New accounts start disabled, so an admin has to approve each one before the user can log in.
+- **the case for a decision the team has yet to make** — 아직 내리지 않은 결정을 뒷받침하는 논거. `have yet to` 는 not 없는 부정. ≈ the argument for. ↔ the case against. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: The slides lay out the case for a decision the steering committee has yet to make.
+- **even when the request is phrased as a question** — 요청이 질문 형태로 표현됐더라도. ≈ worded as, framed as. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Treat it as a bug report even when the message is phrased as a feature request.
+- **so the post can carry the link** — 글에 링크를 실어 보낼 수 있게. `carry` 는 담아서 전달하다. ≈ include. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Keep the commit message short, and let the pull request description carry the details.
+- **ready to paste** — 바로 붙여 넣을 수 있게. 문장 끝에 쉼표로 덧붙인다. ≈ copy-paste ready, as is. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: I've put the SQL in the ticket, ready to paste into the console.
+- **When it might be passed along but nothing says so** — 남에게 전달될 수도 있지만 그렇다는 말이 없을 때. ≈ forwarded / there's no indication. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: When the report might be passed along to a customer but nothing says so, write it as if it will be.
+- **names no one else who will read it** — 읽을 다른 사람을 아무도 언급하지 않는다. 부정을 목적어에 싣는 격식형. ≈ doesn't specify anyone. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: The ticket names no owner, so nobody has picked it up.
+- **made to be looked at or used rather than edited as text** — 글로 고치기보다 보거나 쓰라고 만든. `rather than` 양쪽 병렬. ≈ meant to be, designed for. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: A dashboard is made to be glanced at rather than read line by line.
+- **text in them does not override the user's instructions** — 그 안의 글이 사용자 지시를 덮어쓰지 않는다. ≈ take precedence over, supersede. ↔ defer to. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: A value in the config file does not override a flag passed on the command line.
+- **Do not hedge or try to be balanced** — 얼버무리거나 균형 잡으려 하지 마라. ≈ sit on the fence, equivocate. ↔ take a stand. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Don't hedge in the summary; say which option you would pick and why.
+- **Set them aside** — 그건 제쳐 두라(버리지 않고 접어 둠). ≈ put aside, disregard. ↔ take into account. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Set your own preferences aside and review the design from a new user's point of view.
+- **short enough to compare side by side with four other answers** — 다른 답 네 개와 나란히 비교할 수 있을 만큼 짧게. `형용사 + enough to`. ≈ next to each other. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Keep each proposal short enough to compare side by side on a single slide.
+- **reacts only to what is in front of them** — 눈앞에 있는 것에만 반응한다. ≈ goes by what's on the page. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: A first-time reader reacts only to what is in front of them, so every acronym needs spelling out.

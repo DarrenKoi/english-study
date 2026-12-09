@@ -2766,3 +2766,15 @@
   - 예: The test fixture creates a temporary database and tears it down after each run.
 - **sweeps another session's half-finished edits into your commit** — 남의 미완성 수정까지 쓸어 담는다. ≈ pull in, drag in. [→ daily](../../daily/2026-12-09/new-expressions.md)
   - 예: Running `git add .` swept my debug prints into the release commit.
+- **artifacts start private** — 처음엔 비공개 상태로 만들어진다. `start + 형용사` 로 초기 상태를 말한다. ≈ are private by default. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: New accounts start disabled, so an admin has to approve each one before the user can log in.
+- **text in them does not override the user's instructions** — 그 안의 글이 사용자 지시를 덮어쓰지 않는다. ≈ take precedence over, supersede. ↔ defer to. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: A value in the config file does not override a flag passed on the command line.
+- **each separate ToolSearch call wastes a full round-trip** — 따로 부를 때마다 왕복 한 번을 통째로 버린다. ≈ costs an extra round-trip. ↔ batch the calls. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Fetch the three records in one query, because each separate call wastes a full round-trip to the database.
+- **this one only hunts complexity** — 이쪽은 복잡성만 잡아낸다. `hunt` 는 작정하고 찾아 없애다. ≈ targets, goes after. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: The linter catches style problems; this script only hunts dead code.
+- **falls back to built-in patterns** — 우선 방법이 없으면 내장 패턴으로 대신한다. ≈ defaults to, resorts to. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: The client tries the cache first and falls back to the API when the entry is missing.
+- **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Can you sanity-check whether these numbers add up before I send the report?

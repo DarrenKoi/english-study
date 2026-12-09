@@ -1552,3 +1552,15 @@
   - 예: Explain the outage to the sales team in plain words; they don't need the stack trace.
 - **don't skip because it 'looks like a one-liner'** — 간단해 보인다고 절차를 건너뛰지 마라. ≈ just because it seems trivial. [→ daily](../../daily/2026-12-09/new-expressions.md)
   - 예: Write a test for it anyway; even fixes that look like one-liners break things.
+- **so the post can carry the link** — 글에 링크를 실어 보낼 수 있게. `carry` 는 담아서 전달하다. ≈ include. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Keep the commit message short, and let the pull request description carry the details.
+- **ready to paste** — 바로 붙여 넣을 수 있게. 문장 끝에 쉼표로 덧붙인다. ≈ copy-paste ready, as is. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: I've put the SQL in the ticket, ready to paste into the console.
+- **this one only hunts complexity** — 이쪽은 복잡성만 잡아낸다. `hunt` 는 작정하고 찾아 없애다. ≈ targets, goes after. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: The linter catches style problems; this script only hunts dead code.
+- **Do not hedge or try to be balanced** — 얼버무리거나 균형 잡으려 하지 마라. ≈ sit on the fence, equivocate. ↔ take a stand. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Don't hedge in the summary; say which option you would pick and why.
+- **reacts only to what is in front of them** — 눈앞에 있는 것에만 반응한다. ≈ goes by what's on the page. [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: A first-time reader reacts only to what is in front of them, so every acronym needs spelling out.
+- **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10/new-expressions.md)
+  - 예: Can you sanity-check whether these numbers add up before I send the report?
