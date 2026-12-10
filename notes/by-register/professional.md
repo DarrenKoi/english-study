@@ -3236,3 +3236,15 @@
   - 예: Keep each proposal short enough to compare side by side on a single slide.
 - **reacts only to what is in front of them** — 눈앞에 있는 것에만 반응한다. ≈ goes by what's on the page. [→ daily](../../daily/2026-12-10/new-expressions.md)
   - 예: A first-time reader reacts only to what is in front of them, so every acronym needs spelling out.
+- **Don't bring this up for other deletions.** — 다른 경우에는 이 얘기를 꺼내지 마라. `bring up` = 화제를 꺼내다, 대명사는 가운데에. ≈ mention, raise. ↔ leave it out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Don't bring this up in the client meeting; we haven't decided yet.
+- **even when you are confident** — 확신이 들 때조차도. 예외 없는 규칙에서 가장 흔한 핑계를 미리 막는 양보절. ≈ no matter how sure you are, however certain you feel. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Run the tests before you push, even when you are confident the change is trivial.
+- **say "not stated" rather than guessing** — 짐작하지 말고 "명시 없음"이라고 적어라. `A rather than B` 에서 B 는 동명사. ≈ instead of guessing. ↔ make an educated guess. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: If the contract doesn't cover a case, write "not covered" rather than guessing.
+- **any mention of a "back up now" button** — 그 버튼을 언급한 대목이 있는지. `any mention of X` 는 명사구만으로 요청 항목이 된다. 동사 `back up`, 명사 `backup`. ≈ any reference to X, anything about X. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Search the contract for any mention of early termination fees.
+- **a Premium-only feature** — 그 요금제에서만 되는 기능. `명사-only` 를 하이픈으로 이어 명사 앞에(`read-only`, `admin-only`). ≈ available only on Premium, gated behind Premium. ↔ available on all plans. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Scheduled exports are an admin-only feature, so regular users won't see the menu.
+- **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: We put the migration on hold until the vendor confirms the new API.

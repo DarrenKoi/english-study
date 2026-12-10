@@ -2778,3 +2778,27 @@
   - 예: The client tries the cache first and falls back to the API when the entry is missing.
 - **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10/new-expressions.md)
   - 예: Can you sanity-check whether these numbers add up before I send the report?
+- **Drive will refuse the change** — 시스템이 그 변경을 받아 주지 않는다. 시스템을 주어로 `refuse` 를 쓰면 권한 때문에 거절당한다는 원인이 드러난다. ≈ reject the change, block the change. ↔ accept the change. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Skip any branch that is protected, because the server will refuse the push.
+- **what you get can look complete** — 받은 결과가 다 온 것처럼 보일 수 있다. 주어는 관계절 `what you get`. ≈ the output may appear complete. ↔ is visibly truncated. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: The export stops at 10,000 rows, and what you get can look complete.
+- **Your training data can be out of date.** — 아는 정보가 낡았을 수 있다. 서술어 자리는 `out of date`, 명사 앞은 `out-of-date`. ≈ outdated, stale. ↔ up to date. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Check the release notes first, because the wiki page can be out of date.
+- **Agents often skip them** — 자주 건너뛰는 것들이다. 체크리스트 앞에서 주의를 끄는 한 줄. ≈ overlook, miss, leave out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Always update the changelog. New contributors often skip it.
+- **If the page fails to load** — 페이지가 안 열리면. `fail to + 동사` 는 하려 했으나 못 하다. ≈ doesn't load, times out. ↔ loads fine. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: If the build fails to start, check that the port is free and try again.
+- **a Premium-only feature** — 그 요금제에서만 되는 기능. `명사-only` 를 하이픈으로 이어 명사 앞에(`read-only`, `admin-only`). ≈ available only on Premium, gated behind Premium. ↔ available on all plans. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Scheduled exports are an admin-only feature, so regular users won't see the menu.
+- **The call ends your run, so make it your last step.** — 그 호출로 실행이 끝나니 맨 마지막에 하라. 사실을 먼저 대고 `so` 로 지시한다. ≈ do it last, save it for the end. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Submitting the form locks your answers, so make it your last step.
+- **plain text you write at the end is not delivered** — 끝에 그냥 적은 글은 전달되지 않는다. 관계대명사를 생략한 긴 주어 + 수동태. ≈ never reaches the caller, gets dropped. ↔ gets through. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Comments you leave in the draft are not delivered to the reviewer until you press Submit.
+- **carry no sub-second digits** — 초 아래 자릿수가 없다. `carry` 는 값이 정보를 싣고 있다는 뜻. ≈ are truncated to the second, don't include milliseconds. ↔ have millisecond precision. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: The log timestamps carry no time zone, so we assume UTC.
+- **changed on disk since you last read it** — 마지막으로 읽은 뒤로 디스크에서 바뀌었다. `last` 는 부사로 동사 앞에. ≈ was modified after your last read, is newer than your copy. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: The config has changed on disk since you last opened it, so reload before you edit.
+- **stay invisible until office_utils is updated on the host** — 그게 갱신되기 전까지 계속 안 보인다. `stay + 형용사 + until`. ≈ won't show up until, remain hidden until. ↔ show up right away. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: The new columns stay invisible until the dashboard cache is rebuilt.
+- **diff before commit** — 커밋하기 전에 diff 를 봐라. `diff` 를 동사로 쓴 짧은 수칙. ≈ check the diff first, eyeball the diff. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Someone else may have touched the file, so diff before you commit.

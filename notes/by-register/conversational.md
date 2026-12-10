@@ -1564,3 +1564,17 @@
   - 예: A first-time reader reacts only to what is in front of them, so every acronym needs spelling out.
 - **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10/new-expressions.md)
   - 예: Can you sanity-check whether these numbers add up before I send the report?
+- **what you get can look complete** — 받은 결과가 다 온 것처럼 보일 수 있다. 주어는 관계절 `what you get`. ≈ the output may appear complete. ↔ is visibly truncated. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: The export stops at 10,000 rows, and what you get can look complete.
+- **If it stops at page 80, there's probably more.** — 상한과 같은 숫자에서 끝났으면 뒤가 더 있다고 봐라. ≈ the rest was likely cut off, the result is likely truncated. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: If the query returns exactly 500 rows, there's probably more.
+- **Don't bring this up for other deletions.** — 다른 경우에는 이 얘기를 꺼내지 마라. `bring up` = 화제를 꺼내다, 대명사는 가운데에. ≈ mention, raise. ↔ leave it out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Don't bring this up in the client meeting; we haven't decided yet.
+- **to keep someone out** — 누군가 못 들어오게 하려고. 출입에도 파일 접근에도 쓴다. ≈ lock someone out, revoke someone's access. ↔ let someone in. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: We changed the door code to keep former tenants out.
+- **Your training data can be out of date.** — 아는 정보가 낡았을 수 있다. 서술어 자리는 `out of date`, 명사 앞은 `out-of-date`. ≈ outdated, stale. ↔ up to date. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Check the release notes first, because the wiki page can be out of date.
+- **Agents often skip them** — 자주 건너뛰는 것들이다. 체크리스트 앞에서 주의를 끄는 한 줄. ≈ overlook, miss, leave out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: Always update the changelog. New contributors often skip it.
+- **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11/new-expressions.md)
+  - 예: We put the migration on hold until the vendor confirms the new API.
