@@ -2802,3 +2802,15 @@
   - 예: The new columns stay invisible until the dashboard cache is rebuilt.
 - **diff before commit** — 커밋하기 전에 diff 를 봐라. `diff` 를 동사로 쓴 짧은 수칙. ≈ check the diff first, eyeball the diff. [→ daily](../../daily/2026-12-11/new-expressions.md)
   - 예: Someone else may have touched the file, so diff before you commit.
+- **Report only what you can read on them.** — 그 페이지에서 실제로 읽은 것만 보고해라. `only` 가 `what` 절 앞에서 범위를 좁힌다. ≈ stick to what the page says, don't fill in the gaps. ↔ make an educated guess. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Report only what you can read on the vendor's pricing page, and leave the rest blank.
+- **headline numbers on the SEM dataset** — 맨 앞에 내세우는 대표 수치. ≈ top-line results, key figures. ↔ the fine print. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The headline numbers look strong, but the test set has only 58 defect images.
+- **not stated in the text I read** — 내가 읽은 범위에는 적혀 있지 않다. 꼬리 관계절이 주장 범위를 줄인다. ≈ I didn't see it mentioned, not specified. ↔ stated explicitly. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The batch size is not stated in the section I read, so it may be in the appendix.
+- **The page does not map authors to affiliations.** — 두 목록의 짝이 지어져 있지 않다. `map A to B` 는 항목끼리 대응시키다. ≈ doesn't say who belongs where, doesn't link A to B. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The spreadsheet lists the tasks and the owners, but it doesn't map tasks to owners.
+- **Sending the same URL again would fail the same way.** — 다시 해도 똑같이 실패한다. 동명사 주어가 조건을 품어 `would`. ≈ a retry won't help, you'd hit the same error. ↔ a retry should go through. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Restarting the job would fail the same way, because the input file is still corrupt.
+- **Report only actionable findings.** — 조치할 수 있는 지적만 보고해라. `actionable` 은 받은 사람이 바로 손쓸 수 있는. ≈ concrete issues, no nitpicks. ↔ general impressions. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Review the migration script and report only actionable findings, not style preferences.

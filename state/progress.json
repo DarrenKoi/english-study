@@ -1215,7 +1215,10 @@
     "-Users-daeyoung-Codes-pm-notes/e76779b2-c47f-4c51-886f-ffb669ffcd05/subagents/agent-afdb11004d1e177ad.jsonl": 23,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/89f6c5c0-b350-473e-94ce-40f3af3f6337.jsonl": 835,
     "-Users-daeyoung-Codes-pm-notes/aec77241-4292-4347-b653-b790c6a9603c.jsonl": 18,
-    "-Users-daeyoung-Codes-pm-notes-my-task/2fb60678-eab0-48fa-b624-d3a5577f9975/subagents/agent-aae9f651718756034.jsonl": 25
+    "-Users-daeyoung-Codes-pm-notes-my-task/2fb60678-eab0-48fa-b624-d3a5577f9975/subagents/agent-aae9f651718756034.jsonl": 25,
+    "-Users-daeyoung-Codes-pm-notes/aa7d64ca-4b02-4dfc-8b8c-8432a22d3930.jsonl": 478,
+    "-Users-daeyoung-Codes-pm-notes/aa7d64ca-4b02-4dfc-8b8c-8432a22d3930/subagents/agent-aba960e41f17bcc72.jsonl": 41,
+    "-Users-daeyoung-Codes-pm-notes/aa7d64ca-4b02-4dfc-8b8c-8432a22d3930/subagents/agent-ab4fb700fae0c9586.jsonl": 32
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1937,5 +1940,5 @@
     "skewnono_v3_nuxt/docs/office-migration/reply-skewvoir-set-lookup-261210.md": "skewnono_v3_nuxt/docs/office-migration/reply-skewvoir-set-lookup-261210.md:1796872660.6918244:3959",
     "skewnono_v3_nuxt/docs/office-migration/to-office-skewvoir-set-lookup-261210.md": "skewnono_v3_nuxt/docs/office-migration/to-office-skewvoir-set-lookup-261210.md:1796871061.4750042:7691"
   },
-  "last_run": "2026-12-11"
+  "last_run": "2026-12-12"
 }

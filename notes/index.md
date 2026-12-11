@@ -900,6 +900,7 @@
 - [Everything orca-related is gone from …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [everything to the right stays aligned](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [Evidence here is thinner](daily/2026-10-11/new-expressions.md) — 2026-10-11
+- [exactly as printed](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [(exactly the one file) the brief named](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [exactly this, nothing more](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [exactly what is interesting](daily/2026-11-03/new-expressions.md) — 2026-11-03
@@ -991,6 +992,7 @@
 - [Follow every claim back to the source that owns it.](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [follow from (the applications)](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [follows on from](daily/2026-10-04/new-expressions.md) — 2026-10-04
+- [for context](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [for free](daily/2026-06-28/new-expressions.md) — 2026-06-28
 - [for no gain](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [for the life of the process](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -1104,6 +1106,7 @@
 - [have it backwards](daily/2026-08-12/new-expressions.md) — 2026-08-12
 - [have no counterpart on the X side](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [have no X excuse](daily/2026-08-18/new-expressions.md) — 2026-08-18
+- [headline numbers on the SEM dataset](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [headroom](daily/2026-07-09/new-expressions.md) — 2026-07-09
 - [heads up —](daily/2026-07-23/new-expressions.md) — 2026-07-23
 - [heavy-tailed](daily/2026-08-05/new-expressions.md) — 2026-08-05
@@ -1193,6 +1196,7 @@
 - [I'm reading them in chunks](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [I'm torn between X and Y](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [If it stops at page 80, there's probably more.](daily/2026-12-11/new-expressions.md) — 2026-12-11
+- [in contrast to AnomalyGPT](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [in plain words](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [It isn't stuck. It's slow because ...](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [I've got the full picture.](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1455,11 +1459,19 @@
 - [leaving it invites someone to restore the field](daily/2026-08-31/new-expressions.md) — 2026-08-31
 - [Never call it yourself: only a line that the user types starts it.](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [none of which apply to](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [not stated in the text I read](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [paraphrased here, not quoted](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [Report only actionable findings.](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [Report only what you can read on them.](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [search for other spellings](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [Sending the same URL again would fail the same way.](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [should be checked against the paper if they matter](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [sweeps another session's half-finished edits into your commit](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [tear the worktree down](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [Tell me the right file name or path, or let me run a quick `ls` to find it](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [the costliest reviews](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [the gain is maintained but gives no numbers](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [The page does not map authors to affiliations.](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [This changes how you ask, not how often.](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [what this repo holds](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - […, leaving the alert window open](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -3027,10 +3039,12 @@
 - [where this skill earns its keep](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [Where X changed my mind](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [Where your brief was off](daily/2026-10-31/new-expressions.md) — 2026-10-31
+- [whether Samsung appears and in what role](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [whether the (10,000) cap holds](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [which belong to other work](daily/2026-11-28/new-expressions.md) — 2026-11-28
 - [which clashes with the always-on ponytail mode](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [Which fits depends on one thing: …](daily/2026-10-01/new-expressions.md) — 2026-10-01
+- [which I could not confirm verbatim](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [which I don't think is worth it](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [which I reproduced before fixing](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [which I treated as a typo](daily/2026-11-18/new-expressions.md) — 2026-11-18

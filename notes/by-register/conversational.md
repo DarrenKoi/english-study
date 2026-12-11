@@ -1578,3 +1578,7 @@
   - 예: Always update the changelog. New contributors often skip it.
 - **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11/new-expressions.md)
   - 예: We put the migration on hold until the vendor confirms the new API.
+- **Sending the same URL again would fail the same way.** — 다시 해도 똑같이 실패한다. 동명사 주어가 조건을 품어 `would`. ≈ a retry won't help, you'd hit the same error. ↔ a retry should go through. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Restarting the job would fail the same way, because the input file is still corrupt.
+- **for context** — 참고로, 배경 삼아. 본론 밖의 비교 기준을 곁들일 때. ≈ for reference, as background, FYI. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: For context, last quarter's error rate was about 2%, so 5% is a big jump.

@@ -3248,3 +3248,29 @@
   - 예: Scheduled exports are an admin-only feature, so regular users won't see the menu.
 - **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11/new-expressions.md)
   - 예: We put the migration on hold until the vendor confirms the new API.
+- **Report only what you can read on them.** — 그 페이지에서 실제로 읽은 것만 보고해라. `only` 가 `what` 절 앞에서 범위를 좁힌다. ≈ stick to what the page says, don't fill in the gaps. ↔ make an educated guess. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Report only what you can read on the vendor's pricing page, and leave the rest blank.
+- **exactly as printed** — 적힌 그대로. `as + 과거분사`(`as written`, `as shown`) 틀. ≈ verbatim, word for word. ↔ paraphrased. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Please copy the model number exactly as printed on the label, including the hyphens.
+- **whether Samsung appears and in what role** — 나오는지, 나온다면 어떤 역할인지. 간접의문문 둘을 `and` 로 잇고 뒤쪽은 생략형. ≈ in what capacity, how they are involved. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Check whether the vendor is named in the contract and in what role.
+- **headline numbers on the SEM dataset** — 맨 앞에 내세우는 대표 수치. ≈ top-line results, key figures. ↔ the fine print. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The headline numbers look strong, but the test set has only 58 defect images.
+- **should be checked against the paper if they matter** — 중요하면 원문과 대조해야 한다. `check A against B` 에서 B 가 기준. ≈ verify against the source, cross-check. ↔ take at face value. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: These totals came from a screenshot, so they should be checked against the ledger before we publish.
+- **not stated in the text I read** — 내가 읽은 범위에는 적혀 있지 않다. 꼬리 관계절이 주장 범위를 줄인다. ≈ I didn't see it mentioned, not specified. ↔ stated explicitly. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The batch size is not stated in the section I read, so it may be in the appendix.
+- **The page does not map authors to affiliations.** — 두 목록의 짝이 지어져 있지 않다. `map A to B` 는 항목끼리 대응시키다. ≈ doesn't say who belongs where, doesn't link A to B. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The spreadsheet lists the tasks and the owners, but it doesn't map tasks to owners.
+- **which I could not confirm verbatim** — 그 부분은 원문 그대로는 확인하지 못했다. 쉼표 뒤 `which` 가 앞 절 전체를 받는다. ≈ which I couldn't find in the actual text. ↔ quoted directly. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The summary says the data came from a global chipmaker, which I could not confirm verbatim.
+- **the gain is maintained but gives no numbers** — 향상이 유지된다고 하면서 수치는 안 준다. 주장과 근거 부재를 `but` 으로 나란히. ≈ claims X without figures, doesn't back it up with data. ↔ backs it up with numbers. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The release notes say startup is faster but give no numbers.
+- **paraphrased here, not quoted** — 인용이 아니라 풀어서 옮겼다. `A, not B` 대비. ≈ in my own words, summarized rather than quoted. ↔ quoted verbatim. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The customer's complaint is paraphrased here, not quoted, because the original email was in Korean.
+- **in contrast to AnomalyGPT** — ~와 달리. 쉼표 뒤나 문두에 두고 뒤에 명사가 온다(`by contrast` 는 혼자 쓰는 부사). ≈ unlike X, as opposed to X. ↔ in line with X. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: The new parser streams the file, in contrast to the old one, which loaded everything into memory.
+- **for context** — 참고로, 배경 삼아. 본론 밖의 비교 기준을 곁들일 때. ≈ for reference, as background, FYI. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: For context, last quarter's error rate was about 2%, so 5% is a big jump.
+- **Report only actionable findings.** — 조치할 수 있는 지적만 보고해라. `actionable` 은 받은 사람이 바로 손쓸 수 있는. ≈ concrete issues, no nitpicks. ↔ general impressions. [→ daily](../../daily/2026-12-12/new-expressions.md)
+  - 예: Review the migration script and report only actionable findings, not style preferences.
