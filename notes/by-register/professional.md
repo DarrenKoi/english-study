@@ -3274,3 +3274,17 @@
   - 예: For context, last quarter's error rate was about 2%, so 5% is a big jump.
 - **Report only actionable findings.** — 조치할 수 있는 지적만 보고해라. `actionable` 은 받은 사람이 바로 손쓸 수 있는. ≈ concrete issues, no nitpicks. ↔ general impressions. [→ daily](../../daily/2026-12-12/new-expressions.md)
   - 예: Review the migration script and report only actionable findings, not style preferences.
+- **Be sure to adhere to these instructions.** — 이 지침을 반드시 지켜라. `adhere to` 는 `follow` 의 격식형으로 규칙, 기준, 일정에 붙는다. ≈ follow, stick to, comply with. ↔ deviate from. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Be sure to adhere to the naming convention when you add new config files.
+- **it isn't part of the user's message** — 그건 사용자가 보낸 메시지의 일부가 아니다. 덧붙은 정보와 요청 본문을 가를 때. `be part of` 는 관사 없이. ≈ it's separate from the request. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: The signature block is added by the mail server; it isn't part of the original message.
+- **the capability is unavailable until they do** — 그렇게 하기 전까지는 그 기능을 쓸 수 없다. 끝의 `do` 가 앞 동사구를 대신하고 `until` 절은 현재형. ≈ it won't work until they do. ↔ it works out of the box. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Export is unavailable until an admin approves the request, and it stays that way until they do.
+- **even if they didn't name it explicitly** — 명시적으로 거론하지 않았더라도. `name` 은 동사로 '지목하다'. ≈ whether or not they spelled it out, even if only implied. ↔ only when explicitly asked. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Flag any change that touches billing, even if the ticket didn't name it explicitly.
+- **Use it even when they do not say how** — 방법을 말해 주지 않아도 이걸 써라. `say how` 뒤 `to do it` 생략. ≈ regardless of whether they specify a method. ↔ only when told to. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Run the linter before every commit, even when the reviewer does not say how strict to be.
+- **each cover a different part** — 저마다 다른 부분을 맡는다. 복수 주어 뒤의 `each` 는 동사를 복수로(`Each of them covers` 와 구분). ≈ each handle a separate piece. ↔ overlap. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: The three dashboards each cover a different part of the pipeline.
+- **whatever access they have** — 권한이 어떻든 간에. `whatever + 명사 + 주어 + 동사` 양보절. ≈ no matter what access they have, regardless of their access level. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: The audit log is read-only, whatever role you have.

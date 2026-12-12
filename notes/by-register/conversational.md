@@ -1582,3 +1582,7 @@
   - 예: Restarting the job would fail the same way, because the input file is still corrupt.
 - **for context** — 참고로, 배경 삼아. 본론 밖의 비교 기준을 곁들일 때. ≈ for reference, as background, FYI. [→ daily](../../daily/2026-12-12/new-expressions.md)
   - 예: For context, last quarter's error rate was about 2%, so 5% is a big jump.
+- **from here on** — 지금부터는, 이 뒤로는. 이전 것은 두고 이후만 바뀐다는 뜻. ≈ from now on, going forward, henceforth(아주 격식). ↔ up to this point. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: From here on, every schema change needs a migration script.
+- **and do the rest** — (막힌 건 넘기고) 나머지는 진행해라. `skip A and do the rest` 로 묶어 쓴다. ≈ carry on with the others, take care of everything else. ↔ stop at the first failure. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Skip the two tests that need the database and do the rest.

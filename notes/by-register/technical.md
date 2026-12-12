@@ -2814,3 +2814,11 @@
   - 예: Restarting the job would fail the same way, because the input file is still corrupt.
 - **Report only actionable findings.** — 조치할 수 있는 지적만 보고해라. `actionable` 은 받은 사람이 바로 손쓸 수 있는. ≈ concrete issues, no nitpicks. ↔ general impressions. [→ daily](../../daily/2026-12-12/new-expressions.md)
   - 예: Review the migration script and report only actionable findings, not style preferences.
+- **This session is non-interactive, so Claude cannot run the OAuth flow here.** — 무인 실행이라 사람 입력이 필요한 절차를 못 밟는다. `non-interactive` 는 cron, CI 같은 실행 방식. ≈ unattended, headless. ↔ interactive. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: The nightly job is non-interactive, so it cannot prompt for a password.
+- **calling them directly will fail with InputValidationError** — 직접 호출하면 그 오류로 실패한다. `fail with + 오류 이름` 이 굳은 꼴이고 동명사 주어가 조건을 품는다. ≈ throw, error out with. ↔ go through. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Running the script without the token will fail with a 401 error.
+- **print only the answer, not a raw Bash or Read result** — 날것 출력 말고 답만 내놓아라. `raw` 는 손대지 않은 원본 그대로. ≈ unprocessed, as-is, verbatim. ↔ summarized, filtered. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Print only the row count, not the raw query output.
+- **Search tools are session-based.** — 검색 도구는 세션 단위로 동작한다. `명사-based` 는 '~ 단위·기반' 형용사 틀(usage-based, token-based). ≈ stateful. ↔ stateless, one-shot. [→ daily](../../daily/2026-12-13/new-expressions.md)
+  - 예: Billing is usage-based, so idle servers cost nothing.
