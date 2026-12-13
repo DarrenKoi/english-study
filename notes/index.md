@@ -260,6 +260,7 @@
 - ["A" and "B" are separate claims](daily/2026-08-03/new-expressions.md) — 2026-08-03
 - [(a) silent permanent fallback](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [A/B (동사)](daily/2026-08-25/new-expressions.md) — 2026-08-25
+- [abandoned that check and used `git log` with times instead](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [abbreviated notes ending in noun forms](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [aborts the whole run](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [absent-fact probe](daily/2026-11-30/new-expressions.md) — 2026-11-30
@@ -268,6 +269,7 @@
 - [acceptable, or propose cheaper that is still trustworthy](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [Accepted guesses are free tokens.](daily/2026-09-09/new-expressions.md) — 2026-09-09
 - [accounted for](daily/2026-08-01/new-expressions.md) — 2026-08-01
+- [accuracy trap under class imbalance](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [acknowledged intent, not accident](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [`action_enabled`/`typing_enabled` default to the inverse of `SAFE_MODE`](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [actionable, not aspirational](daily/2026-07-04/new-expressions.md) — 2026-07-04
@@ -403,6 +405,7 @@
 - [awaiting user decision](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [axis furniture](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [back in sync with](daily/2026-11-01/new-expressions.md) — 2026-11-01
+- [back-calculation showed Table 2 matches 116 defects + 5,000 normal](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [backed by a count rather than a hunch](daily/2026-10-01/new-expressions.md) — 2026-10-01
 - [Backend green (76 passed, ruff clean).](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [backstop](daily/2026-06-17/new-expressions.md) — 2026-06-17
@@ -498,6 +501,7 @@
 - [breaking change](daily/2026-12-08/new-expressions.md) — 2026-12-08
 - [breathing room](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [briefly co-resident](daily/2026-09-06/new-expressions.md) — 2026-09-06
+- [briefly describe the type and where it is located](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [bring home (the numbers)](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [bringing an app forward](daily/2026-11-17/new-expressions.md) — 2026-11-17
 - [broke the string; fixing](daily/2026-10-08/new-expressions.md) — 2026-10-08
@@ -653,6 +657,7 @@
 - [console noise](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [Constraints that remain in force](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [consumed once, then stripped](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [Content reviewed; publishing over the live version.](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [content-addressed storage](daily/2026-06-23/new-expressions.md) — 2026-06-23
 - [Context that bounds the cost:](daily/2026-10-28/new-expressions.md) — 2026-10-28
 - [context-mode keeps large output out of the conversation.](daily/2026-11-24/new-expressions.md) — 2026-11-24
@@ -797,6 +802,7 @@
 - [do not mark a response down for leaving out context it was never given](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [Do not pad; "leave it" is a valid answer.](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [Do not pass the task as an argv prompt by default.](daily/2026-11-12/new-expressions.md) — 2026-11-12
+- [do not preface with "I'll continue" or similar](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Do not probe a mutating nested command by omitting arguments](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [Do not rename one side alone.](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [Do not report a capability as unavailable without first searching.](daily/2026-11-23/new-expressions.md) — 2026-11-23
@@ -1006,6 +1012,7 @@
 - [fork on](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [formalizing a process that lives in someone's head](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [found late if ever](daily/2026-07-31/new-expressions.md) — 2026-07-31
+- [found no public fab deployment of instruction-tuned VLM on SEM](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Found the shape of it.](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [framework-free pure util](daily/2026-06-27/new-expressions.md) — 2026-06-27
 - [from a (memory) standpoint](daily/2026-06-19/new-expressions.md) — 2026-06-19
@@ -1131,6 +1138,7 @@
 - [`high` is often the sweet spot balancing quality and token efficiency](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [hijack the tab](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [hinge on](daily/2026-07-23/new-expressions.md) — 2026-07-23
+- [hit a 409 on the artifact](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [hit a ceiling (a discriminability ceiling)](daily/2026-06-29/new-expressions.md) — 2026-06-29
 - [hit the same wall](daily/2026-06-26/new-expressions.md) — 2026-06-26
 - [Hitting the cap raises instead of truncating.](daily/2026-09-30/new-expressions.md) — 2026-09-30
@@ -1266,6 +1274,7 @@
 - [in what I found](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [in-flight](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [in-process registry](daily/2026-10-30/new-expressions.md) — 2026-10-30
+- [include the exact URL patterns verbatim](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Independent of X and ships on its own](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [indistinguishable from success](daily/2026-08-13/new-expressions.md) — 2026-08-13
 - [inert in practice](daily/2026-06-30/new-expressions.md) — 2026-06-30
@@ -1293,6 +1302,7 @@
 - [is bounded at](daily/2026-09-13/new-expressions.md) — 2026-09-13
 - [is cheaper than a wrong assertion](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [is coarse for CD work](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [is concurrently editing this same folder](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [is covered only by a unit test, not seen in the browser](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [is dropped on the floor](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [is dropped with no retry](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -1401,6 +1411,7 @@
 - [keep ... in sync](daily/2026-06-23/new-expressions.md) — 2026-06-23
 - [keep aging](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [Keep it above (X).](daily/2026-10-27/new-expressions.md) — 2026-10-27
+- [Keep it concise and factual](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Keep it scannable.](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [keep it strictly additive](daily/2026-11-06/new-expressions.md) — 2026-11-06
 - [Keep it tight.](daily/2026-07-08/new-expressions.md) — 2026-07-08
@@ -1688,6 +1699,7 @@
 - [noise next to the VLM/OCR calls](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [non-negotiable](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [none blocking](daily/2026-10-03/new-expressions.md) — 2026-10-03
+- [None explicitly outstanding.](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [None explicitly pending.](daily/2026-11-19/new-expressions.md) — 2026-11-19
 - [normalising once where rows enter the app](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [not a blocker](daily/2026-07-07/new-expressions.md) — 2026-07-07
@@ -1965,6 +1977,7 @@
 - [Proactively use when Claude Code is stuck](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [proceed on assumptions and record them](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [proceed silently](daily/2026-07-15/new-expressions.md) — 2026-07-15
+- [proceeded since this was a republish of a script-generated page](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [progressive disclosure](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [progressive enhancement](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [Project facts so you don't raise false positives](daily/2026-11-01/new-expressions.md) — 2026-11-01
@@ -2094,6 +2107,7 @@
 - [report findings ranked by severity](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Report numbers, not rows.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [Report only what the pages say](daily/2026-12-02/new-expressions.md) — 2026-12-02
+- [report only what they actually say](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Report outcomes, decisions, and anything the user must act on.](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [reported failed rather than (created) in the wrong place](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [reproduce the bug in miniature](daily/2026-07-31/new-expressions.md) — 2026-07-31
@@ -2160,6 +2174,7 @@
 - [sanity-check whether a state model or logic feels right](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [satisfice](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [Saving this to memory so it sticks for later sessions](daily/2026-11-08/new-expressions.md) — 2026-11-08
+- [say "not mentioned on the pages fetched" rather than "does not exist"](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [say "not now"](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [say "not stated" rather than guessing](daily/2026-12-11/new-expressions.md) — 2026-12-11
 - [Say if you want that gone too.](daily/2026-09-21/new-expressions.md) — 2026-09-21
@@ -3007,6 +3022,7 @@
 - [were intentionally left untouched](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [were measured with the window broken](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [were not looked at](daily/2026-10-21/new-expressions.md) — 2026-10-21
+- [were verified only by Codex (stated in the doc)](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [what actually pins them apart](daily/2026-08-31/new-expressions.md) — 2026-08-31
 - [What breaks if …?](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [what breaks the tie](daily/2026-07-25/new-expressions.md) — 2026-07-25
@@ -3233,3 +3249,4 @@
 - [zero file overlap, so I rebased rather than merged](daily/2026-08-19/new-expressions.md) — 2026-08-19
 - [Zero regressions.](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [(zsh globbing) is eating my (--include) flags](daily/2026-08-28/new-expressions.md) — 2026-08-28
+- [zsh mangled ... in a git show loop](daily/2026-12-14/new-expressions.md) — 2026-12-14

@@ -2822,3 +2822,13 @@
   - 예: Print only the row count, not the raw query output.
 - **Search tools are session-based.** — 검색 도구는 세션 단위로 동작한다. `명사-based` 는 '~ 단위·기반' 형용사 틀(usage-based, token-based). ≈ stateful. ↔ stateless, one-shot. [→ daily](../../daily/2026-12-13/new-expressions.md)
   - 예: Billing is usage-based, so idle servers cost nothing.
+- **include the exact URL patterns verbatim** — 글자 그대로 넣어라. `verbatim` 은 "한 글자도 바꾸지 않고"라는 부사. ≈ word for word, as-is. ↔ paraphrase, summarize. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Please paste the error message verbatim instead of describing it.
+- **back-calculation showed Table 2 matches 116 defects + 5,000 normal** — 역산해 보니 그 구성일 때 수치가 맞았다. 결과에서 입력을 거꾸로 계산하는 것이 `back-calculation`. ≈ working backward from the numbers, reverse-engineering the figures. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Back-calculation from the reported F1 showed that the test set must contain 116 defects, not 58.
+- **is concurrently editing this same folder** — 바로 이 폴더를 동시에 편집하고 있다. `concurrently` 는 `at the same time` 의 기술 문서 말투. ≈ simultaneously, in parallel. ↔ sequentially, one at a time. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Two deploy jobs were concurrently writing to the same config file, which corrupted it.
+- **accuracy trap under class imbalance** — 클래스 불균형에서 정확도만 보면 속는다. `under + 조건` 은 "~인 상황에서". ≈ the accuracy paradox, a misleading metric. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: With only 116 defects in 5,116 images, reporting accuracy alone is a trap under class imbalance.
+- **zsh mangled ... in a git show loop** — zsh 가 문자열을 망가뜨렸다. `mangle` 은 알아볼 수 없게 뭉개다. ≈ garbled, corrupted, messed up(casual). ↔ preserved, left intact. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Excel mangled the lot IDs by stripping the leading zeros.

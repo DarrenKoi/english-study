@@ -3288,3 +3288,25 @@
   - 예: The three dashboards each cover a different part of the pipeline.
 - **whatever access they have** — 권한이 어떻든 간에. `whatever + 명사 + 주어 + 동사` 양보절. ≈ no matter what access they have, regardless of their access level. [→ daily](../../daily/2026-12-13/new-expressions.md)
   - 예: The audit log is read-only, whatever role you have.
+- **report only what they actually say** — 문서에 실제로 적힌 것만 보고하라. `only what + 절` 이 범위를 좁히고 `actually` 가 추측을 막는다. ≈ stick to what the source says, do not infer beyond the text. ↔ read between the lines, speculate. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Read the vendor's release notes and report only what they actually say about the breaking change.
+- **say "not mentioned on the pages fetched" rather than "does not exist"** — "없다"가 아니라 "본 범위에는 언급이 없다"고 써라. `A rather than B`, `the pages fetched` 는 과거분사 후치 수식. ≈ instead of, as opposed to. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: If the log has no entry for that job, say "not found in the logs I checked" rather than "it never ran".
+- **Keep it concise and factual** — 짧게, 사실만. `keep + 목적어 + 형용사`. `concise` 는 짧되 빠진 것이 없다는 뜻. ≈ keep it short and to the point, stick to the facts. ↔ long-winded, speculative. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Keep the incident summary concise and factual; we will discuss causes in the review meeting.
+- **abandoned that check and used `git log` with times instead** — 그 확인은 접고 다른 수단을 썼다. 끝의 `instead` 가 대체 수단을 가리킨다. ≈ dropped it and went with, switched to. ↔ stuck with, persisted with. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: The API kept timing out, so I abandoned that approach and read the data from the nightly dump instead.
+- **None explicitly outstanding.** — 명시적으로 남은 일은 없음. `outstanding` 은 "아직 처리되지 않은". ≈ pending, open, unresolved. ↔ resolved, closed. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: There are two outstanding review comments on the pull request.
+- **found no public fab deployment of instruction-tuned VLM on SEM** — 공개된 적용 사례는 찾지 못했다. `found no + 명사` 는 `did not find any` 의 문어체. ≈ could not find any, turned up nothing. ↔ identified several. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: We found no evidence of data loss in the three days of logs we reviewed.
+- **were verified only by Codex (stated in the doc)** — 한쪽만 확인했다고 검증 범위를 밝힌다. `only` 가 `by ...` 앞에 놓여 확인 주체가 하나뿐임을 말한다. ≈ checked by X alone, not independently confirmed. ↔ cross-checked, independently verified. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: The migration steps were verified only by the vendor, so we should rerun them on staging.
+- **proceeded since this was a republish of a script-generated page** — 걸리는 점이 있었지만 이런 이유로 진행했다. 이유의 `since`, 격식 동사 `proceed`. ≈ went ahead, carried on. ↔ held off, stopped to check. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: The linter warning was unrelated to my change, so I proceeded since the tests all passed.
+- **Content reviewed; publishing over the live version.** — 확인 끝, 게시 중인 버전에 덮어써 올린다. 주어와 be 동사를 뺀 전보체, `over` 는 덮어쓰기. ≈ overwrite the live version, replace the published copy. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Tests passed; deploying over the current production build.
+- **briefly describe the type and where it is located** — 종류와 위치를 간단히 설명하라. 목적어가 명사와 간접의문문 둘이고 간접의문문은 평서문 어순. ≈ give a short description of, outline. ↔ describe in detail, elaborate on. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: If the build fails, briefly describe the error and where it occurs.
+- **do not preface with "I'll continue" or similar** — 그런 말로 시작하지 마라. `preface (A) with B` 는 B 를 앞에 깔고 시작하다, `or similar` 는 `or something similar`. ≈ open with, lead with. ↔ get straight to the point. [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: Do not preface your answer with an apology; just give the fix.

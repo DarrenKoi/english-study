@@ -1586,3 +1586,5 @@
   - 예: From here on, every schema change needs a migration script.
 - **and do the rest** — (막힌 건 넘기고) 나머지는 진행해라. `skip A and do the rest` 로 묶어 쓴다. ≈ carry on with the others, take care of everything else. ↔ stop at the first failure. [→ daily](../../daily/2026-12-13/new-expressions.md)
   - 예: Skip the two tests that need the database and do the rest.
+- **hit a 409 on the artifact** — 409 오류를 만났다. `hit + 오류`, 상태 코드는 `a 409` 처럼 센다. ≈ ran into, got, encountered(격식). [→ daily](../../daily/2026-12-14/new-expressions.md)
+  - 예: I hit a 403 on the staging bucket, so I think my token has expired.
