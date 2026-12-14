@@ -3310,3 +3310,19 @@
   - 예: If the build fails, briefly describe the error and where it occurs.
 - **do not preface with "I'll continue" or similar** — 그런 말로 시작하지 마라. `preface (A) with B` 는 B 를 앞에 깔고 시작하다, `or similar` 는 `or something similar`. ≈ open with, lead with. ↔ get straight to the point. [→ daily](../../daily/2026-12-14/new-expressions.md)
   - 예: Do not preface your answer with an apology; just give the fix.
+- **Preserve both intents where possible.** — 가능하면 양쪽 의도를 모두 살려라. `where possible` 은 `where it is possible` 의 줄임. ≈ keep both changes if you can, reconcile the two changes. ↔ discard one side, overwrite. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: When you merge the two config files, preserve both intents where possible instead of picking a side.
+- **Where incompatible, pick the one matching the merge's stated goal and note the trade-off.** — 양립이 안 되면 병합이 내건 목표에 맞는 쪽을 고르고 포기한 것을 적어 둔다. `Where (they are) incompatible` 축약. ≈ if they conflict, in case of conflict(규정 말투). [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Where incompatible, we picked the option matching the release's stated goal and noted the trade-off in the PR description.
+- **Do not invent new behaviour.** — 없던 동작을 새로 만들어 넣지 마라. `invent` 는 지어내다. `behaviour` 는 영국식 철자. ≈ stay within scope, keep it behaviour-preserving. ↔ introduce a behaviour change. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: This is a pure refactor, so do not invent new behaviour while you move the code.
+- **Understand deeply why each change was made, and what the original intent was.** — 각 변경이 왜 생겼고 원래 의도가 무엇이었는지 깊이 이해하라. 목적어가 간접의문문 둘. ≈ get the full context first, trace the rationale(문어). [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Before you revert the commit, understand why the change was made and what the original intent was.
+- **Merging and pushing is not the end of the task** — 병합하고 푸시했다고 일이 끝난 것은 아니다. 동명사 둘을 한 덩어리로 보아 동사가 `is`. ≈ you're not done once it's merged, the job isn't finished until ... [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Shipping the feature is not the end of the task: you still need to remove the feature flag.
+- **would teach something false about the real data** — 실제 데이터를 잘못 알게 만들 것이다. 데이터가 읽는 사람을 `teach` 한다는 관점. ≈ give the wrong impression of, misrepresent(격식), be misleading about. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Remove the sample output from the README if it would teach readers something false about the API.
+- **what separate a guess from a confirmed fact** — 추측과 확인된 사실을 가르는 것. 복수 주어 뒤라 `are what separate`, 단수면 `is what separates`. ≈ distinguish A from B, tell A apart from B(회화). ↔ blur the line between, conflate. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Timestamps and commit hashes are what separate a verified result from a remembered one.
+- **agent-facing instruction text rather than teammate-facing docs** — 동료가 읽는 문서가 아니라 에이전트가 읽는 지시문. `-facing` 은 "~가 보는"으로 `customer-facing`, `user-facing` 처럼 만든다. ≈ meant for, intended for, aimed at. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The error codes are developer-facing, so the customer-facing message should say what to do next instead.

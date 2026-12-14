@@ -2832,3 +2832,19 @@
   - 예: With only 116 defects in 5,116 images, reporting accuracy alone is a trap under class imbalance.
 - **zsh mangled ... in a git show loop** — zsh 가 문자열을 망가뜨렸다. `mangle` 은 알아볼 수 없게 뭉개다. ≈ garbled, corrupted, messed up(casual). ↔ preserved, left intact. [→ daily](../../daily/2026-12-14/new-expressions.md)
   - 예: Excel mangled the lot IDs by stripping the leading zeros.
+- **A task is only done when `git worktree list` shows the main tree alone.** — `git worktree list` 에 main 트리만 남아야 끝난 것이다. `only ... when` 은 "그때에야 비로소", 끝의 `alone` 은 "그것만". ≈ not done until, the definition of done is ... [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: A migration is only done when the old table shows zero reads for a full week.
+- **is a filesystem check, not a config flag** — 설정값이 아니라 파일 시스템을 보고 판정한다. `A, not B` 쉼표 대조. ≈ checks the disk rather than the config, detected from the path, not configured. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The admin gate is a cookie check, not a login, so do not treat it as authentication.
+- **are intentionally outside the bundle** — 일부러 묶음에 넣지 않았다. `intentionally` 가 "빠뜨린 게 아니다"를 말한다. ≈ deliberately left out of, kept out on purpose(회화), by design. ↔ accidentally omitted, bundled. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The secrets file is intentionally outside the repository, so a fresh clone will not contain it.
+- **CI runs 3.14 only, so it never exercises 3.11** — CI 는 3.14 만 돌려서 3.11 은 한 번도 실행해 보지 않는다. `exercise` 는 코드·환경을 실제로 돌려 보다. ≈ cover, hit(구어), run against. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The mock returns no nulls, so the suite never exercises the null-handling branch.
+- **frontend code never branches on phase** — 프런트엔드 코드는 단계(환경)에 따라 분기하지 않는다. `branch on X` 는 X 값을 보고 갈라지다. ≈ special-case, switch on. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The handler should not branch on the user's role; pass the permission in as data instead.
+- **leaves the running adapter serving 200s from old code** — 실행 중인 어댑터가 옛 코드로 200 을 계속 내보내게 된다. `leave + 목적어 + -ing` 는 "~하는 채로 두다". ≈ keeps ... running stale code, is still on the old version. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Restarting only the web tier leaves the workers running last week's code.
+- **Building a Page That Merges Cleanly** — 깔끔하게 병합되는 페이지 만들기. 가이드 제목은 동명사로 시작하고, `merges cleanly` 는 충돌 없이 합쳐진다는 자동사 쓰임. ≈ applies without conflicts, integrates smoothly. ↔ conflicts with, needs manual resolution. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Keep your commits small, and the branch usually merges cleanly.
+- **contrib feature ... failed to load, skipped** — 로드 실패, 건너뜀. 로그는 관사와 be 동사를 빼고 실패와 조치를 한 줄에 적는다. `fail to` 는 "시도했으나 못 했다". ≈ could not be loaded; ignoring. ↔ loaded successfully, registered. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: The plugin failed to load and was skipped, so the rest of the app started normally.

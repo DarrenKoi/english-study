@@ -1588,3 +1588,9 @@
   - 예: Skip the two tests that need the database and do the rest.
 - **hit a 409 on the artifact** — 409 오류를 만났다. `hit + 오류`, 상태 코드는 `a 409` 처럼 센다. ≈ ran into, got, encountered(격식). [→ daily](../../daily/2026-12-14/new-expressions.md)
   - 예: I hit a 403 on the staging bucket, so I think my token has expired.
+- **main is in step with the remote** — main 이 원격과 같은 상태다. `in step with` 는 발을 맞춰 간다는 그림. ≈ in sync with, matches, up to date with. ↔ out of step with, has drifted from. [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: After the rebase, my branch is back in step with main.
+- **Fix anything the merge broke.** — 병합 때문에 깨진 건 전부 고쳐라. `anything (that) the merge broke` 로 관계대명사가 빠졌고 주어가 무생물. ≈ clean up after the merge, repair any regressions(격식). [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Run the test suite after the upgrade and fix anything the new version broke.
+- **omitting it dumps PNGs at the repo root** — 그걸 빼면 PNG 가 저장소 루트에 마구 떨어진다. `dump` 는 원치 않는 자리에 쏟아 놓는다는 불만이 담긴 말. ≈ litters the repo root with, ends up writing to(중립). [→ daily](../../daily/2026-12-15/new-expressions.md)
+  - 예: Running the script without an output directory dumps the logs in whatever folder you happen to be in.
