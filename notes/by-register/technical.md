@@ -2848,3 +2848,21 @@
   - 예: Keep your commits small, and the branch usually merges cleanly.
 - **contrib feature ... failed to load, skipped** — 로드 실패, 건너뜀. 로그는 관사와 be 동사를 빼고 실패와 조치를 한 줄에 적는다. `fail to` 는 "시도했으나 못 했다". ≈ could not be loaded; ignoring. ↔ loaded successfully, registered. [→ daily](../../daily/2026-12-15/new-expressions.md)
   - 예: The plugin failed to load and was skipped, so the rest of the app started normally.
+- **Closed loop, not one-shot.** — 한 번에 끝내지 않고 결과를 보며 계속 조정한다. 명사 앞에서는 `closed-loop` 로 하이픈. ≈ feedback-driven, iterative. ↔ open loop. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The new controller is closed loop, not one-shot, so it can correct itself while the stage is still moving.
+- **as fast as the network and the GPU allow** — 네트워크와 GPU 가 받쳐 주는 만큼 빠르게. 상한을 숫자 대신 조건으로 말하며 주어가 둘이면 `allow`. ≈ as fast as possible, limited only by. ↔ at a fixed rate. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The export job writes files as fast as the disk and the network allow.
+- **built to be a manipulator for an LLM planner** — LLM 이 계획하면 손발 노릇을 하도록 만든. `built to + 동사원형` 은 설계 목적, `built for + 명사` 는 대상. ≈ designed to, intended as(격식). ↔ repurposed as. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The script can run on its own, but it is built to be a step in the nightly pipeline.
+- **which the model was not trained to deal with** — 모델이 다루도록 학습된 적이 없는. 끝의 `with` 를 빠뜨리지 않는다. ≈ was never exposed to, can't cope with(구어). [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The remote screen adds a one-second delay, which the model was not trained to deal with.
+- **No row shows it worse or equal.** — 더 나쁘거나 같은 행이 하나도 없다. 찾아봤지만 반례가 없었다는 보고. ≈ it comes out ahead in every row(회화), without exception. ↔ the results are mixed. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: No row shows the new version slower, although two results are nearly identical.
+- **in our harness, where no public score exists** — 공개 점수가 없는 경우 우리 환경에서 잰 값. `where` 는 '~인 경우에는'. ≈ measured in-house. ↔ as reported by the vendor. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Starred numbers were measured in our harness, where no public score exists.
+- **rejects near misses** — 거의 맞은 답도 탈락시킨다. `near miss` 는 안전 분야에서는 사고가 날 뻔한 일. ≈ rules out almost-right answers. ↔ gives partial credit. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: A good checker passes the correct answer and rejects near misses.
+- **held-out, not used in training** — 따로 빼 둔, 학습에 쓰지 않은. `a held-out set` 이 가장 흔하다. ≈ unseen, reserved for testing. ↔ in the training split. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: We report accuracy on a held-out set of 120 screens, not used in training.
+- **in the same order** — (앞에 적은 것과) 같은 순서로. `respectively` 는 한 문장 안의 두 목록을, 이쪽은 앞 문장의 순서를 끌어온다. ≈ respectively, in that order. ↔ in no particular order. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Line A took 12, 15, and 9 minutes on the three recipes; Line B took 14, 15, and 11 in the same order.

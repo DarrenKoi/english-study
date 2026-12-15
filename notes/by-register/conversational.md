@@ -1594,3 +1594,11 @@
   - 예: Run the test suite after the upgrade and fix anything the new version broke.
 - **omitting it dumps PNGs at the repo root** — 그걸 빼면 PNG 가 저장소 루트에 마구 떨어진다. `dump` 는 원치 않는 자리에 쏟아 놓는다는 불만이 담긴 말. ≈ litters the repo root with, ends up writing to(중립). [→ daily](../../daily/2026-12-15/new-expressions.md)
   - 예: Running the script without an output directory dumps the logs in whatever folder you happen to be in.
+- **not yet reliable at knowing when to stop** — 언제 멈출지 아직 안정적으로 판단하지 못하는. `reliable at + -ing` 에 `yet` 으로 나아질 여지를 둔다. ≈ still hit-or-miss at(회화), inconsistent at. ↔ dependable at. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The model finds buttons well, but it is not yet reliable at reading small numbers.
+- **which the model was not trained to deal with** — 모델이 다루도록 학습된 적이 없는. 끝의 `with` 를 빠뜨리지 않는다. ≈ was never exposed to, can't cope with(구어). [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The remote screen adds a one-second delay, which the model was not trained to deal with.
+- **quality is not great** — 품질이 썩 좋지는 않다. 겉보기보다 부정적으로 들리는 완곡한 말. ≈ leaves something to be desired(격식), underwhelming. ↔ solid. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: It runs on a laptop, but the response time is not great.
+- **the new slide is one further on** — 새 장표는 한 장 더 뒤에 있다. 지금 위치에서 얼마나 더 가야 하는지를 말한다. ≈ one slide later, the next one along(영국식). ↔ one slide back. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: That's the summary; the chart you want is two slides further on.

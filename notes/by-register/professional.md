@@ -3326,3 +3326,27 @@
   - 예: Timestamps and commit hashes are what separate a verified result from a remembered one.
 - **agent-facing instruction text rather than teammate-facing docs** — 동료가 읽는 문서가 아니라 에이전트가 읽는 지시문. `-facing` 은 "~가 보는"으로 `customer-facing`, `user-facing` 처럼 만든다. ≈ meant for, intended for, aimed at. [→ daily](../../daily/2026-12-15/new-expressions.md)
   - 예: The error codes are developer-facing, so the customer-facing message should say what to do next instead.
+- **as fast as the network and the GPU allow** — 네트워크와 GPU 가 받쳐 주는 만큼 빠르게. 상한을 숫자 대신 조건으로 말하며 주어가 둘이면 `allow`. ≈ as fast as possible, limited only by. ↔ at a fixed rate. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The export job writes files as fast as the disk and the network allow.
+- **built to be a manipulator for an LLM planner** — LLM 이 계획하면 손발 노릇을 하도록 만든. `built to + 동사원형` 은 설계 목적, `built for + 명사` 는 대상. ≈ designed to, intended as(격식). ↔ repurposed as. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The script can run on its own, but it is built to be a step in the nightly pipeline.
+- **a preview of our approach, rather than a production-ready solution** — 완성품이라기보다 접근법의 미리보기. `consider A B` 로 받으며 사이에 `as` 를 넣지 않는다. ≈ a proof of concept, an early look(회화). ↔ battle-tested, generally available. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Please consider this build a preview of our approach, rather than a production-ready solution.
+- **not yet reliable at knowing when to stop** — 언제 멈출지 아직 안정적으로 판단하지 못하는. `reliable at + -ing` 에 `yet` 으로 나아질 여지를 둔다. ≈ still hit-or-miss at(회화), inconsistent at. ↔ dependable at. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The model finds buttons well, but it is not yet reliable at reading small numbers.
+- **No row shows it worse or equal.** — 더 나쁘거나 같은 행이 하나도 없다. 찾아봤지만 반례가 없었다는 보고. ≈ it comes out ahead in every row(회화), without exception. ↔ the results are mixed. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: No row shows the new version slower, although two results are nearly identical.
+- **The margins are small** — 격차가 작다. 이겼지만 차이는 근소하다고 덧붙일 때. ≈ the gap is narrow, it's a close call(회화). ↔ by a wide margin. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Our model wins on all three tests, but the margins are small.
+- **trails only the strongest closed models on long workflows** — 긴 작업에서는 가장 강한 비공개 모델에만 뒤진다. `only` 가 나머지는 이긴다는 뜻을 만든다. ≈ second only to, lags behind(부정적). ↔ leads, outperforms. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Our team trails only the Seoul office in response time.
+- **in our harness, where no public score exists** — 공개 점수가 없는 경우 우리 환경에서 잰 값. `where` 는 '~인 경우에는'. ≈ measured in-house. ↔ as reported by the vendor. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Starred numbers were measured in our harness, where no public score exists.
+- **CONFIRMED, with a qualifier.** — 확인됨, 단 단서가 붙음. `qualifier` 는 말의 범위를 좁히는 조건. ≈ yes, but(회화), true with one caveat. ↔ confirmed without reservation. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Confirmed, with a qualifier: the 80% pass rate holds only when the model gets three tries.
+- **The upper ends of your ranges are NOT FOUND in the parts I read.** — 주신 범위의 위쪽 값은 읽은 부분에 없었다. 틀렸다고 단정하지 않고 확인 범위를 밝힌다. ≈ I couldn't find the higher figures(회화). ↔ the figures match the source. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The upper end of your estimate does not appear in the sections I read.
+- **in the same order** — (앞에 적은 것과) 같은 순서로. `respectively` 는 한 문장 안의 두 목록을, 이쪽은 앞 문장의 순서를 끌어온다. ≈ respectively, in that order. ↔ in no particular order. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: Line A took 12, 15, and 9 minutes on the three recipes; Line B took 14, 15, and 11 in the same order.
+- **The user has not yet been told the result.** — 사용자에게 아직 결과를 알리지 않았다. 수동태에서 내용이 목적어로 남아 `told the result`. ≈ hasn't been informed yet(격식). ↔ has already been notified. [→ daily](../../daily/2026-12-16/new-expressions.md)
+  - 예: The fix is live, but the customer has not yet been told the result.
