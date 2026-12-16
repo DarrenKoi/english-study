@@ -1602,3 +1602,23 @@
   - 예: It runs on a laptop, but the response time is not great.
 - **the new slide is one further on** — 새 장표는 한 장 더 뒤에 있다. 지금 위치에서 얼마나 더 가야 하는지를 말한다. ≈ one slide later, the next one along(영국식). ↔ one slide back. [→ daily](../../daily/2026-12-16/new-expressions.md)
   - 예: That's the summary; the chart you want is two slides further on.
+- **the larger half** — 둘로 나뉜 것 중 더 큰 쪽. 빠뜨린 쪽이 오히려 크다고 짚을 때. ≈ the bulk of, the lion's share of. ↔ a small fraction of. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Fixing the bug took an hour; writing the migration was the larger half of the work.
+- **not worth it there** — 그 경우에는 품이 아깝다. `there` 는 장소가 아니라 앞에서 말한 상황. ≈ overkill for that, not justified in that case(격식). ↔ well worth the effort. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: We write a design doc for every new service, but for a one-line config change it's not worth it there.
+- **settled, don't re-raise** — 결론 난 사안이니 다시 꺼내지 말 것. 메모체라 사람에게 말할 때는 풀어 쓴다. ≈ case closed, not up for discussion. ↔ still up for debate. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The naming question is settled, so please don't re-raise it in the review.
+- **the only clue is ...** — 단서라고는 ...뿐이다. 에러 없이 조용히 틀린 문제를 설명할 때. ≈ the only giveaway is, the sole indication is(격식). [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The job exits cleanly, and the only clue is a missing line in the log.
+- **the only fix is not making the request** — 해결책은 애초에 요청을 보내지 않는 것뿐이다. `not + -ing` 는 동명사의 부정. ≈ there is no workaround short of(격식). ↔ there's an easy workaround. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: You can't hide that warning, so the only fix is not loading the script on that page.
+- **so nothing looked broken** — 그래서 고장 난 것처럼 보이는 데가 없었다. 실제로는 틀려 있었다는 뜻이 깔린다. ≈ everything appeared normal(격식). ↔ it was visibly broken. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Both services used the same wrong time zone, so nothing looked broken until the audit.
+- **check X before blaming Y** — Y 탓을 하기 전에 X 부터 확인하라. ≈ rule out X first, don't jump to conclusions. ↔ jump straight to blaming. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Check your own config before blaming the network.
+- **reads wrong** — (글이) 읽어 보면 어색하다. 글이 주어인 능동형. ≈ sounds off(구어), reads awkwardly. ↔ reads naturally. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The sentence is grammatical, but it reads wrong to a native speaker.
+- **hint at more than it says** — 말한 것보다 더 많은 것을 내비치다. 전치사는 `at`. ≈ suggest, imply. ↔ spell it out. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Her short reply hinted at more than it said, so I called her that evening.
+- **stay out of git** — git 에 올라가지 않고 밖에 남다. 사람에게 `Stay out of it` 은 참견 말라는 말. ≈ be kept out of. ↔ end up in the repo. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: API keys live in a local file and stay out of git.

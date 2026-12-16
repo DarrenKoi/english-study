@@ -1224,7 +1224,8 @@
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/73f09753-b61a-4a99-a6c0-57aded54e3fb.jsonl": 30,
     "-Users-daeyoung-Codes-pm-notes-my-task/2fb60678-eab0-48fa-b624-d3a5577f9975/subagents/agent-a214253bf5a9a4426.jsonl": 31,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/0ec4b707-0c98-416b-a08c-66abf85cbebd.jsonl": 1287,
-    "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08.jsonl": 1467
+    "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08.jsonl": 1524,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/4acd3902-110e-4bd2-aaec-998050aa53ad.jsonl": 384
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1629,7 +1630,7 @@
     "skewnono_v3_nuxt/docs/datatables/hitachi/storage_ppid.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/storage_ppid.txt:1787483776.6622112:2059",
     "skewnono_v3_nuxt/docs/datatables/hitachi/skewnono_logging.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/skewnono_logging.txt:1791939075.9561617:16061",
     "skewnono_v3_nuxt/docs/datatables/hitachi/skewnono_chat_logging.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/skewnono_chat_logging.txt:1787483776.6619503:5144",
-    "skewnono_v3_nuxt/docs/datatables/hitachi/sem_list.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/sem_list.txt:1792716298.6616492:8702",
+    "skewnono_v3_nuxt/docs/datatables/hitachi/sem_list.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/sem_list.txt:1797404396.5107331:9787",
     "skewnono_v3_nuxt/docs/datatables/hitachi/recipe_idp.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/recipe_idp.txt:1793322461.825362:78660",
     "skewnono_v3_nuxt/docs/datatables/hitachi/planstep_r3.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/planstep_r3.txt:1796023293.6985598:27747",
     "auto_recipe_creator/poc/workflow_3/docs/superpowers/specs/2026-08-28-search-around-zoomout-grid-design.md": "auto_recipe_creator/poc/workflow_3/docs/superpowers/specs/2026-08-28-search-around-zoomout-grid-design.md:1789705957.2402158:12364",
@@ -1873,9 +1874,9 @@
     "bulk_recipe_copy/docs/design/review-r1.md": "bulk_recipe_copy/docs/design/review-r1.md:1792275032.4492974:7311",
     "skewnono_v3_nuxt/docs/office-migration/to-office-recipe-copy-261018.md": "skewnono_v3_nuxt/docs/office-migration/to-office-recipe-copy-261018.md:1792274576.9743278:8014",
     "skewnono_v3_nuxt/docs/office-migration/office-replies-recipe-formula-261022.md": "skewnono_v3_nuxt/docs/office-migration/office-replies-recipe-formula-261022.md:1792625549.865956:6522",
-    "skewnono_v3_nuxt/docs/datatables/provision/provision_hosts.txt": "skewnono_v3_nuxt/docs/datatables/provision/provision_hosts.txt:1792975193.90419:7651",
+    "skewnono_v3_nuxt/docs/datatables/provision/provision_hosts.txt": "skewnono_v3_nuxt/docs/datatables/provision/provision_hosts.txt:1797404396.511723:7697",
     "skewnono_v3_nuxt/docs/features/README.md": "skewnono_v3_nuxt/docs/features/README.md:1792731712.2804196:1541",
-    "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hosts.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hosts.txt:1792975193.9044104:5941",
+    "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hosts.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/verity_hosts.txt:1797404396.511951:5987",
     "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display.md": "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display.md:1792846331.9006877:58224",
     "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display-notes/optical_metrology_external_evidence.md": "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display-notes/optical_metrology_external_evidence.md:1792827076.9835596:26895",
     "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display-notes/skewvoir_thickness_local_code.md": "skewnono_v3_nuxt/docs/research/2026-10-24-optical-metrology-analysis-display-notes/skewvoir_thickness_local_code.md:1792826532.252488:28879",
@@ -1906,7 +1907,7 @@
     "skewnono_v3_nuxt/docs/office-migration/to-office-device-statistics-families-261104.md": "skewnono_v3_nuxt/docs/office-migration/to-office-device-statistics-families-261104.md:1793749675.3787642:3831",
     "skewnono_v3_nuxt/docs/datatables/hitachi/device_statistics_weekly_trend.txt": "skewnono_v3_nuxt/docs/datatables/hitachi/device_statistics_weekly_trend.txt:1793748642.1435485:6060",
     "auto_recipe_creator/docs/research/2026-11-06-codex-hf-gui-vlm-scan.md": "auto_recipe_creator/docs/research/2026-11-06-codex-hf-gui-vlm-scan.md:1793933902.9740438:34298",
-    "skewnono_v3_nuxt/docs/datatables/veritysem/recipe_usage.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/recipe_usage.txt:1796021693.2406952:15890",
+    "skewnono_v3_nuxt/docs/datatables/veritysem/recipe_usage.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/recipe_usage.txt:1797375816.4795287:16169",
     "skewnono_v3_nuxt/docs/office-migration/veritysem_provision_recipe_usage.txt": "skewnono_v3_nuxt/docs/office-migration/veritysem_provision_recipe_usage.txt:1794454172.2907808:1860",
     "skewnono_v3_nuxt/docs/office-migration/veritysem_provision_recipe_list.txt": "skewnono_v3_nuxt/docs/office-migration/veritysem_provision_recipe_list.txt:1794453701.0940468:2035",
     "arc-engine/docs/computer-use-research-2026-11.md": "arc-engine/docs/computer-use-research-2026-11.md:1795816094.4777434:41613",
@@ -1953,5 +1954,5 @@
     "skewnono_v3_nuxt/docs/contributing/starter/README.md": "skewnono_v3_nuxt/docs/contributing/starter/README.md:1797228835.7696629:9294",
     "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md": "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md:1797227451.7633142:764"
   },
-  "last_run": "2026-12-16"
+  "last_run": "2026-12-17"
 }

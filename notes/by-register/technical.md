@@ -2866,3 +2866,25 @@
   - 예: We report accuracy on a held-out set of 120 screens, not used in training.
 - **in the same order** — (앞에 적은 것과) 같은 순서로. `respectively` 는 한 문장 안의 두 목록을, 이쪽은 앞 문장의 순서를 끌어온다. ≈ respectively, in that order. ↔ in no particular order. [→ daily](../../daily/2026-12-16/new-expressions.md)
   - 예: Line A took 12, 15, and 9 minutes on the three recipes; Line B took 14, 15, and 11 in the same order.
+- **the only clue is ...** — 단서라고는 ...뿐이다. 에러 없이 조용히 틀린 문제를 설명할 때. ≈ the only giveaway is, the sole indication is(격식). [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The job exits cleanly, and the only clue is a missing line in the log.
+- **the only fix is not making the request** — 해결책은 애초에 요청을 보내지 않는 것뿐이다. `not + -ing` 는 동명사의 부정. ≈ there is no workaround short of(격식). ↔ there's an easy workaround. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: You can't hide that warning, so the only fix is not loading the script on that page.
+- **so nothing looked broken** — 그래서 고장 난 것처럼 보이는 데가 없었다. 실제로는 틀려 있었다는 뜻이 깔린다. ≈ everything appeared normal(격식). ↔ it was visibly broken. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Both services used the same wrong time zone, so nothing looked broken until the audit.
+- **check X before blaming Y** — Y 탓을 하기 전에 X 부터 확인하라. ≈ rule out X first, don't jump to conclusions. ↔ jump straight to blaming. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Check your own config before blaming the network.
+- **Empty search is not absence** — 검색 결과가 비었다고 없는 것은 아니다. ≈ absence of evidence is not evidence of absence(격언). [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: An empty search is not absence, so I checked the folder by hand before calling the file missing.
+- **run a control case** — 답을 아는 대조 사례를 하나 돌려 방법부터 확인하다. ≈ do a sanity check(구어), test against a known case. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Before trusting the zero result, run a control case with a word you know is in the file.
+- **stay out of git** — git 에 올라가지 않고 밖에 남다. 사람에게 `Stay out of it` 은 참견 말라는 말. ≈ be kept out of. ↔ end up in the repo. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: API keys live in a local file and stay out of git.
+- **only if a real need appears** — 실제로 필요해질 때만. 조건절이라 현재형. ≈ if the need arises(격식), when we actually need it(구어). ↔ just in case. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Let's keep a single database for now and split it only if a real need appears.
+- **provably outdated** — 오래됐다는 것이 증명되는. 애매한 것은 빼고 확실한 것만 가리킨다. ≈ demonstrably(격식), clearly. ↔ arguably. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The linter flags only provably unused imports, so it misses a few.
+- **genuinely unknown** — (안 찾아본 것이 아니라) 정말로 알 수 없는. ≈ truly unknown, an open question. ↔ well documented. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Where the cause is genuinely unknown, say so instead of guessing.
+- **needs a recheck after X** — X 뒤에 다시 확인해야 한다. 지금 결과는 잠정이라는 표시. ≈ should be re-verified(격식), worth another look(구어). ↔ confirmed in production. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: That number came from staging, so it needs a recheck after the release.

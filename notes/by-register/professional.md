@@ -3350,3 +3350,25 @@
   - 예: Line A took 12, 15, and 9 minutes on the three recipes; Line B took 14, 15, and 11 in the same order.
 - **The user has not yet been told the result.** — 사용자에게 아직 결과를 알리지 않았다. 수동태에서 내용이 목적어로 남아 `told the result`. ≈ hasn't been informed yet(격식). ↔ has already been notified. [→ daily](../../daily/2026-12-16/new-expressions.md)
   - 예: The fix is live, but the customer has not yet been told the result.
+- **the larger half** — 둘로 나뉜 것 중 더 큰 쪽. 빠뜨린 쪽이 오히려 크다고 짚을 때. ≈ the bulk of, the lion's share of. ↔ a small fraction of. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Fixing the bug took an hour; writing the migration was the larger half of the work.
+- **settled, don't re-raise** — 결론 난 사안이니 다시 꺼내지 말 것. 메모체라 사람에게 말할 때는 풀어 쓴다. ≈ case closed, not up for discussion. ↔ still up for debate. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The naming question is settled, so please don't re-raise it in the review.
+- **Empty search is not absence** — 검색 결과가 비었다고 없는 것은 아니다. ≈ absence of evidence is not evidence of absence(격언). [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: An empty search is not absence, so I checked the folder by hand before calling the file missing.
+- **run a control case** — 답을 아는 대조 사례를 하나 돌려 방법부터 확인하다. ≈ do a sanity check(구어), test against a known case. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Before trusting the zero result, run a control case with a word you know is in the file.
+- **reads wrong** — (글이) 읽어 보면 어색하다. 글이 주어인 능동형. ≈ sounds off(구어), reads awkwardly. ↔ reads naturally. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The sentence is grammatical, but it reads wrong to a native speaker.
+- **hint at more than it says** — 말한 것보다 더 많은 것을 내비치다. 전치사는 `at`. ≈ suggest, imply. ↔ spell it out. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Her short reply hinted at more than it said, so I called her that evening.
+- **only if a real need appears** — 실제로 필요해질 때만. 조건절이라 현재형. ≈ if the need arises(격식), when we actually need it(구어). ↔ just in case. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Let's keep a single database for now and split it only if a real need appears.
+- **not self-evident from X** — X 만 봐서는 자명하지 않은. ≈ not obvious from, unclear from. ↔ speaks for itself. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Add a comment when the reason is not self-evident from the code.
+- **provably outdated** — 오래됐다는 것이 증명되는. 애매한 것은 빼고 확실한 것만 가리킨다. ≈ demonstrably(격식), clearly. ↔ arguably. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: The linter flags only provably unused imports, so it misses a few.
+- **genuinely unknown** — (안 찾아본 것이 아니라) 정말로 알 수 없는. ≈ truly unknown, an open question. ↔ well documented. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: Where the cause is genuinely unknown, say so instead of guessing.
+- **needs a recheck after X** — X 뒤에 다시 확인해야 한다. 지금 결과는 잠정이라는 표시. ≈ should be re-verified(격식), worth another look(구어). ↔ confirmed in production. [→ daily](../../daily/2026-12-17/new-expressions.md)
+  - 예: That number came from staging, so it needs a recheck after the release.
