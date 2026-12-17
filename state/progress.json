@@ -1225,7 +1225,9 @@
     "-Users-daeyoung-Codes-pm-notes-my-task/2fb60678-eab0-48fa-b624-d3a5577f9975/subagents/agent-a214253bf5a9a4426.jsonl": 31,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/0ec4b707-0c98-416b-a08c-66abf85cbebd.jsonl": 1287,
     "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08.jsonl": 1524,
-    "-Users-daeyoung-Codes-skewnono-v3-nuxt/4acd3902-110e-4bd2-aaec-998050aa53ad.jsonl": 384
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/4acd3902-110e-4bd2-aaec-998050aa53ad.jsonl": 384,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/809c2bbb-af8c-4419-a116-dc63271b2424.jsonl": 364,
+    "-Users-daeyoung-Codes-pm-notes/e6437f11-1672-4060-9844-b65e4b694076/subagents/agent-a864e95fcdba8629f.jsonl": 63
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1954,5 +1956,5 @@
     "skewnono_v3_nuxt/docs/contributing/starter/README.md": "skewnono_v3_nuxt/docs/contributing/starter/README.md:1797228835.7696629:9294",
     "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md": "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md:1797227451.7633142:764"
   },
-  "last_run": "2026-12-17"
+  "last_run": "2026-12-18"
 }

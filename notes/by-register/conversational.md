@@ -1622,3 +1622,19 @@
   - 예: Her short reply hinted at more than it said, so I called her that evening.
 - **stay out of git** — git 에 올라가지 않고 밖에 남다. 사람에게 `Stay out of it` 은 참견 말라는 말. ≈ be kept out of. ↔ end up in the repo. [→ daily](../../daily/2026-12-17/new-expressions.md)
   - 예: API keys live in a local file and stay out of git.
+- **need to know why before changing that** — 바꾸기 전에 이유부터 알아야 한다. `why` 뒤의 절은 앞에 나왔으면 생략. ≈ I'd like to understand the reasoning first, let me find out why it's there. ↔ just change it and see. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: This timeout is set to 90 seconds, and I need to know why before changing that.
+- **one fair finding** — (리뷰에서 나온) 타당한 지적 하나. `fair` = 그렇게 말할 만한. ≈ a valid point, a legitimate concern. ↔ a false positive. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The reviewer had one fair finding: the error message never says which file failed.
+- **the same way X handles Y** — X 가 Y 를 다루는 것과 똑같이. `in ... that` 이 빠지고 절이 바로 온다. ≈ just as X does, like X does. ↔ unlike X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The app retries failed uploads the same way it handles failed downloads.
+- **sort to the bottom** — 정렬하면 맨 아래로 간다. 행이 주어인 자동사 `sort`. ≈ end up at the bottom, are listed last. ↔ sort to the top. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Rows without a date sort to the bottom of the table.
+- **That was my reading** — 내가 그렇게 해석했다는 말. 확정이 아니라는 여지를 남긴다. ≈ That's how I understood it, my interpretation was. ↔ That's confirmed. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The spec seems to allow empty names; that was my reading, so please correct me if I'm wrong.
+- **Nothing is left open on this one except ...** — 이 건에서 남은 것은 ~뿐이다. `open` = 아직 닫히지 않은. ≈ All that's left is ..., the only outstanding item is .... ↔ There are still a few loose ends. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Nothing is left open on this one except your final sign-off.
+- **what your engineers call X** — 현장에서 X 라고 부르는 것. `call A B` 의 A 가 `what` 으로 빠진 꼴. ≈ what you refer to as X, what's known as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Is this what your engineers call the golden sample?
+- **in smaller slices** — 더 작게 나눠서. `in batches` 와 같은 틀. ≈ in chunks, bit by bit. ↔ all at once, in one go. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The log is huge, so let's go through it in smaller slices.

@@ -2888,3 +2888,13 @@
   - 예: Where the cause is genuinely unknown, say so instead of guessing.
 - **needs a recheck after X** — X 뒤에 다시 확인해야 한다. 지금 결과는 잠정이라는 표시. ≈ should be re-verified(격식), worth another look(구어). ↔ confirmed in production. [→ daily](../../daily/2026-12-17/new-expressions.md)
   - 예: That number came from staging, so it needs a recheck after the release.
+- **no test pins that ...** — ~라는 동작을 고정해 주는 테스트가 없다. `that` 뒤는 완전한 절. ≈ nothing locks in that ..., ... is not covered by a test. ↔ a test guards this behavior. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: No test pins that an empty list returns 200 instead of 404.
+- **the wider suite** — 방금 말한 것보다 범위를 넓힌 테스트 묶음. 전부면 `the full suite`. ≈ the full suite, the surrounding tests. ↔ the single test. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: My new test passes, and the wider suite is still green.
+- **sort to the bottom** — 정렬하면 맨 아래로 간다. 행이 주어인 자동사 `sort`. ≈ end up at the bottom, are listed last. ↔ sort to the top. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Rows without a date sort to the bottom of the table.
+- **in smaller slices** — 더 작게 나눠서. `in batches` 와 같은 틀. ≈ in chunks, bit by bit. ↔ all at once, in one go. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The log is huge, so let's go through it in smaller slices.
+- **originally formulated as X** — 원래는 X 로 만들어진. 뒤에 달라진 점이 `but` 으로 잘 이어진다. ≈ first designed as X, started out as X. ↔ later recast as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The task was originally formulated as a ranking problem, but we treat it as classification.

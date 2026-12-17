@@ -922,6 +922,7 @@
 - [every other improvement is guesswork](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [Every repeated mistake is a harness bug.](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [Everything else survived scrutiny.](daily/2026-09-01/new-expressions.md) — 2026-09-01
+- [everything here comes from the abstract](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [Everything orca-related is gone from …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [everything to the right stays aligned](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [Evidence here is thinner](daily/2026-10-11/new-expressions.md) — 2026-10-11
@@ -1285,6 +1286,7 @@
 - [in shorthand](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [in single file](daily/2026-08-22/new-expressions.md) — 2026-08-22
 - [in situ](daily/2026-07-27/new-expressions.md) — 2026-07-27
+- [in smaller slices](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [in structural conflict](daily/2026-07-03/new-expressions.md) — 2026-07-03
 - [in sync with the remote](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [in the first place](daily/2026-07-12/new-expressions.md) — 2026-07-12
@@ -1655,6 +1657,7 @@
 - [nearly impossible in practice. Still, …](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [necessary but not sufficient](daily/2026-07-13/new-expressions.md) — 2026-07-13
 - [need a longer baseline to show up](daily/2026-10-12/new-expressions.md) — 2026-10-12
+- [need to know why before changing that](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [needed nothing, as you decided](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [needs a recheck after X](daily/2026-12-17/new-expressions.md) — 2026-12-17
 - [needs less room](daily/2026-10-04/new-expressions.md) — 2026-10-04
@@ -1704,6 +1707,7 @@
 - [No row shows it worse or equal.](daily/2026-12-16/new-expressions.md) — 2026-12-16
 - [No shared helper exists yet.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [no stray staged files](daily/2026-07-15/new-expressions.md) — 2026-07-15
+- [no test pins that ...](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [no visible change](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [nobody gets locked out](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [nobody was listening](daily/2026-08-04/new-expressions.md) — 2026-08-04
@@ -1762,6 +1766,7 @@
 - [Nothing further to report.](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [Nothing in the project justifies an edit to a file outside it](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [Nothing is committed.](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [Nothing is left open on this one except ...](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [Nothing is lost either way.](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [Nothing is on main yet beyond the first commit.](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [nothing left silently assumed](daily/2026-10-08/new-expressions.md) — 2026-10-08
@@ -1829,6 +1834,7 @@
 - [One decision I made for you:](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [One design choice to confirm before you send it](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [one expression can go in more than one](daily/2026-11-09/new-expressions.md) — 2026-11-09
+- [one fair finding](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [one fat-fingered command away](daily/2026-09-17/new-expressions.md) — 2026-09-17
 - [one feature reading as two](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [one flip opens both the invitation and the door](daily/2026-10-26/new-expressions.md) — 2026-10-26
@@ -1870,6 +1876,7 @@
 - [(only matters if you used these)](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [only nominally kept](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [Only one of them actually has to be recovered. The rest can be recreated.](daily/2026-09-28/new-expressions.md) — 2026-09-28
+- [only partly confirmed](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [only proves the map matches itself](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [only real, nameable issues](daily/2026-07-08/new-expressions.md) — 2026-07-08
 - [Only report what you verified.](daily/2026-11-01/new-expressions.md) — 2026-11-01
@@ -1894,6 +1901,7 @@
 - [ordered by severity](daily/2026-06-22/new-expressions.md) — 2026-06-22
 - [ordering beats detection](daily/2026-09-10/new-expressions.md) — 2026-09-10
 - [orders of magnitude below](daily/2026-07-30/new-expressions.md) — 2026-07-30
+- [originally formulated as X](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [orphaned with no window of its own](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [orphaned, not migrated](daily/2026-09-18/new-expressions.md) — 2026-09-18
 - [orthogonal](daily/2026-06-20/new-expressions.md) — 2026-06-20
@@ -2360,6 +2368,7 @@
 - [sometimes less is more](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [sons that ride on a mother](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [sort out](daily/2026-10-02/new-expressions.md) — 2026-10-02
+- [sort to the bottom](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [sorts before](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [sounds like a tautology](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [space out (the calls)](daily/2026-07-29/new-expressions.md) — 2026-07-29
@@ -2538,6 +2547,7 @@
 - [that is a one-line change in X](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [That is inherent to (the highlight).](daily/2026-10-28/new-expressions.md) — 2026-10-28
 - [that is listed under Open questions](daily/2026-10-22/new-expressions.md) — 2026-10-22
+- [That is my calculation, not a reported number.](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [That is the dependable source.](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [that is the discussion to have then](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [That is the fastest way to …](daily/2026-09-30/new-expressions.md) — 2026-09-30
@@ -2562,6 +2572,7 @@
 - [That tension is the whole decision.](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [That test exists to force a conversation](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [that test was asserting the bug](daily/2026-07-15/new-expressions.md) — 2026-07-15
+- [That was my reading](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [That will pin it down.](daily/2026-09-28/new-expressions.md) — 2026-09-28
 - [that write bought nothing](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [That's a flaw in the check, not in Codex's code.](daily/2026-09-29/new-expressions.md) — 2026-09-29
@@ -2787,6 +2798,7 @@
 - [the same prompt against a different model](daily/2026-10-31/new-expressions.md) — 2026-10-31
 - [the same underlying semantic state with different attention state](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [the same underlying state with different attention state](daily/2026-10-22/new-expressions.md) — 2026-10-22
+- [the same way X handles Y](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [the scan never got past it](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [the schema of record](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [the scope needs choosing carefully](daily/2026-10-13/new-expressions.md) — 2026-10-13
@@ -2848,6 +2860,7 @@
 - [the whole point of X is to Y](daily/2026-07-08/new-expressions.md) — 2026-07-08
 - [the whole story (X is the whole story)](daily/2026-07-04/new-expressions.md) — 2026-07-04
 - [the whole visual contract](daily/2026-11-01/new-expressions.md) — 2026-11-01
+- [the wider suite](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [the win here is X, not Y](daily/2026-09-17/new-expressions.md) — 2026-09-17
 - [the worst it can do is ~](daily/2026-08-01/new-expressions.md) — 2026-08-01
 - [the worst of both worlds](daily/2026-07-11/new-expressions.md) — 2026-07-11
@@ -2894,6 +2907,7 @@
 - [This is the real danger.](daily/2026-10-01/new-expressions.md) — 2026-10-01
 - [this kind of thing](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [This last line tells you nothing.](daily/2026-10-01/new-expressions.md) — 2026-10-01
+- [this needs only X](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [This one I want to push back on before touching anything](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [this one only hunts complexity](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [This removes the stale-copy problem at its source](daily/2026-11-14/new-expressions.md) — 2026-11-14
@@ -2910,6 +2924,7 @@
 - [Three went further than a deletion](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [through sheer inertia](daily/2026-07-31/new-expressions.md) — 2026-07-31
 - [throwaway](daily/2026-09-21/new-expressions.md) — 2026-09-21
+- [tie A to B](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [tied with the date](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [tightly-scoped](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [time it to land right before ~](daily/2026-09-01/new-expressions.md) — 2026-09-01
@@ -3088,6 +3103,7 @@
 - [What touches production today is only the read-only mirror](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [what you could not verify without a browser](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [what you get can look complete](daily/2026-12-11/new-expressions.md) — 2026-12-11
+- [what your engineers call X](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [What's really being counted is X, not Y.](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [whatever access they have](daily/2026-12-13/new-expressions.md) — 2026-12-13
 - [when a one-liner suffices](daily/2026-08-10/new-expressions.md) — 2026-08-10

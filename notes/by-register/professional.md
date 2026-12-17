@@ -3372,3 +3372,27 @@
   - 예: Where the cause is genuinely unknown, say so instead of guessing.
 - **needs a recheck after X** — X 뒤에 다시 확인해야 한다. 지금 결과는 잠정이라는 표시. ≈ should be re-verified(격식), worth another look(구어). ↔ confirmed in production. [→ daily](../../daily/2026-12-17/new-expressions.md)
   - 예: That number came from staging, so it needs a recheck after the release.
+- **need to know why before changing that** — 바꾸기 전에 이유부터 알아야 한다. `why` 뒤의 절은 앞에 나왔으면 생략. ≈ I'd like to understand the reasoning first, let me find out why it's there. ↔ just change it and see. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: This timeout is set to 90 seconds, and I need to know why before changing that.
+- **one fair finding** — (리뷰에서 나온) 타당한 지적 하나. `fair` = 그렇게 말할 만한. ≈ a valid point, a legitimate concern. ↔ a false positive. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The reviewer had one fair finding: the error message never says which file failed.
+- **the same way X handles Y** — X 가 Y 를 다루는 것과 똑같이. `in ... that` 이 빠지고 절이 바로 온다. ≈ just as X does, like X does. ↔ unlike X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The app retries failed uploads the same way it handles failed downloads.
+- **That was my reading** — 내가 그렇게 해석했다는 말. 확정이 아니라는 여지를 남긴다. ≈ That's how I understood it, my interpretation was. ↔ That's confirmed. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The spec seems to allow empty names; that was my reading, so please correct me if I'm wrong.
+- **Nothing is left open on this one except ...** — 이 건에서 남은 것은 ~뿐이다. `open` = 아직 닫히지 않은. ≈ All that's left is ..., the only outstanding item is .... ↔ There are still a few loose ends. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Nothing is left open on this one except your final sign-off.
+- **what your engineers call X** — 현장에서 X 라고 부르는 것. `call A B` 의 A 가 `what` 으로 빠진 꼴. ≈ what you refer to as X, what's known as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: Is this what your engineers call the golden sample?
+- **this needs only X** — X 만 하면 된다. 말할 때는 `this only needs X` 가 더 흔하다. ≈ all you need is X, X is sufficient. ↔ this also requires X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: This needs only a page refresh; you don't have to log in again.
+- **only partly confirmed** — 일부만 확인된. `only` 가 모자란 쪽에 무게를 싣는다. ≈ not fully verified, still a bit shaky. ↔ fully confirmed, confirmed verbatim. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The root cause is only partly confirmed, so treat this as a working theory.
+- **That is my calculation, not a reported number.** — 출처의 수치가 아니라 내가 계산한 값이라고 밝히는 말. ≈ by my own math, derived rather than reported. ↔ as reported in the paper. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: That works out to about 40 users a day, but that is my calculation, not a reported number.
+- **tie A to B** — A 를 B 와 연결 짓다. `connect` 보다 단단한 관계. ≈ link A to B, attribute A to B. ↔ treat A and B separately. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The report lists three outages but does not tie them to the new release.
+- **everything here comes from the abstract** — 여기 내용은 모두 초록에서 왔다. `everything` 은 단수라 `comes`. ≈ this is based solely on the abstract, I only got to read the abstract. ↔ drawn from the full text. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: I couldn't open the full report, so everything here comes from the abstract.
+- **originally formulated as X** — 원래는 X 로 만들어진. 뒤에 달라진 점이 `but` 으로 잘 이어진다. ≈ first designed as X, started out as X. ↔ later recast as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+  - 예: The task was originally formulated as a ranking problem, but we treat it as classification.
