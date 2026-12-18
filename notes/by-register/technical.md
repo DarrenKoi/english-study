@@ -2898,3 +2898,21 @@
   - 예: The log is huge, so let's go through it in smaller slices.
 - **originally formulated as X** — 원래는 X 로 만들어진. 뒤에 달라진 점이 `but` 으로 잘 이어진다. ≈ first designed as X, started out as X. ↔ later recast as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
   - 예: The task was originally formulated as a ranking problem, but we treat it as classification.
+- **~300 hosts, of which only 20–30 carry large files** — 전체 수를 말한 뒤 `of which` 로 "그중"을 잇는다. `only` 가 적다는 판단을 싣는다. ≈ and only 20–30 of them. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: We run about 40 nightly jobs, of which only three touch the production database.
+- **Roughly 4× more HTTP round trips for the same fleet** — 같은 일에 요청·응답 왕복이 대략 4배. `round trip` 은 요청을 보내고 응답을 받는 한 번의 왕복. ≈ requests. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Fetching each row separately costs one round trip per row, so batch the query instead.
+- **small batches stop being enough** — 작게 나누는 것만으로는 부족해진다. `stop being + 형용사` 는 지금은 충분하다는 사실을 깐다. ≈ no longer suffice, won't cut it anymore. ↔ still hold up. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Once the table passes a few million rows, a single index stops being enough.
+- **The direct Airflow path is unaffected** — 변경 범위 밖에 있는 것을 한 줄로 긋는 말. 콜론 뒤에 이유를 붙인다. ≈ no change to X. ↔ X is impacted. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Existing API clients are unaffected: the new field is optional and defaults to the old behavior.
+- **lets one stalled host consume the entire request budget** — 멈춘 호스트 하나가 요청의 시간 한도를 통째로 써 버리게 둔다. `lets` 는 설정이 사고를 막지 못한다는 뜻. ≈ eat up, exhaust, hog. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: A missing timeout lets one slow query consume the entire connection pool.
+- **Two structural facts of the proxy make large files expensive** — 번호 목록 앞에서 원인의 개수와 성격을 예고하는 길잡이 문장. `structural` 은 버그가 아니라 설계에서 온다는 뜻. ≈ There are two reasons X is costly. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Two structural facts of the old schema make this migration slow.
+- **the downloader's per-host backstop fires first** — 안전장치 둘 중 이쪽이 먼저 발동한다. `fire` 는 타이머·트리거가 조건이 차서 걸리는 것. ≈ kicks in first, triggers first. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Set the client timeout below the gateway's so that the client's retry fires first.
+- **even stacked on an 800 MB pandas task** — 무거운 작업 위에 얹혀도. `even + 과거분사구` 로 최악의 겹침까지 따졌음을 보인다. ≈ even on top of. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: The export stays under the memory limit even stacked on a full cache rebuild.
+- **a batch landing several large hosts** — 큰 것이 우연히 여럿 걸린 배치. 타동사 `land` 는 "(어쩌다) 손에 넣다". ≈ a batch that happens to include. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: A worker landing two heavy reports at once can run out of memory.

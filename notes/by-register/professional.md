@@ -3396,3 +3396,15 @@
   - 예: I couldn't open the full report, so everything here comes from the abstract.
 - **originally formulated as X** — 원래는 X 로 만들어진. 뒤에 달라진 점이 `but` 으로 잘 이어진다. ≈ first designed as X, started out as X. ↔ later recast as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
   - 예: The task was originally formulated as a ranking problem, but we treat it as classification.
+- **~300 hosts, of which only 20–30 carry large files** — 전체 수를 말한 뒤 `of which` 로 "그중"을 잇는다. `only` 가 적다는 판단을 싣는다. ≈ and only 20–30 of them. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: We run about 40 nightly jobs, of which only three touch the production database.
+- **The direct Airflow path is unaffected** — 변경 범위 밖에 있는 것을 한 줄로 긋는 말. 콜론 뒤에 이유를 붙인다. ≈ no change to X. ↔ X is impacted. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Existing API clients are unaffected: the new field is optional and defaults to the old behavior.
+- **Two structural facts of the proxy make large files expensive** — 번호 목록 앞에서 원인의 개수와 성격을 예고하는 길잡이 문장. `structural` 은 버그가 아니라 설계에서 온다는 뜻. ≈ There are two reasons X is costly. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Two structural facts of the old schema make this migration slow.
+- **It cannot stream per-file the way the direct path does** — 저쪽처럼은 못 한다. `the way S does` 의 `does` 가 앞의 동사구를 대신한다. ≈ as X does (격식), unlike X. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: The mobile app can't cache responses the way the web client does.
+- **resolved in the grilling session** — 수치나 전제가 어디서 확정됐는지 괄호로 밝히는 말. `resolved` 는 열려 있던 질문을 매듭지었다는 뜻. ≈ settled in, confirmed during. ↔ still open. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: The retention period, resolved in last week's review, is 20 days.
+- **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: After the merge, I checked that the new config keys landed in the right section.

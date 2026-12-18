@@ -1638,3 +1638,11 @@
   - 예: Is this what your engineers call the golden sample?
 - **in smaller slices** — 더 작게 나눠서. `in batches` 와 같은 틀. ≈ in chunks, bit by bit. ↔ all at once, in one go. [→ daily](../../daily/2026-12-18/new-expressions.md)
   - 예: The log is huge, so let's go through it in smaller slices.
+- **small batches stop being enough** — 작게 나누는 것만으로는 부족해진다. `stop being + 형용사` 는 지금은 충분하다는 사실을 깐다. ≈ no longer suffice, won't cut it anymore. ↔ still hold up. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: Once the table passes a few million rows, a single index stops being enough.
+- **It cannot stream per-file the way the direct path does** — 저쪽처럼은 못 한다. `the way S does` 의 `does` 가 앞의 동사구를 대신한다. ≈ as X does (격식), unlike X. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: The mobile app can't cache responses the way the web client does.
+- **a batch landing several large hosts** — 큰 것이 우연히 여럿 걸린 배치. 타동사 `land` 는 "(어쩌다) 손에 넣다". ≈ a batch that happens to include. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: A worker landing two heavy reports at once can run out of memory.
+- **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19/new-expressions.md)
+  - 예: After the merge, I checked that the new config keys landed in the right section.

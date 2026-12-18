@@ -1227,7 +1227,8 @@
     "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08.jsonl": 1524,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/4acd3902-110e-4bd2-aaec-998050aa53ad.jsonl": 384,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/809c2bbb-af8c-4419-a116-dc63271b2424.jsonl": 364,
-    "-Users-daeyoung-Codes-pm-notes/e6437f11-1672-4060-9844-b65e4b694076/subagents/agent-a864e95fcdba8629f.jsonl": 63
+    "-Users-daeyoung-Codes-pm-notes/e6437f11-1672-4060-9844-b65e4b694076/subagents/agent-a864e95fcdba8629f.jsonl": 63,
+    "-Users-daeyoung-Codes-english-study/22f2e13d-b5a9-4908-a501-d1d10a928b3c.jsonl": 177
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1954,7 +1955,32 @@
     "skewnono_v3_nuxt/docs/office-migration/to-office-workspace-contrib-261214.md": "skewnono_v3_nuxt/docs/office-migration/to-office-workspace-contrib-261214.md:1797228835.779264:11424",
     "skewnono_v3_nuxt/docs/office-migration/reply-workspace-contrib-261214.md": "skewnono_v3_nuxt/docs/office-migration/reply-workspace-contrib-261214.md:1797228835.7789705:7030",
     "skewnono_v3_nuxt/docs/contributing/starter/README.md": "skewnono_v3_nuxt/docs/contributing/starter/README.md:1797228835.7696629:9294",
-    "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md": "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md:1797227451.7633142:764"
+    "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md": "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md:1797227451.7633142:764",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/msr_image_ftp.txt": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/msr_image_ftp.txt:1797577614.362339:9912",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/recipe_idp.txt": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/recipe_idp.txt:1797577614.3620827:66192",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/sem_list.txt": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/sem_list.txt:1797577614.3616414:8422",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/office/to-office-recipe-copy-261018.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/office/to-office-recipe-copy-261018.md:1797577614.36101:10288",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/14-office-first-run.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/14-office-first-run.md:1797577614.3599448:852",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/11-source-change-detect.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/11-source-change-detect.md:1797577614.3596246:1170",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/09-cancel-close-retry.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/09-cancel-close-retry.md:1797577614.3593144:916",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/10-scheduler.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/10-scheduler.md:1797577614.3590353:1527",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/README.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/README.md:1797577614.3587918:1257",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/02-ftpclient-overwrite-mkdir.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/02-ftpclient-overwrite-mkdir.md:1797577614.3584363:1107",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/05-transfer-verify.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/05-transfer-verify.md:1797577614.3581274:4011",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/03-source-browse.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/03-source-browse.md:1797577614.357793:1950",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/07-idw-option.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/07-idw-option.md:1797577614.3574536:2827",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/06-preflight-confirm.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/06-preflight-confirm.md:1797577614.357123:2469",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/04-job-snapshot.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/04-job-snapshot.md:1797577614.356838:2638",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/13-recipe-list-command.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/13-recipe-list-command.md:1797577614.356511:578",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/08-results-view.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/08-results-view.md:1797577614.3562238:1099",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/12-restart-recovery.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/12-restart-recovery.md:1797577614.35587:4292",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/01-app-skeleton.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/tickets/01-app-skeleton.md:1797577614.3555472:2389",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/skewnono-ftp-adr-0001-proxy-batch-sizing.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/skewnono-ftp-adr-0001-proxy-batch-sizing.md:1797577614.354939:3349",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/handoff.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/handoff.md:1797577614.3546264:14071",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/review-r1.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/review-r1.md:1797577614.3542848:7311",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/spec.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/spec.md:1797577614.353998:34281",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/claude-r1.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/claude-r1.md:1797577614.3535554:8396",
+    "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1.md:1797577614.3532736:14657"
   },
-  "last_run": "2026-12-18"
+  "last_run": "2026-12-19"
 }

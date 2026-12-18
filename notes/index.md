@@ -1,6 +1,7 @@
 # 표현 인덱스
 
 알파벳 순. 각 표현 → 처음 수집된 daily 링크.
+- [~300 hosts, of which only 20–30 carry large files](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [4-digit zero padding](daily/2026-10-30/new-expressions.md) — 2026-10-30
 - [404 blames the file, 503 blames the tool or network](daily/2026-10-07/new-expressions.md) — 2026-10-07
 - [(64 sender threads) pile up](daily/2026-10-12/new-expressions.md) — 2026-10-12
@@ -11,6 +12,7 @@
 - [A and B are different things.](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [a band-aid](daily/2026-08-12/new-expressions.md) — 2026-08-12
 - [a bare verdict](daily/2026-10-12/new-expressions.md) — 2026-10-12
+- [a batch landing several large hosts](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [a batteries-included coding/filesystem agent](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [a blanket try/except](daily/2026-07-21/new-expressions.md) — 2026-07-21
 - [a blind spot](daily/2026-08-01/new-expressions.md) — 2026-08-01
@@ -909,6 +911,7 @@
 - [escape hatch](daily/2026-06-21/new-expressions.md) — 2026-06-21
 - [even granting (that) X](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [even if they didn't name it explicitly](daily/2026-12-13/new-expressions.md) — 2026-12-13
+- [even stacked on an 800 MB pandas task](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [even when the request is phrased as a question](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [even when you are confident](daily/2026-12-11/new-expressions.md) — 2026-12-11
 - [eventually stops reproducing](daily/2026-10-13/new-expressions.md) — 2026-10-13
@@ -1358,6 +1361,7 @@
 - [It adds nothing to a question with one right answer](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [It auto-clears once the condition is met](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [it behaves](daily/2026-10-05/new-expressions.md) — 2026-10-05
+- [It cannot stream per-file the way the direct path does](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [it caps out](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [it comes back if you widen the window again](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [it cost real time](daily/2026-08-12/new-expressions.md) — 2026-08-12
@@ -1472,6 +1476,7 @@
 - [land (a change)](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [land inside (the chart range)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [land off-target](daily/2026-08-25/new-expressions.md) — 2026-08-25
+- [landed in sensible alphabetical positions](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [Landed today on main](daily/2026-11-07/new-expressions.md) — 2026-11-07
 - [Large Language Models as Optimizers](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [last resort](daily/2026-06-17/new-expressions.md) — 2026-06-17
@@ -1512,6 +1517,7 @@
 - [let one mask the other](daily/2026-08-18/new-expressions.md) — 2026-08-18
 - [let the result decide](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [lets a stuck waiter go without killing anything](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [lets one stalled host consume the entire request budget](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [lets the engineer look; it must not decide for them](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [Level persists until changed or session end.](daily/2026-11-17/new-expressions.md) — 2026-11-17
 - [Likely causes, most likely first](daily/2026-10-02/new-expressions.md) — 2026-10-02
@@ -2153,6 +2159,7 @@
 - [Reserve the question for a genuine product or preference call no experiment can settle.](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [resistant to / robust to](daily/2026-06-27/new-expressions.md) — 2026-06-27
 - [resolution ladder](daily/2026-11-28/new-expressions.md) — 2026-11-28
+- [resolved in the grilling session](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [rest on](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [restate rather than advance](daily/2026-08-29/new-expressions.md) — 2026-08-29
 - [rests on evidence that does not transfer](daily/2026-11-16/new-expressions.md) — 2026-11-16
@@ -2183,6 +2190,7 @@
 - [rolling back if it lands in the future](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [root and branch](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [Rough rule:](daily/2026-09-03/new-expressions.md) — 2026-09-03
+- [Roughly 4× more HTTP round trips for the same fleet](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [roughly how heavy is the response](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [roughly triples it](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [round-trip (roundtrip)](daily/2026-06-27/new-expressions.md) — 2026-06-27
@@ -2329,6 +2337,7 @@
 - [slot around it rather than near it](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [slot into (the same lifecycle)](daily/2026-07-04/new-expressions.md) — 2026-07-04
 - [slower and no lighter](daily/2026-08-11/new-expressions.md) — 2026-08-11
+- [small batches stop being enough](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [Small, but real.](daily/2026-08-18/new-expressions.md) — 2026-08-18
 - [smells like ...](daily/2026-07-22/new-expressions.md) — 2026-07-22
 - [smoke-test](daily/2026-07-30/new-expressions.md) — 2026-07-30
@@ -2662,11 +2671,13 @@
 - [the diagnosis stands](daily/2026-09-11/new-expressions.md) — 2026-09-11
 - [the diff additionally invents (X)](daily/2026-08-28/new-expressions.md) — 2026-08-28
 - [the difference is whether the result has been seen](daily/2026-10-22/new-expressions.md) — 2026-10-22
+- [The direct Airflow path is unaffected](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [the disciplined move is to X](daily/2026-07-09/new-expressions.md) — 2026-07-09
 - [the discriminator is X](daily/2026-08-13/new-expressions.md) — 2026-08-13
 - [the docstring describes the old bug as the new behavior](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [the documented normal case](daily/2026-07-30/new-expressions.md) — 2026-07-30
 - [the done bar](daily/2026-07-18/new-expressions.md) — 2026-07-18
+- [the downloader's per-host backstop fires first](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [The drift is already real.](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [the durable record](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [(the endpoints) are exempt from the rate limit](daily/2026-10-31/new-expressions.md) — 2026-10-31
@@ -2992,6 +3003,7 @@
 - [Two rungs work → take the higher one and move on.](daily/2026-11-13/new-expressions.md) — 2026-11-13
 - [two sites I deliberately left alone](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [two spellings of one action](daily/2026-09-07/new-expressions.md) — 2026-09-07
+- [Two structural facts of the proxy make large files expensive](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [Two things go missing when a repo is copied by hand.](daily/2026-09-09/new-expressions.md) — 2026-09-09
 - [two things jump out](daily/2026-07-31/new-expressions.md) — 2026-07-31
 - [Two things remain open:](daily/2026-10-26/new-expressions.md) — 2026-10-26
