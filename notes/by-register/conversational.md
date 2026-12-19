@@ -1646,3 +1646,11 @@
   - 예: A worker landing two heavy reports at once can run out of memory.
 - **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19/new-expressions.md)
   - 예: After the merge, I checked that the new config keys landed in the right section.
+- **there were none to remove** — 지울 대상이 아예 없었다는 보고. `none` 이 앞의 복수 명사를 받아 `were`. ≈ there was nothing to remove, no worktrees needed removing. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: I checked for stale lock files before restarting, but there were none to remove.
+- **It was not a git checkout any more, only 268K of Nuxt caches** — `not A any more, only B` 로 "이제 A 는 아니고 B 뿐". 크기 뒤에 `of` 로 내용물을 잇는다. ≈ no longer A, just B. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The staging server is not a real environment any more, only a box that runs two cron jobs.
+- **so nothing was lost with that folder** — 삭제를 알린 뒤 잃은 것이 없다고 안심시키는 말. `with` 는 "함께 딸려서". ≈ so deleting it cost us nothing. ↔ so that work went with it. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The report had already been exported to PDF, so nothing was lost with the old database.
+- **Does bundle-level atomic swap (…) beat per-file no-clobber `put`?** — `Does A beat B?` 로 두 설계안의 우열을 묻는다. `atomic swap` 은 통째로 바꿔치기, `no-clobber` 는 덮어쓰지 않음. ≈ Is A better than B?, Is A preferable to B? (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Does a single nightly rebuild beat patching the index after every write?

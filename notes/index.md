@@ -439,6 +439,7 @@
 - [be silently dropped](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [be silently loosened](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [be straight that …](daily/2026-08-25/new-expressions.md) — 2026-08-25
+- [Be strict: do not guess.](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [Be sure to adhere to these instructions.](daily/2026-12-13/new-expressions.md) — 2026-12-13
 - [be torn down / teardown](daily/2026-07-17/new-expressions.md) — 2026-07-17
 - [(be) theatre](daily/2026-08-29/new-expressions.md) — 2026-08-29
@@ -774,6 +775,7 @@
 - [designing against guessed data](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [designing is a given](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [(dev-environment left as is)](daily/2026-11-19/new-expressions.md) — 2026-11-19
+- [Dexter was never reported standalone](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [did not exercise (X) by hand](daily/2026-10-26/new-expressions.md) — 2026-10-26
 - [did not land on disk](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [did not surface in any result](daily/2026-10-11/new-expressions.md) — 2026-10-11
@@ -830,6 +832,7 @@
 - [document what it actually returns, not what feels canonical](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [documented failure mode](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [docx/pptx/reading.html are regenerated not hand-edited](daily/2026-11-19/new-expressions.md) — 2026-11-19
+- [Does bundle-level atomic swap (…) beat per-file no-clobber `put`?](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [does no harm](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [does not improve by waiting](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [does not look sorted as one list](daily/2026-11-09/new-expressions.md) — 2026-11-09
@@ -857,6 +860,7 @@
 - [doubles as](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [downstream consumer](daily/2026-06-28/new-expressions.md) — 2026-06-28
 - [drag in (a dependency)](daily/2026-07-24/new-expressions.md) — 2026-07-24
+- [Drag is described as supported, with no separate numbers.](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [draw a lucky seed](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [dresses up as efficiency](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [drift (from)](daily/2026-06-23/new-expressions.md) — 2026-06-23
@@ -1033,6 +1037,7 @@
 - [found late if ever](daily/2026-07-31/new-expressions.md) — 2026-07-31
 - [found no public fab deployment of instruction-tuned VLM on SEM](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Found the shape of it.](daily/2026-09-20/new-expressions.md) — 2026-09-20
+- [Frames are about 200 ms apart](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [framework-free pure util](daily/2026-06-27/new-expressions.md) — 2026-06-27
 - [from a (memory) standpoint](daily/2026-06-19/new-expressions.md) — 2026-06-19
 - [from helpful to actively dangerous](daily/2026-08-13/new-expressions.md) — 2026-08-13
@@ -1370,6 +1375,7 @@
 - [it does not get a fresh one](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [It doesn't stand up to light scrutiny.](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [it earns its own (bar)](daily/2026-08-28/new-expressions.md) — 2026-08-28
+- [It handles up to three steps but works best on single-task instructions.](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [it has never run against the real Redis and MinIO](daily/2026-10-07/new-expressions.md) — 2026-10-07
 - [It is a long shot.](daily/2026-11-07/new-expressions.md) — 2026-11-07
 - [It is illustrative, like X elsewhere on the page](daily/2026-10-31/new-expressions.md) — 2026-10-31
@@ -1403,6 +1409,7 @@
 - [It shows as an empty chart, not an error.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [It solves none of our problems](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [it wants its own change](daily/2026-08-17/new-expressions.md) — 2026-08-17
+- [It was not a git checkout any more, only 268K of Nuxt caches](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [it was outside my scope](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [it was wired into](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [It works, but only while …](daily/2026-09-27/new-expressions.md) — 2026-09-27
@@ -1959,6 +1966,7 @@
 - [pays load to say nothing](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [Per memory, …](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [per the (pathspec) rule](daily/2026-08-31/new-expressions.md) — 2026-08-31
+- [per the model card](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [per your ruling](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [per your standing preference](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [per your standing rule](daily/2026-09-09/new-expressions.md) — 2026-09-09
@@ -2141,11 +2149,13 @@
 - [renders as intended](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [repeats aren't padding](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [replace something wholesale](daily/2026-07-30/new-expressions.md) — 2026-07-30
+- [Reply with a compact list keyed 1a..3d.](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [repo-scoped, not global](daily/2026-08-30/new-expressions.md) — 2026-08-30
 - [report findings ranked by severity](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Report numbers, not rows.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [Report only actionable findings.](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [Report only what the pages say](daily/2026-12-02/new-expressions.md) — 2026-12-02
+- [Report only what the pages state](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [report only what they actually say](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [Report only what you can read on them.](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [Report outcomes, decisions, and anything the user must act on.](daily/2026-11-22/new-expressions.md) — 2026-11-22
@@ -2316,6 +2326,7 @@
 - [silently skips](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [silently widen permission posture](daily/2026-09-08/new-expressions.md) — 2026-09-08
 - [siloed by owner](daily/2026-10-11/new-expressions.md) — 2026-10-11
+- [since neither is a worktree](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [single source of truth](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [sit behind (an interface)](daily/2026-06-18/new-expressions.md) — 2026-06-18
 - [sit clear of](daily/2026-10-02/new-expressions.md) — 2026-10-02
@@ -2352,6 +2363,7 @@
 - [so it isn't re-asked next session](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [so it opens with the feedback list and each question slide carries 답변, 검토, 논의](daily/2026-11-24/new-expressions.md) — 2026-11-24
 - [so nothing looked broken](daily/2026-12-17/new-expressions.md) — 2026-12-17
+- [so nothing was lost with that folder](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [so one tool can't hog X](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [so the council does not re-tread it](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [so the diagnosis held](daily/2026-09-09/new-expressions.md) — 2026-09-09
@@ -2883,6 +2895,7 @@
 - [Then measure instead of debating](daily/2026-11-16/new-expressions.md) — 2026-11-16
 - [there is a known race when ...](daily/2026-11-06/new-expressions.md) — 2026-11-06
 - [There is no separate flag to flip.](daily/2026-10-07/new-expressions.md) — 2026-10-07
+- [there were none to remove](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [There's a … page — that's the …](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [there's no room for X](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [there's nothing left for it to switch off](daily/2026-09-14/new-expressions.md) — 2026-09-14

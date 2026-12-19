@@ -3408,3 +3408,23 @@
   - 예: The retention period, resolved in last week's review, is 20 days.
 - **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19/new-expressions.md)
   - 예: After the merge, I checked that the new config keys landed in the right section.
+- **there were none to remove** — 지울 대상이 아예 없었다는 보고. `none` 이 앞의 복수 명사를 받아 `were`. ≈ there was nothing to remove, no worktrees needed removing. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: I checked for stale lock files before restarting, but there were none to remove.
+- **so nothing was lost with that folder** — 삭제를 알린 뒤 잃은 것이 없다고 안심시키는 말. `with` 는 "함께 딸려서". ≈ so deleting it cost us nothing. ↔ so that work went with it. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The report had already been exported to PDF, so nothing was lost with the old database.
+- **since neither is a worktree** — 둘을 손대지 않은 이유를 한 번에 댄다. `neither` 는 단수 취급, 셋 이상이면 `none of them`. ≈ because neither one is, as neither is (문어). ↔ since both are. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: I skipped the two config files, since neither is read at startup.
+- **Be strict: do not guess.** — 검증을 맡길 때 추측으로 빈칸을 메우지 말라는 지시. 콜론 앞은 태도, 뒤는 행동. ≈ Don't fill gaps with guesses, Err on the side of "not found". ↔ Use your best judgment. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Be strict: do not mark a test as passing unless you saw it pass.
+- **Report only what the pages state** — 출처에 적힌 사실만 가져오라고 범위를 긋는 말. `state` 는 `say` 의 격식형. ≈ Stick to what the pages say (구어), Limit your report to what the sources state (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Report only what the logs show, and say "no evidence" where they are silent.
+- **Reply with a compact list keyed 1a..3d.** — 답의 꼴을 지정하는 말. `keyed (by)` 는 "~를 키로 삼은". ≈ Answer in a short list labelled 1a to 3d, Return a list indexed by claim ID. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Reply with a short table keyed by ticket number.
+- **It handles up to three steps but works best on single-task instructions.** — 되는 한계(`handles up to`)와 권장 범위(`works best on`)를 `but` 으로 가른다. ≈ It can do up to three, though it's at its best with one. ↔ It struggles with anything beyond one step. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The parser handles files up to 2 GB but works best on files under 100 MB.
+- **Dexter was never reported standalone** — 묶인 수치만 있고 단독 수치는 없다는 지적. `standalone` 이 부사처럼 "단독으로". ≈ on its own, in isolation (격식), by itself (구어). ↔ only as part of the full system. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The cache layer was never benchmarked standalone, only together with the new index.
+- **Drag is described as supported, with no separate numbers.** — 출처가 된다고만 하고 수치는 안 줬다는 것을 `is described as` 로 거리를 두고 전한다. ≈ Drag support is claimed but not quantified. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The feature is described as stable, with no test results to back that up.
+- **per the model card** — 출처를 문장 끝이나 괄호에 짧게 붙이는 `per`(= according to). ≈ according to the model card (평이), as stated in the model card (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The limit is 50 requests per minute, per the API docs.

@@ -2916,3 +2916,15 @@
   - 예: The export stays under the memory limit even stacked on a full cache rebuild.
 - **a batch landing several large hosts** — 큰 것이 우연히 여럿 걸린 배치. 타동사 `land` 는 "(어쩌다) 손에 넣다". ≈ a batch that happens to include. [→ daily](../../daily/2026-12-19/new-expressions.md)
   - 예: A worker landing two heavy reports at once can run out of memory.
+- **It was not a git checkout any more, only 268K of Nuxt caches** — `not A any more, only B` 로 "이제 A 는 아니고 B 뿐". 크기 뒤에 `of` 로 내용물을 잇는다. ≈ no longer A, just B. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The staging server is not a real environment any more, only a box that runs two cron jobs.
+- **Reply with a compact list keyed 1a..3d.** — 답의 꼴을 지정하는 말. `keyed (by)` 는 "~를 키로 삼은". ≈ Answer in a short list labelled 1a to 3d, Return a list indexed by claim ID. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Reply with a short table keyed by ticket number.
+- **Does bundle-level atomic swap (…) beat per-file no-clobber `put`?** — `Does A beat B?` 로 두 설계안의 우열을 묻는다. `atomic swap` 은 통째로 바꿔치기, `no-clobber` 는 덮어쓰지 않음. ≈ Is A better than B?, Is A preferable to B? (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: Does a single nightly rebuild beat patching the index after every write?
+- **Frames are about 200 ms apart** — `수치 + apart` 로 간격을 말한다. 명사 뒤에도 붙는다(`4 states, 33 ms apart`). ≈ at about 200 ms intervals (격식), every 200 ms or so (구어). [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The two deploys were only ten minutes apart, so the logs overlap.
+- **It handles up to three steps but works best on single-task instructions.** — 되는 한계(`handles up to`)와 권장 범위(`works best on`)를 `but` 으로 가른다. ≈ It can do up to three, though it's at its best with one. ↔ It struggles with anything beyond one step. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The parser handles files up to 2 GB but works best on files under 100 MB.
+- **Dexter was never reported standalone** — 묶인 수치만 있고 단독 수치는 없다는 지적. `standalone` 이 부사처럼 "단독으로". ≈ on its own, in isolation (격식), by itself (구어). ↔ only as part of the full system. [→ daily](../../daily/2026-12-20/new-expressions.md)
+  - 예: The cache layer was never benchmarked standalone, only together with the new index.
