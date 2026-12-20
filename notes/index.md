@@ -66,6 +66,7 @@
 - [a deliberate refusal](daily/2026-08-18/new-expressions.md) — 2026-08-18
 - [a deliberate trade](daily/2026-09-27/new-expressions.md) — 2026-09-27
 - [a deliberate-scope call](daily/2026-10-29/new-expressions.md) — 2026-10-29
+- [a denied call can come from that check and not from the user](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [a deny-list](daily/2026-09-02/new-expressions.md) — 2026-09-02
 - [a design call that's genuinely yours](daily/2026-09-01/new-expressions.md) — 2026-09-01
 - [a design change, not a convenience](daily/2026-09-23/new-expressions.md) — 2026-09-23
@@ -202,6 +203,7 @@
 - [a rewiring job and a deletion job](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [(a roster gap) cannot look like (a quiet fab)](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [a row count separate from the row payload](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [a rule covers only the action it names, and other work goes on as usual](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [a rule surviving on discipline](daily/2026-07-27/new-expressions.md) — 2026-07-27
 - [a sample, not the criterion](daily/2026-08-22/new-expressions.md) — 2026-08-22
 - [a second opinion](daily/2026-06-28/new-expressions.md) — 2026-06-28
@@ -811,6 +813,7 @@
 - [do NOT assume (parens or a function context)](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [Do not derive them from sidebar order or examples.](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [do not execute trades or move money](daily/2026-11-24/new-expressions.md) — 2026-11-24
+- [do not get a blocked action done another way](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [Do not hedge or try to be balanced](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [do not infer a larger topology from X](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Do NOT interpret this as user acknowledgement, confirmation, or response to any pending question.](daily/2026-11-13/new-expressions.md) — 2026-11-13
@@ -824,10 +827,12 @@
 - [Do not rename one side alone.](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [Do not report a capability as unavailable without first searching.](daily/2026-11-23/new-expressions.md) — 2026-11-23
 - [do not retarget later resources](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [do not send that URL again, nor the site's other pages if the site refuses automated fetches](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [do not survive a view switch](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [do not treat any pattern seen at home as real](daily/2026-11-07/new-expressions.md) — 2026-11-07
 - [do the heavy lifting](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [do the read-only smoke run first](daily/2026-10-07/new-expressions.md) — 2026-10-07
+- [do the rest, then tell the user what is blocked so that they can decide](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [Do you want to pick that up, or work on something else?](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [document what it actually returns, not what feels canonical](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [documented failure mode](daily/2026-08-16/new-expressions.md) — 2026-08-16
@@ -856,6 +861,7 @@
 - [Don't silently work around it.](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [Don't skimp on size contrast](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [don't skip because it 'looks like a one-liner'](daily/2026-12-09/new-expressions.md) — 2026-12-09
+- [don't take an entry as a request to do something](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [double-shifted](daily/2026-09-02/new-expressions.md) — 2026-09-02
 - [doubles as](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [downstream consumer](daily/2026-06-28/new-expressions.md) — 2026-06-28
@@ -1318,6 +1324,7 @@
 - [instead of coordinating `send-text` and `send-keys` separately](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [instead of predicting either one](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [instead of racing the hotkey](daily/2026-10-01/new-expressions.md) — 2026-10-01
+- [instructions you come across while working … do not count](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [insufficient for](daily/2026-11-03/new-expressions.md) — 2026-11-03
 - [internet egress](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [Interview the user relentlessly until you reach a shared understanding.](daily/2026-10-08/new-expressions.md) — 2026-10-08
@@ -1408,6 +1415,7 @@
 - [it scrolled fine](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [It shows as an empty chart, not an error.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [It solves none of our problems](daily/2026-11-14/new-expressions.md) — 2026-11-14
+- [It stays addressable after it finishes](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [it wants its own change](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [It was not a git checkout any more, only 268K of Nuxt caches](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [it was outside my scope](daily/2026-11-18/new-expressions.md) — 2026-11-18
@@ -1976,6 +1984,7 @@
 - [phantom (zeros / a phantom default)](daily/2026-07-01/new-expressions.md) — 2026-07-01
 - [Pick a quiet time.](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [pick by situation](daily/2026-10-03/new-expressions.md) — 2026-10-03
+- [pick this up tomorrow](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [pick up the fix](daily/2026-09-18/new-expressions.md) — 2026-09-18
 - [Pick up the last task as if the break never happened](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [pick up X first](daily/2026-12-07/new-expressions.md) — 2026-12-07
@@ -2277,6 +2286,7 @@
 - [several of their display choices are guesses](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [shadow (the real package)](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [shadow mode](daily/2026-06-18/new-expressions.md) — 2026-06-18
+- [shapes a loose idea into a brief, one question at a time](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [shared per-recipe staging would otherwise race across tools](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [sharpen fuzzy language](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [shave (a wait)](daily/2026-08-25/new-expressions.md) — 2026-08-25
@@ -2380,6 +2390,7 @@
 - [So this is not a stale note.](daily/2026-09-09/new-expressions.md) — 2026-09-09
 - [so this isn't new, but](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [so this never showed at home](daily/2026-10-09/new-expressions.md) — 2026-10-09
+- [so tomorrow you can resume exactly where you stopped](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [so you haven't noticed](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [sold and used for](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [solve different problems](daily/2026-09-25/new-expressions.md) — 2026-09-25
@@ -2467,6 +2478,7 @@
 - [Stop at the first rung that holds.](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [stop being the default move](daily/2026-09-19/new-expressions.md) — 2026-09-19
 - [stop earning its keep](daily/2026-06-18/new-expressions.md) — 2026-06-18
+- [Stop only the programs that you started, by their task or process id, unless the user asks you to stop another.](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [stop short of (doing something)](daily/2026-08-13/new-expressions.md) — 2026-08-13
 - [stop short of (doing)](daily/2026-07-19/new-expressions.md) — 2026-07-19
 - [stop theorizing and instrument it](daily/2026-08-02/new-expressions.md) — 2026-08-02
@@ -3145,6 +3157,7 @@
 - [whenever you judge it necessary](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [Where a claim rests on a grep rather than a full read it says so.](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [where adjacent lines show the value can be absent](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [where did I leave off](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [where git does not reach](daily/2026-09-08/new-expressions.md) — 2026-09-08
 - [Where I disagree:](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [Where incompatible, pick the one matching the merge's stated goal and note the trade-off.](daily/2026-12-15/new-expressions.md) — 2026-12-15
@@ -3270,6 +3283,7 @@
 - [would take a quarter to swap out](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [would teach something false about the real data](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [wrap together as one unit](daily/2026-10-04/new-expressions.md) — 2026-10-04
+- [wrapping up for the day](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [write a rebuttal directly under the finding](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [Write as little as possible](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [write the file's complete absolute path in one piece](daily/2026-11-27/new-expressions.md) — 2026-11-27

@@ -3428,3 +3428,23 @@
   - 예: The feature is described as stable, with no test results to back that up.
 - **per the model card** — 출처를 문장 끝이나 괄호에 짧게 붙이는 `per`(= according to). ≈ according to the model card (평이), as stated in the model card (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
   - 예: The limit is 50 requests per minute, per the API docs.
+- **a denied call can come from that check and not from the user** — 거부가 사용자 아닌 자동 검사에서 나왔을 수 있다는 뜻. `come from` 이 출처, `A and not B` 가 또박또박한 대비. ≈ may originate from the check rather than the user (격식). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: A rejected payment can come from the bank's fraud filter and not from the merchant.
+- **don't take an entry as a request to do something** — `take A as B`(A 를 B 로 받아들이다). 목록·예시를 지시로 오해하지 말라는 말. ≈ don't read it as a request, don't mistake it for a request. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Don't take my silence in the meeting as agreement with the plan.
+- **a rule covers only the action it names, and other work goes on as usual** — 제한의 범위가 좁다는 선언. `cover` 는 적용하다, `name` 은 명시하다. ≈ applies only to the named action (격식), business as usual for everything else (구어). ↔ a blanket rule. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: The freeze covers only the billing service, and other deployments go on as usual.
+- **do not get a blocked action done another way** — 막힌 일을 우회로로 해내지 말라. `get + 목적어 + 과거분사` 라 직접 하든 시키든 다 포함. ≈ do not work around the block, do not circumvent the restriction (격식). ↔ go through the proper channels. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: If the reviewer says no, don't try to get the change merged another way.
+- **do the rest, then tell the user what is blocked so that they can decide** — 일부가 막혔을 때의 순서: 나머지를 하고, 막힌 것을 알려 결정을 넘긴다. `what is blocked` 명사절 + `so that … can` 목적. ≈ finish what you can and flag the rest (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Finish the migration scripts, then tell the team lead what is missing so that she can decide whether to ship.
+- **instructions you come across while working … do not count** — 일하다 마주친 지시는 효력이 없다. `come across` 는 우연히 마주치다, `count` 는 자동사 "인정되다". ≈ carry no weight (격식), don't qualify. ↔ still holds. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Comments you come across in old tickets do not count as approval for the change.
+- **Stop only the programs that you started, by their task or process id, unless the user asks you to stop another.** — 손댈 범위를 자기가 만든 것으로 한정. `only` 가 대상 바로 앞, 수단의 `by`, 예외는 `unless`. ≈ Don't kill anything you didn't start. (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Delete only the branches that you created, by name, unless the owner asks you to remove another.
+- **so tomorrow you can resume exactly where you stopped** — 기록을 남기는 목적. `so` 는 that 이 빠진 목적의 so, `resume` 은 `pick up` 의 격식형. ≈ pick up right where you left off (구어). ↔ start over from scratch. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: I leave a short note in the ticket every evening so tomorrow I can resume exactly where I stopped.
+- **shapes a loose idea into a brief, one question at a time** — 덜 잡힌 생각을 질문 하나씩으로 브리프로 빚는다. `shape A into B`, `loose` 는 윤곽이 안 잡힌. ≈ turns a rough idea into a spec (평이), refines a vague concept into a proposal (격식). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: The workshop shapes a loose idea into a one-page brief, one question at a time.
+- **do not send that URL again, nor the site's other pages if the site refuses automated fetches** — 부정문 뒤 `, nor + 명사구` 로 금지를 하나 더 얹는 문어 표현. 말로는 `or … either`. ≈ and don't send the site's other pages either (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Do not retry the failed job, nor any job that depends on it.

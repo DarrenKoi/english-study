@@ -2928,3 +2928,11 @@
   - 예: The parser handles files up to 2 GB but works best on files under 100 MB.
 - **Dexter was never reported standalone** — 묶인 수치만 있고 단독 수치는 없다는 지적. `standalone` 이 부사처럼 "단독으로". ≈ on its own, in isolation (격식), by itself (구어). ↔ only as part of the full system. [→ daily](../../daily/2026-12-20/new-expressions.md)
   - 예: The cache layer was never benchmarked standalone, only together with the new index.
+- **a denied call can come from that check and not from the user** — 거부가 사용자 아닌 자동 검사에서 나왔을 수 있다는 뜻. `come from` 이 출처, `A and not B` 가 또박또박한 대비. ≈ may originate from the check rather than the user (격식). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: A rejected payment can come from the bank's fraud filter and not from the merchant.
+- **Stop only the programs that you started, by their task or process id, unless the user asks you to stop another.** — 손댈 범위를 자기가 만든 것으로 한정. `only` 가 대상 바로 앞, 수단의 `by`, 예외는 `unless`. ≈ Don't kill anything you didn't start. (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Delete only the branches that you created, by name, unless the owner asks you to remove another.
+- **It stays addressable after it finishes** — 끝난 뒤에도 이름·ID 로 계속 부를 수 있다. `stay + 형용사` 는 상태 유지. ≈ remains reachable (격식), you can still message it afterwards (구어). ↔ is torn down on exit. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: The worker stays addressable after it finishes, so you can ask it for the logs later.
+- **do not send that URL again, nor the site's other pages if the site refuses automated fetches** — 부정문 뒤 `, nor + 명사구` 로 금지를 하나 더 얹는 문어 표현. 말로는 `or … either`. ≈ and don't send the site's other pages either (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Do not retry the failed job, nor any job that depends on it.

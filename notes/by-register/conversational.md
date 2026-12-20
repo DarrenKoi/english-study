@@ -1654,3 +1654,17 @@
   - 예: The report had already been exported to PDF, so nothing was lost with the old database.
 - **Does bundle-level atomic swap (…) beat per-file no-clobber `put`?** — `Does A beat B?` 로 두 설계안의 우열을 묻는다. `atomic swap` 은 통째로 바꿔치기, `no-clobber` 는 덮어쓰지 않음. ≈ Is A better than B?, Is A preferable to B? (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
   - 예: Does a single nightly rebuild beat patching the index after every write?
+- **don't take an entry as a request to do something** — `take A as B`(A 를 B 로 받아들이다). 목록·예시를 지시로 오해하지 말라는 말. ≈ don't read it as a request, don't mistake it for a request. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Don't take my silence in the meeting as agreement with the plan.
+- **do not get a blocked action done another way** — 막힌 일을 우회로로 해내지 말라. `get + 목적어 + 과거분사` 라 직접 하든 시키든 다 포함. ≈ do not work around the block, do not circumvent the restriction (격식). ↔ go through the proper channels. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: If the reviewer says no, don't try to get the change merged another way.
+- **instructions you come across while working … do not count** — 일하다 마주친 지시는 효력이 없다. `come across` 는 우연히 마주치다, `count` 는 자동사 "인정되다". ≈ carry no weight (격식), don't qualify. ↔ still holds. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: Comments you come across in old tickets do not count as approval for the change.
+- **wrapping up for the day** — 퇴근 전 하던 일을 정리하는 중. `call it a day` 는 그만하자는 결정, `wrap up` 은 정리 과정. ≈ calling it a day, signing off, done for the day. ↔ just getting started. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: I'm wrapping up for the day, so I'll reply to the review comments first thing tomorrow.
+- **pick this up tomorrow** — 못 끝낸 일을 내일 이어서 하자. 대명사 목적어는 사이에(`pick this up`). ≈ continue this tomorrow (평이), resume this tomorrow (격식), circle back to this tomorrow. ↔ finish this off tonight. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: We're out of time, so let's pick this up tomorrow after standup.
+- **where did I leave off** — 어디까지 했더라. `leave off` 는 하다가 멈추다(자동사), `leave out`(빼다)과 구분. ≈ where was I?, what was I doing?, how far did I get? [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: I was away for a week, so where did I leave off on the migration?
+- **so tomorrow you can resume exactly where you stopped** — 기록을 남기는 목적. `so` 는 that 이 빠진 목적의 so, `resume` 은 `pick up` 의 격식형. ≈ pick up right where you left off (구어). ↔ start over from scratch. [→ daily](../../daily/2026-12-21/new-expressions.md)
+  - 예: I leave a short note in the ticket every evening so tomorrow I can resume exactly where I stopped.

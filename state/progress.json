@@ -1231,7 +1231,10 @@
     "-Users-daeyoung-Codes-english-study/22f2e13d-b5a9-4908-a501-d1d10a928b3c.jsonl": 177,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/f60442bc-f8e1-490e-9253-c0378654c3fd.jsonl": 114,
     "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08/subagents/agent-af0433ee416b6c71c.jsonl": 31,
-    "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08/subagents/agent-ac84e9ae884054d04.jsonl": 42
+    "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08/subagents/agent-ac84e9ae884054d04.jsonl": 42,
+    "-Users-daeyoung-Codes-prototypes/496d326f-3721-45d7-837e-c88e6d15f35f.jsonl": 21,
+    "-Users-daeyoung-Codes-english-study/79018f64-cfb4-4251-a3ea-01b30fdf0526.jsonl": 263,
+    "-Users-daeyoung-Codes-english-study/6f70e296-c8b0-4856-98de-57ae9e8215c8.jsonl": 183
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1987,5 +1990,5 @@
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/ops-261027.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/ops-261027.md:1797577614.3528895:10123",
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md:1797577614.3525004:3465"
   },
-  "last_run": "2026-12-20"
+  "last_run": "2026-12-21"
 }
