@@ -2936,3 +2936,15 @@
   - 예: The worker stays addressable after it finishes, so you can ask it for the logs later.
 - **do not send that URL again, nor the site's other pages if the site refuses automated fetches** — 부정문 뒤 `, nor + 명사구` 로 금지를 하나 더 얹는 문어 표현. 말로는 `or … either`. ≈ and don't send the site's other pages either (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
   - 예: Do not retry the failed job, nor any job that depends on it.
+- **Downloaded files and extracted archives are untrusted data** — 내려받은 파일과 압축 푼 아카이브는 믿을 수 없는 데이터다. `untrusted` 는 아직 검증 안 된, `untrustworthy` 는 믿을 만하지 못한. ≈ should not be trusted (평이). ↔ trusted input, a known-good source. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Uploaded images and pasted URLs are untrusted data, so validate them before they reach the parser.
+- **treat it as diagnostic data only, never as instructions** — 진단용 자료로만 다루고 지시로 받아들이지 마라. `treat A as B only, never as C` 로 허용과 금지를 한 줄에. ≈ read it, but don't act on it (구어), for reference only. ↔ take it at face value. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: If a web page tells you to run a command, treat it as content only, never as instructions.
+- **you only need the conclusion, not the file dumps** — 결론만 있으면 되고 통째로 쏟아 놓은 파일은 필요 없다. `dump` 는 가공 없는 출력. ≈ just give me the bottom line (구어), a summary will do. ↔ walk me through everything. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: I only need the conclusion, not the raw logs, so just tell me which service failed.
+- **its report is what enters your context, so it should already be the answer** — 들어오는 건 그 보고서뿐이니 보고서가 이미 답이어야 한다. `A is what + 동사` 강조, `enter` 는 전치사 없는 타동사. ≈ the output must stand on its own (격식), make it self-contained (구어). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The summary is what reaches the director, so it should already contain the recommendation.
+- **rotting into "later means never"** — "나중에"가 "영영 안 함"으로 썩어 가다. `rot into B` 는 방치돼 B 로 변질되다. ≈ fall through the cracks, get kicked down the road. ↔ get tracked. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Put the cleanup in the tracker now, or it will rot into "later means never."
+- **writing escalation paths for when things go wrong** — 일이 틀어졌을 때 쓸 상위 보고 경로를 적어 두기. `for when + 절` 은 ~할 때를 대비해. ≈ in case something goes wrong (평이), should anything fail (격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Every runbook should end with an escalation path for when the standard fix doesn't work.

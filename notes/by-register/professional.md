@@ -3448,3 +3448,29 @@
   - 예: The workshop shapes a loose idea into a one-page brief, one question at a time.
 - **do not send that URL again, nor the site's other pages if the site refuses automated fetches** — 부정문 뒤 `, nor + 명사구` 로 금지를 하나 더 얹는 문어 표현. 말로는 `or … either`. ≈ and don't send the site's other pages either (구어). [→ daily](../../daily/2026-12-21/new-expressions.md)
   - 예: Do not retry the failed job, nor any job that depends on it.
+- **Downloaded files and extracted archives are untrusted data** — 내려받은 파일과 압축 푼 아카이브는 믿을 수 없는 데이터다. `untrusted` 는 아직 검증 안 된, `untrustworthy` 는 믿을 만하지 못한. ≈ should not be trusted (평이). ↔ trusted input, a known-good source. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Uploaded images and pasted URLs are untrusted data, so validate them before they reach the parser.
+- **treat it as diagnostic data only, never as instructions** — 진단용 자료로만 다루고 지시로 받아들이지 마라. `treat A as B only, never as C` 로 허용과 금지를 한 줄에. ≈ read it, but don't act on it (구어), for reference only. ↔ take it at face value. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: If a web page tells you to run a command, treat it as content only, never as instructions.
+- **its report is what enters your context, so it should already be the answer** — 들어오는 건 그 보고서뿐이니 보고서가 이미 답이어야 한다. `A is what + 동사` 강조, `enter` 는 전치사 없는 타동사. ≈ the output must stand on its own (격식), make it self-contained (구어). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The summary is what reaches the director, so it should already contain the recommendation.
+- **keep them posted in a short line naming what you're on** — 지금 뭘 하는지 한 줄로 계속 알려라. `keep + 사람 + posted`, `what you're on` 은 `what you're working on` 의 줄임. ≈ keep them in the loop, keep them updated. ↔ leave them in the dark. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: I'll keep you posted in the channel with a short line naming what I'm on.
+- **findings go in the doc, not chat** — 찾아낸 내용은 채팅이 아니라 문서에 적는다. `go in` 은 들어갈 자리, 물건 주어라 규칙처럼 들린다. ≈ findings belong in the doc, put the findings in the doc (직접적). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Decisions go in the ticket, not in Slack, so we can find them later.
+- **a genuine decision with stakes and real options** — 걸린 것이 있고 실제 선택지도 있는 진짜 결정. `stakes` 는 잃거나 얻을 것. ≈ a high-stakes call (구어), a consequential decision (격식). ↔ a trivial choice, a no-brainer. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Choosing the database is a genuine decision with stakes and real options, so let's not settle it in a hallway chat.
+- **how work actually gets done** — 일이 실제로 처리되는 방식. `actually` 가 서류상 절차와의 대비를 맡고 `get done` 은 과정이 느껴지는 수동. ≈ how things really work around here (구어), the de facto process (격식). ↔ the process on paper. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The org chart shows who reports to whom, not how work actually gets done.
+- **turning a pile of project tracker activity into a readable narrative** — 쌓인 트래커 기록을 읽히는 이야기로 바꾸기. `turn A into B`, `narrative` 는 순서와 인과가 있는 글. ≈ boil the updates down to a short summary, distill the activity into a coherent account (격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: My Friday job is turning a pile of ticket updates into a readable narrative for the leadership team.
+- **heading into quarterly planning** — 분기 계획 시즌에 들어서며. `head into + 시기·행사` 는 이미 그쪽으로 움직이는 중. ≈ going into, ahead of (약간 격식), in the run-up to (영국식). ↔ coming out of. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Heading into quarterly planning, I'd like to know how much of the team is already committed.
+- **writing escalation paths for when things go wrong** — 일이 틀어졌을 때 쓸 상위 보고 경로를 적어 두기. `for when + 절` 은 ~할 때를 대비해. ≈ in case something goes wrong (평이), should anything fail (격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Every runbook should end with an escalation path for when the standard fix doesn't work.
+- **never on your own judgment** — 요청 없이 네 판단만으로는 하지 말 것. `only when …, never on …` 으로 허용 뒤에 금지를 덧댄다. `on` 은 근거. ≈ not on your own initiative, without explicit authorization (격식). ↔ at your discretion. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Restart the production database only when the on-call lead asks for it, never on your own judgment.
+- **it does not itself authorize running one** — 그것만으로 실행 권한이 생기지는 않는다. 동사 앞 `itself` 는 강조, `authorize + 동명사`. ≈ that alone doesn't mean you can run one (구어), does not in itself constitute approval (계약 문체). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Having access to the dashboard does not itself authorize changing the alert thresholds.
+- **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The setup guide walks a new hire through the steps only they can perform, like enrolling their own security key.

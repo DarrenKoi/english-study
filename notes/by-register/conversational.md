@@ -1668,3 +1668,21 @@
   - 예: I was away for a week, so where did I leave off on the migration?
 - **so tomorrow you can resume exactly where you stopped** — 기록을 남기는 목적. `so` 는 that 이 빠진 목적의 so, `resume` 은 `pick up` 의 격식형. ≈ pick up right where you left off (구어). ↔ start over from scratch. [→ daily](../../daily/2026-12-21/new-expressions.md)
   - 예: I leave a short note in the ticket every evening so tomorrow I can resume exactly where I stopped.
+- **you only need the conclusion, not the file dumps** — 결론만 있으면 되고 통째로 쏟아 놓은 파일은 필요 없다. `dump` 는 가공 없는 출력. ≈ just give me the bottom line (구어), a summary will do. ↔ walk me through everything. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: I only need the conclusion, not the raw logs, so just tell me which service failed.
+- **keep them posted in a short line naming what you're on** — 지금 뭘 하는지 한 줄로 계속 알려라. `keep + 사람 + posted`, `what you're on` 은 `what you're working on` 의 줄임. ≈ keep them in the loop, keep them updated. ↔ leave them in the dark. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: I'll keep you posted in the channel with a short line naming what I'm on.
+- **findings go in the doc, not chat** — 찾아낸 내용은 채팅이 아니라 문서에 적는다. `go in` 은 들어갈 자리, 물건 주어라 규칙처럼 들린다. ≈ findings belong in the doc, put the findings in the doc (직접적). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Decisions go in the ticket, not in Slack, so we can find them later.
+- **that is a grilling session, a different thing** — 그건 압박 질문 세션이고 별개의 것. 쉼표 뒤 동격 명사구로 앞말을 다시 규정한다. ≈ that's a different beast (구어), that's another matter entirely (약간 격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: You're describing a rewrite, not a refactor — that is a migration project, a different thing.
+- **jot down** — 잊기 전에 짧게 적어 두다. 대명사는 사이에(`jot it down`). ≈ note down (더 반듯함), scribble down (휘갈겨), make a note of (격식 쪽). [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Let me jot that down before I forget it.
+- **rotting into "later means never"** — "나중에"가 "영영 안 함"으로 썩어 가다. `rot into B` 는 방치돼 B 로 변질되다. ≈ fall through the cracks, get kicked down the road. ↔ get tracked. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Put the cleanup in the tracker now, or it will rot into "later means never."
+- **how work actually gets done** — 일이 실제로 처리되는 방식. `actually` 가 서류상 절차와의 대비를 맡고 `get done` 은 과정이 느껴지는 수동. ≈ how things really work around here (구어), the de facto process (격식). ↔ the process on paper. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The org chart shows who reports to whom, not how work actually gets done.
+- **heading into quarterly planning** — 분기 계획 시즌에 들어서며. `head into + 시기·행사` 는 이미 그쪽으로 움직이는 중. ≈ going into, ahead of (약간 격식), in the run-up to (영국식). ↔ coming out of. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: Heading into quarterly planning, I'd like to know how much of the team is already committed.
+- **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22/new-expressions.md)
+  - 예: The setup guide walks a new hire through the steps only they can perform, like enrolling their own security key.
