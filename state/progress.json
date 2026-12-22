@@ -1235,7 +1235,8 @@
     "-Users-daeyoung-Codes-prototypes/496d326f-3721-45d7-837e-c88e6d15f35f.jsonl": 21,
     "-Users-daeyoung-Codes-english-study/79018f64-cfb4-4251-a3ea-01b30fdf0526.jsonl": 263,
     "-Users-daeyoung-Codes-english-study/6f70e296-c8b0-4856-98de-57ae9e8215c8.jsonl": 183,
-    "-Users-daeyoung-Codes-english-study/c98cf539-a58a-4570-81cb-f1167db15d7b.jsonl": 187
+    "-Users-daeyoung-Codes-english-study/c98cf539-a58a-4570-81cb-f1167db15d7b.jsonl": 187,
+    "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a11a808e4f61af1a4.jsonl": 44
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1990,14 +1991,14 @@
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1.md:1797577614.3532736:14657",
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/ops-261027.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/ops-261027.md:1797577614.3528895:10123",
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md:1797577614.3525004:3465",
-    "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md": "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md:1797827991.4661078:20338",
-    "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md:1797825857.1371906:11974",
-    "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md": "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md:1797825857.1368492:12995",
-    "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md": "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md:1797825857.1365695:54778",
+    "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md": "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md:1797898057.5872107:33825",
+    "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md:1797894334.7783003:13163",
+    "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md": "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md:1797922757.5150652:13861",
+    "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md": "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md:1797923544.6927679:69540",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-external-copy.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-external-copy.md:1797818310.9002953:7533",
-    "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md": "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md:1797816737.2465348:6190",
-    "prototypes/file_manager_ftp_servers/docs/spec/spec.md": "prototypes/file_manager_ftp_servers/docs/spec/spec.md:1797816075.512414:34810",
-    "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md:1797815424.0596523:12192",
+    "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md": "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md:1797921847.0793362:6570",
+    "prototypes/file_manager_ftp_servers/docs/spec/spec.md": "prototypes/file_manager_ftp_servers/docs/spec/spec.md:1797902215.8138216:35086",
+    "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md:1797922757.5147848:12868",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-design-check.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-design-check.md:1797813474.5369325:18786",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261018-recipe-copy.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261018-recipe-copy.md:1797811111.3161118:10466",
     "prototypes/file_manager_ftp_servers/docs/codex-review/04-codex-review-request.md": "prototypes/file_manager_ftp_servers/docs/codex-review/04-codex-review-request.md:1797810623.8310943:2957",
@@ -2005,7 +2006,10 @@
     "prototypes/file_manager_ftp_servers/docs/spec/tickets/00-index.md": "prototypes/file_manager_ftp_servers/docs/spec/tickets/00-index.md:1797810623.830159:1271",
     "prototypes/file_manager_ftp_servers/docs/spec/tickets/14-office-first-run.md": "prototypes/file_manager_ftp_servers/docs/spec/tickets/14-office-first-run.md:1797810623.8298533:856",
     "prototypes/file_manager_ftp_servers/docs/spec/tickets/13-recipe-list-command.md": "prototypes/file_manager_ftp_servers/docs/spec/tickets/13-recipe-list-command.md:1797810623.829685:579",
-    "prototypes/file_manager_ftp_servers/docs/spec/handoff.md": "prototypes/file_manager_ftp_servers/docs/spec/handoff.md:1797810623.8290381:14100"
+    "prototypes/file_manager_ftp_servers/docs/spec/handoff.md": "prototypes/file_manager_ftp_servers/docs/spec/handoff.md:1797810623.8290381:14100",
+    "skewnono_v3_nuxt/docs/next_gen/2026-12-22-endpoint-skill-readiness-review.md": "skewnono_v3_nuxt/docs/next_gen/2026-12-22-endpoint-skill-readiness-review.md:1797923848.6852343:15608",
+    "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md:1797923544.6930106:13179",
+    "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md": "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md:1797810623.8286479:23994"
   },
-  "last_run": "2026-12-22"
+  "last_run": "2026-12-23"
 }

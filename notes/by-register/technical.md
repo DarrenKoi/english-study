@@ -2948,3 +2948,21 @@
   - 예: Put the cleanup in the tracker now, or it will rot into "later means never."
 - **writing escalation paths for when things go wrong** — 일이 틀어졌을 때 쓸 상위 보고 경로를 적어 두기. `for when + 절` 은 ~할 때를 대비해. ≈ in case something goes wrong (평이), should anything fail (격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
   - 예: Every runbook should end with an escalation path for when the standard fix doesn't work.
+- **report exact figures with the sentence they come from** — 수치를 근거 문장과 함께 보고하기. `figures` 는 수치, 전치사 `from` 은 문장 끝에 남았다. ≈ quote the source sentence for each number, cite the supporting passage (격식). ↔ give me a ballpark figure. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Please report exact figures with the sentence they come from so I can check them against the paper.
+- **This configuration necessitates an ultra-thin silicon substrate** — 이 구성에서는 초박형 기판이 꼭 필요하다. `necessitate` 는 상황이 주어인 격식 동사, 목적어는 명사·동명사. ≈ requires (중립), calls for, means we need (구어). ↔ removes the need for. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The new layout necessitates a second round of thermal testing.
+- **requires thinning the substrate to about 1 µm** — 기판을 약 1 µm 까지 얇게 깎아야 한다. `require + 동명사`, `to` 는 도달한 값이고 `by` 면 깎아 낸 양. ≈ involves thinning, means grinding it down to (구어). ↔ leaves it at full thickness. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Stacking the dies requires thinning each wafer to about 50 µm first.
+- **can raise hot-spot temperatures by as much as 14 °C** — 핫스폿 온도를 최대 14 °C 까지 높일 수 있다. `by` 는 변화 폭, `as much as` 는 많게는 그만큼이나. ≈ by up to (담담함), by a maximum of (격식). ↔ by as little as, by at least. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Turning on debug logging can raise response times by as much as 200 milliseconds.
+- **can be as thick as 750 micrometers** — 두께가 750 µm 에 이르기도 한다. `as + 형용사 + as + 숫자` 는 비교가 아니라 무려 ~까지. ≈ up to 750 µm thick (중립), reaches a thickness of (격식). ↔ as thin as. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The queue can be as long as two hours on Monday mornings.
+- **consistently shows higher peak temperatures than FSPDN under realistic conditions** — 현실적인 조건에서 최고 온도가 일관되게 더 높다. `consistently` 는 잴 때마다 같은 방향, `under … conditions` 는 굳은 전치사. ≈ always runs hotter than (구어). ↔ shows no clear trend, under idealized conditions. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The new parser consistently shows lower memory use than the old one under realistic workloads.
+- **may carry numbers that the text extraction did not capture** — 추출로는 잡지 못한 수치가 들어 있을 수 있다. `carry` 는 정보를 싣다, `capture` 는 놓치지 않고 담다. ≈ there may be numbers I couldn't see (구어), may contain data not reflected in (격식). [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The scanned appendix may carry dates that the text search did not capture.
+- **the two figures come from different sources and should not be merged** — 출처가 다른 두 수치는 합치면 안 된다. 행위자를 뺀 수동태라 규칙처럼 들린다. ≈ should be kept separate, don't lump them together (구어). ↔ can be combined. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The survey and the server logs count users differently, so the two totals should not be merged.
+- **These are inputs to the simulation** — 시뮬레이션에 넣은 입력값이다. `input` 의 짝은 `to`. ≈ assumed values, parameters fed into the model. ↔ measured results, outputs of the simulation. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: These are inputs to the simulation, so don't quote them as test results.

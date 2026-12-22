@@ -1686,3 +1686,15 @@
   - 예: Heading into quarterly planning, I'd like to know how much of the team is already committed.
 - **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22/new-expressions.md)
   - 예: The setup guide walks a new hire through the steps only they can perform, like enrolling their own security key.
+- **Say plainly when something is not stated** — 적혀 있지 않으면 그렇다고 분명히 말해라. `plainly` 는 얼버무리지 않고, `state` 는 문서가 명시하다. ≈ be upfront about what's missing (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Say plainly when something is not stated in the contract instead of guessing what they meant.
+- **before you settle on an approach** — 방법을 하나로 정하기 전에. `settle on` 은 저울질 끝에 정하다, `settle for` 는 아쉬운 대로 만족하다. ≈ before you commit to a design, prior to selecting an approach (격식). ↔ keep your options open. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Let's run a quick test on real data before we settle on an approach.
+- **can be as thick as 750 micrometers** — 두께가 750 µm 에 이르기도 한다. `as + 형용사 + as + 숫자` 는 비교가 아니라 무려 ~까지. ≈ up to 750 µm thick (중립), reaches a thickness of (격식). ↔ as thin as. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The queue can be as long as two hours on Monday mornings.
+- **may introduce new thermal problems even as it solves old ones** — 옛 문제를 풀면서 동시에 새 문제를 들여올 수 있다. `even as` 는 같은 순간에 엇갈리는 두 일, `even though`·`even if` 와 다르다. ≈ trades one problem for another (구어). ↔ solves it without side effects. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The cache may introduce new consistency bugs even as it solves the latency problem.
+- **Design and technology tweaks … can improve the situation** — 조금 손보면 사정이 나아질 수 있다. `tweak` 은 작은 조정, `improve the situation` 은 완전 해결은 아니라는 여지. ≈ minor adjustments can help, may alleviate the problem (격식). ↔ make matters worse, a complete overhaul. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: A few tweaks to the query plan can improve the situation until we redesign the schema.
+- **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The full notes went out on Monday; the action items are repeated here in brief.

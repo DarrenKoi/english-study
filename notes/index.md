@@ -460,6 +460,7 @@
 - [before declaring done](daily/2026-07-04/new-expressions.md) — 2026-07-04
 - [before drafting](daily/2026-12-08/new-expressions.md) — 2026-12-08
 - [before I give the verdict](daily/2026-10-05/new-expressions.md) — 2026-10-05
+- [before you settle on an approach](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [behave as the brief describes](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [behavior-preserving](daily/2026-07-07/new-expressions.md) — 2026-07-07
 - [behavior-preserving](daily/2026-07-19/new-expressions.md) — 2026-07-19
@@ -548,9 +549,11 @@
 - [Calls I made that differ from the brief](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [Calls I made that the reviewer may push on](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [came back clean](daily/2026-09-20/new-expressions.md) — 2026-09-20
+- [can be as thick as 750 micrometers](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [can contradict its own guard](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [can go stale by the time X happens](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [can only tighten, never weaken](daily/2026-07-18/new-expressions.md) — 2026-07-18
+- [can raise hot-spot temperatures by as much as 14 °C](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [can spare it](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [can't be copied into this repo as-is](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [can't outlive](daily/2026-08-06/new-expressions.md) — 2026-08-06
@@ -671,6 +674,7 @@
 - [conflate A with B](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [consequence is mild since it's a cap, not a formula](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [conservative default](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [consistently shows higher peak temperatures than FSPDN under realistic conditions](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [console noise](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [Constraints that remain in force](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [consumed once, then stripped](daily/2026-10-13/new-expressions.md) — 2026-10-13
@@ -773,6 +777,7 @@
 - [deprioritized … during design](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [derived and disposable](daily/2026-06-19/new-expressions.md) — 2026-06-19
 - [deserve real suspicion](daily/2026-08-12/new-expressions.md) — 2026-08-12
+- [Design and technology tweaks … can improve the situation](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [design debt](daily/2026-07-12/new-expressions.md) — 2026-07-12
 - [designed down to file and function names](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [designing against guessed data](daily/2026-10-25/new-expressions.md) — 2026-10-25
@@ -1397,6 +1402,7 @@
 - [It is not guaranteed that X will always Y](daily/2026-09-16/new-expressions.md) — 2026-09-16
 - [it is not the human's to answer](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [It is only safe if …](daily/2026-10-16/new-expressions.md) — 2026-10-16
+- [It is still unclear how backside technologies will affect heat management](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [it is what makes the rest work](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [it isn't a <tool> job](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [It isn't interfering with our work.](daily/2026-10-01/new-expressions.md) — 2026-10-01
@@ -1613,7 +1619,9 @@
 - [match the existing convention, and if there is none, put it somewhere sensible and say where](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [matches existing practice](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [matches the file's house style](daily/2026-06-30/new-expressions.md) — 2026-06-30
+- [may carry numbers that the text extraction did not capture](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [may differ from what you expect](daily/2026-12-02/new-expressions.md) — 2026-12-02
+- [may introduce new thermal problems even as it solves old ones](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [may not reflect recent changes](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [may well be the right product call](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [mean nothing on an older build](daily/2026-09-30/new-expressions.md) — 2026-09-30
@@ -2166,10 +2174,12 @@
 - [Rename that existing card so it says what it is](daily/2026-11-07/new-expressions.md) — 2026-11-07
 - [rendered them as received](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [renders as intended](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [repeated here in brief](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [repeats aren't padding](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [replace something wholesale](daily/2026-07-30/new-expressions.md) — 2026-07-30
 - [Reply with a compact list keyed 1a..3d.](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [repo-scoped, not global](daily/2026-08-30/new-expressions.md) — 2026-08-30
+- [report exact figures with the sentence they come from](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [report findings ranked by severity](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Report numbers, not rows.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [Report only actionable findings.](daily/2026-12-12/new-expressions.md) — 2026-12-12
@@ -2184,6 +2194,7 @@
 - [request-order luck](daily/2026-08-04/new-expressions.md) — 2026-08-04
 - [required, not optional](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [requires a maintainability case before adding cross-page links](daily/2026-11-07/new-expressions.md) — 2026-11-07
+- [requires thinning the substrate to about 1 µm](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [research-grade eye candy](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [Reserve the question for a genuine product or preference call no experiment can settle.](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [resistant to / robust to](daily/2026-06-27/new-expressions.md) — 2026-06-27
@@ -2254,6 +2265,7 @@
 - [Say if you want that pass.](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [say in a few words what you're doing, then continue](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [say it is fine where it is](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [Say plainly when something is not stated](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [say so](daily/2026-07-12/new-expressions.md) — 2026-07-12
 - [Say so if you want it reworded](daily/2026-10-31/new-expressions.md) — 2026-10-31
 - [Say so if you want those gone too.](daily/2026-10-08/new-expressions.md) — 2026-10-08
@@ -2883,6 +2895,7 @@
 - [the top of the range earns its cost only on hard problems](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [the tree it claims to list](daily/2026-08-11/new-expressions.md) — 2026-08-11
 - [the trust boundary is X, not Y](daily/2026-06-19/new-expressions.md) — 2026-06-19
+- [the two figures come from different sources and should not be merged](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [the two places that must agree](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [The two sides disagreed on what "" means.](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [the two VLMs are not independent votes](daily/2026-11-20/new-expressions.md) — 2026-11-20
@@ -2924,8 +2937,10 @@
 - [there's no room for X](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [there's nothing left for it to switch off](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [these are a hallmark of AI-generated slides](daily/2026-11-15/new-expressions.md) — 2026-11-15
+- [These are inputs to the simulation](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [These sound alike but are different packages](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [these two stay as they are](daily/2026-11-10/new-expressions.md) — 2026-11-10
+- [These values are presumably in Figure 2, which I could not read](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [they add cost without adding perspective](daily/2026-11-16/new-expressions.md) — 2026-11-16
 - [They are chosen to pull against each other](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [they don't need it reported back](daily/2026-11-17/new-expressions.md) — 2026-11-17
@@ -2943,6 +2958,7 @@
 - [This changes the answer.](daily/2026-09-24/new-expressions.md) — 2026-09-24
 - [This comes from last time, when …](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [this comment now lies](daily/2026-08-31/new-expressions.md) — 2026-08-31
+- [This configuration necessitates an ultra-thin silicon substrate](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [This corrects how I recorded S3 last round.](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [this cuts against you](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [This deserves at least a (spec line or) note](daily/2026-08-27/new-expressions.md) — 2026-08-27

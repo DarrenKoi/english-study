@@ -3474,3 +3474,33 @@
   - 예: Having access to the dashboard does not itself authorize changing the alert thresholds.
 - **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22/new-expressions.md)
   - 예: The setup guide walks a new hire through the steps only they can perform, like enrolling their own security key.
+- **report exact figures with the sentence they come from** — 수치를 근거 문장과 함께 보고하기. `figures` 는 수치, 전치사 `from` 은 문장 끝에 남았다. ≈ quote the source sentence for each number, cite the supporting passage (격식). ↔ give me a ballpark figure. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Please report exact figures with the sentence they come from so I can check them against the paper.
+- **Say plainly when something is not stated** — 적혀 있지 않으면 그렇다고 분명히 말해라. `plainly` 는 얼버무리지 않고, `state` 는 문서가 명시하다. ≈ be upfront about what's missing (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Say plainly when something is not stated in the contract instead of guessing what they meant.
+- **before you settle on an approach** — 방법을 하나로 정하기 전에. `settle on` 은 저울질 끝에 정하다, `settle for` 는 아쉬운 대로 만족하다. ≈ before you commit to a design, prior to selecting an approach (격식). ↔ keep your options open. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Let's run a quick test on real data before we settle on an approach.
+- **This configuration necessitates an ultra-thin silicon substrate** — 이 구성에서는 초박형 기판이 꼭 필요하다. `necessitate` 는 상황이 주어인 격식 동사, 목적어는 명사·동명사. ≈ requires (중립), calls for, means we need (구어). ↔ removes the need for. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The new layout necessitates a second round of thermal testing.
+- **requires thinning the substrate to about 1 µm** — 기판을 약 1 µm 까지 얇게 깎아야 한다. `require + 동명사`, `to` 는 도달한 값이고 `by` 면 깎아 낸 양. ≈ involves thinning, means grinding it down to (구어). ↔ leaves it at full thickness. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Stacking the dies requires thinning each wafer to about 50 µm first.
+- **can raise hot-spot temperatures by as much as 14 °C** — 핫스폿 온도를 최대 14 °C 까지 높일 수 있다. `by` 는 변화 폭, `as much as` 는 많게는 그만큼이나. ≈ by up to (담담함), by a maximum of (격식). ↔ by as little as, by at least. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: Turning on debug logging can raise response times by as much as 200 milliseconds.
+- **consistently shows higher peak temperatures than FSPDN under realistic conditions** — 현실적인 조건에서 최고 온도가 일관되게 더 높다. `consistently` 는 잴 때마다 같은 방향, `under … conditions` 는 굳은 전치사. ≈ always runs hotter than (구어). ↔ shows no clear trend, under idealized conditions. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The new parser consistently shows lower memory use than the old one under realistic workloads.
+- **may introduce new thermal problems even as it solves old ones** — 옛 문제를 풀면서 동시에 새 문제를 들여올 수 있다. `even as` 는 같은 순간에 엇갈리는 두 일, `even though`·`even if` 와 다르다. ≈ trades one problem for another (구어). ↔ solves it without side effects. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The cache may introduce new consistency bugs even as it solves the latency problem.
+- **Design and technology tweaks … can improve the situation** — 조금 손보면 사정이 나아질 수 있다. `tweak` 은 작은 조정, `improve the situation` 은 완전 해결은 아니라는 여지. ≈ minor adjustments can help, may alleviate the problem (격식). ↔ make matters worse, a complete overhaul. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: A few tweaks to the query plan can improve the situation until we redesign the schema.
+- **It is still unclear how backside technologies will affect heat management** — 어떤 영향을 줄지 아직 분명하지 않다. 가주어 `it`, `how` 절은 평서문 어순. ≈ it remains to be seen how (격식), the jury is still out on (구어). ↔ it is well established that. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: It is still unclear how the new pricing will affect our cloud bill.
+- **may carry numbers that the text extraction did not capture** — 추출로는 잡지 못한 수치가 들어 있을 수 있다. `carry` 는 정보를 싣다, `capture` 는 놓치지 않고 담다. ≈ there may be numbers I couldn't see (구어), may contain data not reflected in (격식). [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The scanned appendix may carry dates that the text search did not capture.
+- **These values are presumably in Figure 2, which I could not read** — 아마 그림 2에 있을 텐데 읽지 못했다. `presumably` 는 근거 있는 추정, `supposedly` 는 미덥지 않다는 기색. ≈ most likely, I'd guess (구어). ↔ as stated in Figure 2. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The limit is presumably set in the vendor's config file, which I could not open.
+- **the two figures come from different sources and should not be merged** — 출처가 다른 두 수치는 합치면 안 된다. 행위자를 뺀 수동태라 규칙처럼 들린다. ≈ should be kept separate, don't lump them together (구어). ↔ can be combined. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The survey and the server logs count users differently, so the two totals should not be merged.
+- **These are inputs to the simulation** — 시뮬레이션에 넣은 입력값이다. `input` 의 짝은 `to`. ≈ assumed values, parameters fed into the model. ↔ measured results, outputs of the simulation. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: These are inputs to the simulation, so don't quote them as test results.
+- **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23/new-expressions.md)
+  - 예: The full notes went out on Monday; the action items are repeated here in brief.
