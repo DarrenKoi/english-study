@@ -674,6 +674,7 @@
 - [conflate A with B](daily/2026-07-11/new-expressions.md) — 2026-07-11
 - [consequence is mild since it's a cap, not a formula](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [conservative default](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [considerably suppresses convective cooling](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [consistently shows higher peak temperatures than FSPDN under realistic conditions](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [console noise](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [Constraints that remain in force](daily/2026-11-10/new-expressions.md) — 2026-11-10
@@ -836,6 +837,7 @@
 - [do not send that URL again, nor the site's other pages if the site refuses automated fetches](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [do not survive a view switch](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [do not treat any pattern seen at home as real](daily/2026-11-07/new-expressions.md) — 2026-11-07
+- [Do not try to get around any bot check or paywall](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [do the heavy lifting](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [do the read-only smoke run first](daily/2026-10-07/new-expressions.md) — 2026-10-07
 - [do the rest, then tell the user what is blocked so that they can decide](daily/2026-12-21/new-expressions.md) — 2026-12-21
@@ -892,6 +894,7 @@
 - [Dropping silently was rejected.](daily/2026-08-24/new-expressions.md) — 2026-08-24
 - [drops everything after it as a fragment](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [drops out of](daily/2026-10-05/new-expressions.md) — 2026-10-05
+- [due to fabrication constraints](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [duplication documented in prose rather than removed](daily/2026-08-31/new-expressions.md) — 2026-08-31
 - [dwell](daily/2026-08-25/new-expressions.md) — 2026-08-25
 - [each carrying their own sizing rule](daily/2026-09-14/new-expressions.md) — 2026-09-14
@@ -914,6 +917,7 @@
 - [editing existing notes still means driving the app's UI](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [Edits that look harmless can let changes merge unreviewed.](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [Either is allowed.](daily/2026-10-20/new-expressions.md) — 2026-10-20
+- [Emissivity is derived from the Stefan–Boltzmann relation](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [Empty search is not absence](daily/2026-12-17/new-expressions.md) — 2026-12-17
 - [Enabling complex workflows](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [encode a state that expires](daily/2026-07-23/new-expressions.md) — 2026-07-23
@@ -1304,6 +1308,7 @@
 - [in order of how well they fit this stack](daily/2026-09-11/new-expressions.md) — 2026-09-11
 - [in order of likelihood](daily/2026-09-27/new-expressions.md) — 2026-09-27
 - [in our harness, where no public score exists](daily/2026-12-16/new-expressions.md) — 2026-12-16
+- [in place of the 13.5 nm source](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [in plain words](daily/2026-12-09/new-expressions.md) — 2026-12-09
 - [in principle](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [in scope / out of scope](daily/2026-06-20/new-expressions.md) — 2026-06-20
@@ -1362,6 +1367,7 @@
 - [is isolated to X](daily/2026-11-11/new-expressions.md) — 2026-11-11
 - [is light by comparison](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [is misleadingly named](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [is not a true EUV exposure](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [is not directly comparable](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [is not part of the PNG export, since it sits above the canvas](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [is not tied to (CPU count)](daily/2026-10-27/new-expressions.md) — 2026-10-27
@@ -1535,6 +1541,7 @@
 - [leave the test notes in place](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [leaves the running adapter serving 200s from old code](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [leaving it invites someone to restore the field](daily/2026-08-31/new-expressions.md) — 2026-08-31
+- [leaving radiative heat transfer as the dominant thermal dissipation pathway](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - […, leaving the alert window open](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [leaving X alone](daily/2026-07-29/new-expressions.md) — 2026-07-29
 - [left ... residue behind](daily/2026-09-02/new-expressions.md) — 2026-09-02
@@ -1660,6 +1667,7 @@
 - [Most numbers are author- or vendor-reported.](daily/2026-11-28/new-expressions.md) — 2026-11-28
 - [most valuable first](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [most-severe first, one line each](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [mostly read, with limits noted](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [Mostly yes, with two catches.](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [move only if someone asks](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [move together](daily/2026-08-26/new-expressions.md) — 2026-08-26
@@ -1790,6 +1798,7 @@
 - [Not X, same trip.](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [not yet reliable at knowing when to stop](daily/2026-12-16/new-expressions.md) — 2026-12-16
 - [Note IDs come back after all](daily/2026-11-25/new-expressions.md) — 2026-11-25
+- [Note that the order is not monotonic](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [note the skip rather than arguing with it](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [noted for completeness](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [nothing amended, not pushed](daily/2026-10-17/new-expressions.md) — 2026-10-17
@@ -1802,6 +1811,7 @@
 - [Nothing else moves.](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [Nothing else was affected.](daily/2026-12-01/new-expressions.md) — 2026-12-01
 - [Nothing errors — the log just gets corrupted.](daily/2026-10-18/new-expressions.md) — 2026-10-18
+- [Nothing from this patent is reported](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [Nothing further to report.](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [Nothing in the project justifies an edit to a file outside it](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [Nothing is committed.](daily/2026-10-14/new-expressions.md) — 2026-10-14
@@ -2026,6 +2036,7 @@
 - [positive control](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [Positives first:](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [post-hoc](daily/2026-07-12/new-expressions.md) — 2026-07-12
+- [postponing hybrid bonding](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [pre-armed](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [pre-digest (something) into a summary](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [pre-existing logic carried into (a new UI)](daily/2026-08-26/new-expressions.md) — 2026-08-26
@@ -2883,6 +2894,7 @@
 - [the steelman (of an argument)](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [The suite has not rotted — that is where the seconds go.](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [the suite stays green](daily/2026-10-27/new-expressions.md) — 2026-10-27
+- [The summary's claim that the page lacks the full text is wrong](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [the system's own case law](daily/2026-06-18/new-expressions.md) — 2026-06-18
 - [the tail is just hook noise](daily/2026-09-13/new-expressions.md) — 2026-09-13
 - [the team feels overallocated and you need the numbers](daily/2026-11-23/new-expressions.md) — 2026-11-23
@@ -3068,6 +3080,7 @@
 - [Typical suspects:](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [typical warning signs](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [uglier but never silently fails](daily/2026-08-24/new-expressions.md) — 2026-08-24
+- [uncertainties may arise from factors such as grain boundary scattering](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [under an unrelated subject line](daily/2026-11-11/new-expressions.md) — 2026-11-11
 - [under another name](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [under-determined](daily/2026-10-25/new-expressions.md) — 2026-10-25
@@ -3091,6 +3104,7 @@
 - [unusably narrow columns](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [unusually thorough](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [unverified where noted](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [up to the task](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [upgrade-only (it must never downgrade)](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [Use headers, tables, and bullet lists only when they carry real structure, never as decoration.](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [Use it even when they do not say how](daily/2026-12-13/new-expressions.md) — 2026-12-13
@@ -3149,6 +3163,7 @@
 - [well under an hour](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [well-behaved (data)](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [well-established](daily/2026-06-22/new-expressions.md) — 2026-06-22
+- [were 0.375, 0.439, and 0.277, respectively](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [were exercised by the node tests](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [were grepped, not read in full](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [were intentionally left untouched](daily/2026-11-15/new-expressions.md) — 2026-11-15
@@ -3179,6 +3194,7 @@
 - [When fab doesn't settle it](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [when it comes to (actually doing it)](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [When it might be passed along but nothing says so](daily/2026-12-10/new-expressions.md) — 2026-12-10
+- [When scaled to full-size pellicles](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [when the clock has no room](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [when the layout calls for it](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [when the task obviously needs them](daily/2026-11-17/new-expressions.md) — 2026-11-17

@@ -3504,3 +3504,33 @@
   - 예: These are inputs to the simulation, so don't quote them as test results.
 - **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23/new-expressions.md)
   - 예: The full notes went out on Monday; the action items are repeated here in brief.
+- **leaving radiative heat transfer as the dominant thermal dissipation pathway** — 그 결과 복사 열전달이 주된 방열 경로로 남는다. `leave A as B` 를 분사로 붙여 결과를 잇는다. ≈ making radiation the primary heat-loss mechanism, so radiation becomes the main way heat escapes (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The API was shut down in March, leaving the nightly export as the only way to get the data.
+- **considerably suppresses convective cooling** — 대류 냉각을 상당히 억제한다. `suppress` 는 눌러 약하게 하다, 없애면 `eliminate`. ≈ greatly reduces, cuts down on (구어). ↔ enhances, promotes. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Adding a small delay between retries considerably suppresses the traffic spikes.
+- **were 0.375, 0.439, and 0.277, respectively** — 앞에 나온 순서대로 각각 그 값이었다. `each` 의 뜻은 없다. ≈ in that order (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The dev and staging builds took 4 and 11 minutes, respectively.
+- **Note that the order is not monotonic** — 순서가 한 방향으로 늘거나 줄지 않는다는 점에 유의. ≈ it doesn't go up steadily (구어). ↔ increases steadily. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Note that the order is not monotonic, so you can't guess the middle value from the two ends.
+- **due to fabrication constraints** — 제작 여건의 한계 때문에. `due to` 뒤에는 명사만. ≈ owing to manufacturing limitations (격식), because we couldn't make them any bigger (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: We tested only two of the five sites due to time constraints.
+- **When scaled to full-size pellicles** — 실물 크기로 키우면. `When it is scaled to` 의 줄임이라 주절과 주어를 맞춘다. ≈ at production scale, once you go full size (구어). ↔ at lab scale. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: When scaled to the whole company, the pilot process needs two more reviewers.
+- **uncertainties may arise from factors such as grain boundary scattering** — ~ 같은 요인에서 불확실성이 생길 수 있다. `arise` 는 자동사(arose, arisen)라 수동태로 쓰지 않는다. ≈ stem from, come from (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Delays may arise from factors such as customs checks and bad weather.
+- **in place of the 13.5 nm source** — 13.5 nm 광원 대신 그 자리에. ≈ instead of, as a stand-in for (구어), in lieu of (공문). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: We used a recorded response in place of the live server.
+- **Emissivity is derived from the Stefan–Boltzmann relation** — 식에서 구한 값이다. 잰 값이 아님을 밝힌다. ≈ calculated from, worked out from (구어). ↔ measured directly. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The monthly total is derived from the daily logs, not entered by hand.
+- **mostly read, with limits noted** — 대부분 읽음, 한계는 적어 둠. `with + 명사 + 과거분사` 메모체. ≈ mostly done, see caveats below (구어), substantially complete (격식). ↔ done in full. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Status: mostly done, with two open questions noted at the bottom.
+- **The summary's claim that the page lacks the full text is wrong** — 전문이 없다는 요약의 말은 틀렸다. `that` 은 동격, `lack` 은 타동사라 `of` 를 붙이지 않는다. ≈ the assertion … is inaccurate (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The report's claim that the tool lacks an export feature is wrong.
+- **Do not try to get around any bot check or paywall** — 봇 확인이나 유료 장벽을 우회하려 하지 마라. `get around to -ing` 는 미루던 일을 드디어 하다. ≈ bypass, circumvent (격식). ↔ comply with. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: If the article is behind a paywall, don't try to get around it; just tell me.
+- **Nothing from this patent is reported** — 이 특허의 내용은 하나도 싣지 않았다. `nothing` 은 단수 주어. ≈ no data from this source are included (격식), I left that patent out entirely (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The site was down, so nothing from that source is reported here.
+- **up to the task** — 그 일을 해낼 만한. ≈ can handle it (구어), capable of doing the job, adequate for the purpose (격식). ↔ not cut out for. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The old laptop isn't up to the task of running three containers at once.
+- **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The team is sticking with the current database, postponing the migration until spring.

@@ -2966,3 +2966,23 @@
   - 예: The survey and the server logs count users differently, so the two totals should not be merged.
 - **These are inputs to the simulation** — 시뮬레이션에 넣은 입력값이다. `input` 의 짝은 `to`. ≈ assumed values, parameters fed into the model. ↔ measured results, outputs of the simulation. [→ daily](../../daily/2026-12-23/new-expressions.md)
   - 예: These are inputs to the simulation, so don't quote them as test results.
+- **leaving radiative heat transfer as the dominant thermal dissipation pathway** — 그 결과 복사 열전달이 주된 방열 경로로 남는다. `leave A as B` 를 분사로 붙여 결과를 잇는다. ≈ making radiation the primary heat-loss mechanism, so radiation becomes the main way heat escapes (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The API was shut down in March, leaving the nightly export as the only way to get the data.
+- **considerably suppresses convective cooling** — 대류 냉각을 상당히 억제한다. `suppress` 는 눌러 약하게 하다, 없애면 `eliminate`. ≈ greatly reduces, cuts down on (구어). ↔ enhances, promotes. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Adding a small delay between retries considerably suppresses the traffic spikes.
+- **were 0.375, 0.439, and 0.277, respectively** — 앞에 나온 순서대로 각각 그 값이었다. `each` 의 뜻은 없다. ≈ in that order (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The dev and staging builds took 4 and 11 minutes, respectively.
+- **Note that the order is not monotonic** — 순서가 한 방향으로 늘거나 줄지 않는다는 점에 유의. ≈ it doesn't go up steadily (구어). ↔ increases steadily. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Note that the order is not monotonic, so you can't guess the middle value from the two ends.
+- **due to fabrication constraints** — 제작 여건의 한계 때문에. `due to` 뒤에는 명사만. ≈ owing to manufacturing limitations (격식), because we couldn't make them any bigger (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: We tested only two of the five sites due to time constraints.
+- **When scaled to full-size pellicles** — 실물 크기로 키우면. `When it is scaled to` 의 줄임이라 주절과 주어를 맞춘다. ≈ at production scale, once you go full size (구어). ↔ at lab scale. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: When scaled to the whole company, the pilot process needs two more reviewers.
+- **uncertainties may arise from factors such as grain boundary scattering** — ~ 같은 요인에서 불확실성이 생길 수 있다. `arise` 는 자동사(arose, arisen)라 수동태로 쓰지 않는다. ≈ stem from, come from (구어). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Delays may arise from factors such as customs checks and bad weather.
+- **is not a true EUV exposure** — 진짜 의미의 노광은 아니다. `true` 는 이름에 걸맞은. ≈ isn't really an EUV exposure (구어), does not constitute an actual EUV exposure (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Copying the folder to the same disk is not a true backup.
+- **in place of the 13.5 nm source** — 13.5 nm 광원 대신 그 자리에. ≈ instead of, as a stand-in for (구어), in lieu of (공문). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: We used a recorded response in place of the live server.
+- **Emissivity is derived from the Stefan–Boltzmann relation** — 식에서 구한 값이다. 잰 값이 아님을 밝힌다. ≈ calculated from, worked out from (구어). ↔ measured directly. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The monthly total is derived from the daily logs, not entered by hand.

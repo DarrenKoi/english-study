@@ -1698,3 +1698,15 @@
   - 예: A few tweaks to the query plan can improve the situation until we redesign the schema.
 - **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23/new-expressions.md)
   - 예: The full notes went out on Monday; the action items are repeated here in brief.
+- **is not a true EUV exposure** — 진짜 의미의 노광은 아니다. `true` 는 이름에 걸맞은. ≈ isn't really an EUV exposure (구어), does not constitute an actual EUV exposure (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Copying the folder to the same disk is not a true backup.
+- **mostly read, with limits noted** — 대부분 읽음, 한계는 적어 둠. `with + 명사 + 과거분사` 메모체. ≈ mostly done, see caveats below (구어), substantially complete (격식). ↔ done in full. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: Status: mostly done, with two open questions noted at the bottom.
+- **The summary's claim that the page lacks the full text is wrong** — 전문이 없다는 요약의 말은 틀렸다. `that` 은 동격, `lack` 은 타동사라 `of` 를 붙이지 않는다. ≈ the assertion … is inaccurate (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The report's claim that the tool lacks an export feature is wrong.
+- **Do not try to get around any bot check or paywall** — 봇 확인이나 유료 장벽을 우회하려 하지 마라. `get around to -ing` 는 미루던 일을 드디어 하다. ≈ bypass, circumvent (격식). ↔ comply with. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: If the article is behind a paywall, don't try to get around it; just tell me.
+- **up to the task** — 그 일을 해낼 만한. ≈ can handle it (구어), capable of doing the job, adequate for the purpose (격식). ↔ not cut out for. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The old laptop isn't up to the task of running three containers at once.
+- **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24/new-expressions.md)
+  - 예: The team is sticking with the current database, postponing the migration until spring.

@@ -1236,7 +1236,11 @@
     "-Users-daeyoung-Codes-english-study/79018f64-cfb4-4251-a3ea-01b30fdf0526.jsonl": 263,
     "-Users-daeyoung-Codes-english-study/6f70e296-c8b0-4856-98de-57ae9e8215c8.jsonl": 183,
     "-Users-daeyoung-Codes-english-study/c98cf539-a58a-4570-81cb-f1167db15d7b.jsonl": 187,
-    "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a11a808e4f61af1a4.jsonl": 44
+    "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a11a808e4f61af1a4.jsonl": 44,
+    "-Users-daeyoung-Codes-prototypes-file-manager-ftp-servers/5ebe168d-3f33-4733-a424-b2b71c844ed3.jsonl": 41,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/1407223c-458b-438b-9800-be65c2a9af62.jsonl": 32,
+    "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a852a0ba5fa4b3724.jsonl": 32,
+    "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a4b46841e95c35ff9.jsonl": 28
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1993,10 +1997,10 @@
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/design/codex-r1-prompt.md:1797577614.3525004:3465",
     "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md": "skewnono_v3_nuxt/docs/next_gen/2026-12-21-agent-platform-directions.md:1797898057.5872107:33825",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-followup.md:1797894334.7783003:13163",
-    "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md": "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md:1797922757.5150652:13861",
-    "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md": "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md:1797923544.6927679:69540",
+    "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md": "prototypes/file_manager_ftp_servers/docs/architecture/06-external-copy-checklist.md:1798010429.5517733:15159",
+    "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md": "prototypes/file_manager_ftp_servers/docs/architecture/03-system-architecture.md:1798010920.9657035:84154",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-external-copy.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-external-copy.md:1797818310.9002953:7533",
-    "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md": "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md:1797921847.0793362:6570",
+    "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md": "prototypes/file_manager_ftp_servers/docs/letters/office-start-here.md:1798010429.552126:6917",
     "prototypes/file_manager_ftp_servers/docs/spec/spec.md": "prototypes/file_manager_ftp_servers/docs/spec/spec.md:1797902215.8138216:35086",
     "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/05-modern-ui.md:1797922757.5147848:12868",
     "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-design-check.md": "prototypes/file_manager_ftp_servers/docs/letters/to-office-261221-design-check.md:1797813474.5369325:18786",
@@ -2008,8 +2012,11 @@
     "prototypes/file_manager_ftp_servers/docs/spec/tickets/13-recipe-list-command.md": "prototypes/file_manager_ftp_servers/docs/spec/tickets/13-recipe-list-command.md:1797810623.829685:579",
     "prototypes/file_manager_ftp_servers/docs/spec/handoff.md": "prototypes/file_manager_ftp_servers/docs/spec/handoff.md:1797810623.8290381:14100",
     "skewnono_v3_nuxt/docs/next_gen/2026-12-22-endpoint-skill-readiness-review.md": "skewnono_v3_nuxt/docs/next_gen/2026-12-22-endpoint-skill-readiness-review.md:1797923848.6852343:15608",
-    "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md:1797923544.6930106:13179",
-    "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md": "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md:1797810623.8286479:23994"
+    "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md": "prototypes/file_manager_ftp_servers/docs/modern-ui/07-file-manager-ui.md:1798010920.966208:21066",
+    "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md": "prototypes/file_manager_ftp_servers/docs/architecture/01-technical-design.md:1797810623.8286479:23994",
+    "prototypes/file_manager_ftp_servers/docs/codex-review/08-codex-ui-variants-request.md": "prototypes/file_manager_ftp_servers/docs/codex-review/08-codex-ui-variants-request.md:1798010920.9665155:5458",
+    "prototypes/file_manager_ftp_servers/docs/datatables/hitachi/recipe_idp.txt": "prototypes/file_manager_ftp_servers/docs/datatables/hitachi/recipe_idp.txt:1798010371.6756666:66575",
+    "prototypes/file_manager_ftp_servers/docs/datatables/hitachi/recipe-structure.md": "prototypes/file_manager_ftp_servers/docs/datatables/hitachi/recipe-structure.md:1798010371.4727216:16323"
   },
-  "last_run": "2026-12-23"
+  "last_run": "2026-12-24"
 }
