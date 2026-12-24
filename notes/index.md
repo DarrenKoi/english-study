@@ -608,6 +608,7 @@
 - [chime in](daily/2026-07-18/new-expressions.md) — 2026-07-18
 - [Choices the contract left open](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [choke on (something)](daily/2026-07-21/new-expressions.md) — 2026-07-21
+- [chosen according to a thermal model](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [churn](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [CI runs 3.14 only, so it never exercises 3.11](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [circuit breaker](daily/2026-07-16/new-expressions.md) — 2026-07-16
@@ -702,6 +703,7 @@
 - [Cost of being wrong: …](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [costs nothing and saves a week](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [could actually have misled X](daily/2026-09-28/new-expressions.md) — 2026-09-28
+- [could be varied from 7 to 100 μm](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [could not be confirmed and is marked …](daily/2026-11-28/new-expressions.md) — 2026-11-28
 - [counts as success](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [counts in full ink, labels may stay muted](daily/2026-10-24/new-expressions.md) — 2026-10-24
@@ -919,6 +921,7 @@
 - [Either is allowed.](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [Emissivity is derived from the Stefan–Boltzmann relation](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [Empty search is not absence](daily/2026-12-17/new-expressions.md) — 2026-12-17
+- [enables high-resolution imaging of voids as small as 1 µm](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [Enabling complex workflows](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [encode a state that expires](daily/2026-07-23/new-expressions.md) — 2026-07-23
 - [end up (somewhere)](daily/2026-09-20/new-expressions.md) — 2026-09-20
@@ -1001,6 +1004,7 @@
 - [fell off before triage finished](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [fence (something) off](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [fetch a file it never checked existed](daily/2026-08-23/new-expressions.md) — 2026-08-23
+- [fetch icons from arbitrary HTTP(S) URLs](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [fetched, never read](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [field report](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [fight the (repo's own) convention](daily/2026-07-04/new-expressions.md) — 2026-07-04
@@ -1069,6 +1073,7 @@
 - [Gates any future (badge-behavior) work](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [Gates are clean.](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [gathering vs using](daily/2026-06-24/new-expressions.md) — 2026-06-24
+- [gave the best balance between measurement sensitivity ... and signal-to-noise ratio](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [generic briefs get generic advice](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [generous (for the ~100 target)](daily/2026-06-23/new-expressions.md) — 2026-06-23
 - [genuinely unknown](daily/2026-12-17/new-expressions.md) — 2026-12-17
@@ -1179,6 +1184,7 @@
 - [hide behind](daily/2026-08-03/new-expressions.md) — 2026-08-03
 - [hide behind a fresher sibling](daily/2026-09-18/new-expressions.md) — 2026-09-18
 - [hide the evidence](daily/2026-09-19/new-expressions.md) — 2026-09-19
+- [hides the vendored logic from human review](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [(hiding it) was never (the drawer)'s job](daily/2026-08-28/new-expressions.md) — 2026-08-28
 - [high on (the duplication), low on (value)](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [`high` is often the sweet spot balancing quality and token efficiency](daily/2026-11-21/new-expressions.md) — 2026-11-21
@@ -1234,6 +1240,7 @@
 - [I left the route alone and relaxed the test.](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [I left the section unnumbered so the existing sections don't shift](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [I left these blank rather than invent figures.](daily/2026-10-20/new-expressions.md) — 2026-10-20
+- [I mark which items rely on it](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [I need facts, not design advice.](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [I now have a complete picture](daily/2026-07-08/new-expressions.md) — 2026-07-08
 - [I only read the code; I have not seen the log rows themselves.](daily/2026-10-07/new-expressions.md) — 2026-10-07
@@ -1285,6 +1292,7 @@
 - [If you find yourself wanting one, stop and report.](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [if you happen to be interviewing at](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [If you rely on that, test one … after you switch.](daily/2026-10-25/new-expressions.md) — 2026-10-25
+- [If you saw that label somewhere else, it did not come from this page](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [If you want X, I need to know one thing:](daily/2026-10-26/new-expressions.md) — 2026-10-26
 - [If you would prefer it last, say so.](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [If you'd rather not …, (I can …)](daily/2026-09-18/new-expressions.md) — 2026-09-18
@@ -2009,6 +2017,7 @@
 - [perfectly sane to ship](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [permission laundering](daily/2026-08-18/new-expressions.md) — 2026-08-18
 - [Permission problems look different.](daily/2026-09-09/new-expressions.md) — 2026-09-09
+- [persist across all future sessions and projects](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [phantom (zeros / a phantom default)](daily/2026-07-01/new-expressions.md) — 2026-07-01
 - [Pick a quiet time.](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [pick by situation](daily/2026-10-03/new-expressions.md) — 2026-10-03
@@ -2110,6 +2119,7 @@
 - [rationalising a widening](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [re-derived every session](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [re-export hub](daily/2026-10-30/new-expressions.md) — 2026-10-30
+- [Re-fetching either page will not change this result](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [re-hand-rolls what (X) already owns](daily/2026-08-28/new-expressions.md) — 2026-08-28
 - [re-implementing what's a few files over](daily/2026-11-24/new-expressions.md) — 2026-11-24
 - [re-implements something the codebase already has](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -2348,6 +2358,7 @@
 - [side-by-side](daily/2026-10-30/new-expressions.md) — 2026-10-30
 - [side-effect-runs](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [sidestep](daily/2026-08-04/new-expressions.md) — 2026-08-04
+- [significant control over the local execution environment](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [signposting](daily/2026-07-24/new-expressions.md) — 2026-07-24
 - [signs it (off) to unblock](daily/2026-08-30/new-expressions.md) — 2026-08-30
 - [silent drift](daily/2026-08-29/new-expressions.md) — 2026-08-29
@@ -2528,6 +2539,7 @@
 - [structural, not a bug](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [structurally cannot catch it](daily/2026-08-19/new-expressions.md) — 2026-08-19
 - [structurally disconnected from (production)](daily/2026-06-29/new-expressions.md) — 2026-06-29
+- [struggle to detect sub-micron voids](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [stub (a fake X)](daily/2026-08-25/new-expressions.md) — 2026-08-25
 - [(such a row) may land out of place](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [Such an agent cannot grant escalation](daily/2026-11-27/new-expressions.md) — 2026-11-27
@@ -2837,6 +2849,7 @@
 - [the physical world needs tuning a minimal model can't see](daily/2026-11-17/new-expressions.md) — 2026-11-17
 - [the plan's biggest miss](daily/2026-07-19/new-expressions.md) — 2026-07-19
 - [the point of X is proving A, not tuning B](daily/2026-09-23/new-expressions.md) — 2026-09-23
+- [The premise that Socket rates this skill "critical risk" does not match the page](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [the premises check out](daily/2026-08-11/new-expressions.md) — 2026-08-11
 - [the primary extraction method](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [the protective half of (a rule)](daily/2026-08-18/new-expressions.md) — 2026-08-18
@@ -2903,6 +2916,7 @@
 - [the test locks the defect in](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [The tests caught one real mock bug](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [the tests go insensitive to real changes](daily/2026-10-04/new-expressions.md) — 2026-10-04
+- [the thermal boundary resistance was measured to be](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [the throughline](daily/2026-07-09/new-expressions.md) — 2026-07-09
 - [the top of the range earns its cost only on hard problems](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [the tree it claims to list](daily/2026-08-11/new-expressions.md) — 2026-08-11
@@ -2971,6 +2985,7 @@
 - [This comes from last time, when …](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [this comment now lies](daily/2026-08-31/new-expressions.md) — 2026-08-31
 - [This configuration necessitates an ultra-thin silicon substrate](daily/2026-12-23/new-expressions.md) — 2026-12-23
+- [This conflicts with the verbatim 10–100 μm range, so treat it as unconfirmed](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [This corrects how I recorded S3 last round.](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [this cuts against you](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [This deserves at least a (spec line or) note](daily/2026-08-27/new-expressions.md) — 2026-08-27
@@ -3147,6 +3162,7 @@
 - [was left contradicting it](daily/2026-08-28/new-expressions.md) — 2026-08-28
 - [was not pinned down](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [was offered … — not confirmed](daily/2026-10-19/new-expressions.md) — 2026-10-19
+- [was thinned to a desired thickness in the range of 10–100 μm](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [wasn't read back](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [wasn't touched](daily/2026-12-03/new-expressions.md) — 2026-12-03
 - [Watch out:](daily/2026-12-01/new-expressions.md) — 2026-12-01
@@ -3386,6 +3402,7 @@
 - [YAGNI applies to tests too](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [YAGNI ruthlessly](daily/2026-08-12/new-expressions.md) — 2026-08-12
 - [Yes in effect](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [yes, but only briefly](daily/2026-12-25/new-expressions.md) — 2026-12-25
 - [Yes, modestly.](daily/2026-11-16/new-expressions.md) — 2026-11-16
 - [you can paste the file as-is](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [you cannot half-migrate (a type)](daily/2026-07-15/new-expressions.md) — 2026-07-15

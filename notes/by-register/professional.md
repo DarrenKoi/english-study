@@ -3534,3 +3534,25 @@
   - 예: The old laptop isn't up to the task of running three containers at once.
 - **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24/new-expressions.md)
   - 예: The team is sticking with the current database, postponing the migration until spring.
+- **The premise that Socket rates this skill "critical risk" does not match the page** — 그렇게 평가했다는 전제는 페이지 내용과 맞지 않는다. `that` 은 동격, `match` 는 타동사라 `with` 를 붙이지 않는다. ≈ is not supported by the source (격식), that's not what the page says (구어). ↔ is consistent with. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The premise that the outage started on Monday does not match the server logs.
+- **If you saw that label somewhere else, it did not come from this page** — 다른 데서 보셨다면 이 페이지에서 나온 것은 아니다. 가정법이 아니라 과거 사실을 건 조건문. ≈ it must have come from another source, that wasn't us (구어). [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: If you got a second invoice, it did not come from our system.
+- **hides the vendored logic from human review** — 저장소에 넣어 둔 외부 코드의 동작을 사람이 검토하지 못하게 가린다. `hide A from B`. ≈ makes the bundled code hard to audit, obscures (격식). ↔ exposes ... to review. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Squashing everything into one commit hides the risky change from human review.
+- **significant control over the local execution environment** — 로컬 실행 환경을 상당한 수준으로 좌우하는 권한. 명사 `control` 은 `over` 와 짝, 동사는 전치사 없이. ≈ a lot of say over (구어), broad access to. ↔ limited control over. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The new role gives contractors significant control over the billing settings.
+- **This conflicts with the verbatim 10–100 μm range, so treat it as unconfirmed** — 원문에 적힌 범위와 어긋나니 확인되지 않은 값으로 보라. `unconfirmed` 는 틀렸다가 아니라 아직 모른다. ≈ doesn't line up with (구어), is inconsistent with (격식). ↔ agrees with. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The date in the email conflicts with the contract, so treat it as unconfirmed.
+- **I mark which items rely on it** — 어느 항목이 그것에 기댄 것인지 표시해 둔다. `which` 절은 간접의문문이라 `do` 를 넣지 않는다. ≈ I flag the items based on it, items that depend on it are noted (격식). [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Some of these prices are estimates, and I mark which rows rely on them.
+- **Re-fetching either page will not change this result** — 어느 쪽 페이지를 다시 받아 와도 결과는 달라지지 않는다. `either` 뒤에는 단수 명사. ≈ there's no point in trying again (구어), a retry would give the same result. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Restarting either server will not change the result, because the disk is full.
+- **gave the best balance between measurement sensitivity ... and signal-to-noise ratio** — 측정 감도와 신호 대 잡음비 사이에서 균형이 가장 좋았다. 하나를 올리면 다른 하나가 나빠지는 관계. ≈ was the sweet spot (구어), offered the best compromise between. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: A batch size of 200 gave the best balance between speed and memory use.
+- **chosen according to a thermal model** — 열 모델에 따라 고른. `according to` 가 기준 앞에서는 "~에 맞추어", 자료 앞에서는 "~에 따르면". ≈ based on, in line with. ↔ chosen at random. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Seats are assigned according to the order in which people sign up.
+- **struggle to detect sub-micron voids** — 1 μm 보다 작은 보이드는 잘 찾아내지 못한다. `cannot` 보다 여지를 남긴다. ≈ have a hard time -ing (구어), have difficulty -ing. ↔ reliably detect. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Most speech tools struggle to understand two people talking at once.
+- **enables high-resolution imaging of voids as small as 1 µm** — 1 µm 크기의 작은 보이드까지 고해상도로 영상화한다. `enable + 명사` 또는 `enable + 사람 + to`. ≈ lets you see voids down to 1 µm (구어), resolves features down to 1 µm. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The new camera enables clear tracking of objects as small as a coin.

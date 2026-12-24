@@ -2986,3 +2986,25 @@
   - 예: We used a recorded response in place of the live server.
 - **Emissivity is derived from the Stefan–Boltzmann relation** — 식에서 구한 값이다. 잰 값이 아님을 밝힌다. ≈ calculated from, worked out from (구어). ↔ measured directly. [→ daily](../../daily/2026-12-24/new-expressions.md)
   - 예: The monthly total is derived from the daily logs, not entered by hand.
+- **persist across all future sessions and projects** — 앞으로의 모든 세션과 프로젝트에 걸쳐 계속 남다. `across` 는 경계를 넘어도 유지된다는 그림. ≈ carry over to (구어), stick (구어). ↔ reset every session. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Your theme setting will persist across restarts and browser updates.
+- **fetch icons from arbitrary HTTP(S) URLs** — 임의의 주소에서 아이콘을 가져오다. `arbitrary` 는 기술 글에서 "제한 없이 아무 값이나", 일상에서는 "제멋대로인". ≈ any URL at all (구어), user-supplied URLs. ↔ allowlisted URLs. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The import tool should not accept arbitrary file paths from the user.
+- **hides the vendored logic from human review** — 저장소에 넣어 둔 외부 코드의 동작을 사람이 검토하지 못하게 가린다. `hide A from B`. ≈ makes the bundled code hard to audit, obscures (격식). ↔ exposes ... to review. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Squashing everything into one commit hides the risky change from human review.
+- **significant control over the local execution environment** — 로컬 실행 환경을 상당한 수준으로 좌우하는 권한. 명사 `control` 은 `over` 와 짝, 동사는 전치사 없이. ≈ a lot of say over (구어), broad access to. ↔ limited control over. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The new role gives contractors significant control over the billing settings.
+- **gave the best balance between measurement sensitivity ... and signal-to-noise ratio** — 측정 감도와 신호 대 잡음비 사이에서 균형이 가장 좋았다. 하나를 올리면 다른 하나가 나빠지는 관계. ≈ was the sweet spot (구어), offered the best compromise between. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: A batch size of 200 gave the best balance between speed and memory use.
+- **could be varied from 7 to 100 μm** — 7~100 μm 범위에서 바꿀 수 있었다. 타동사 `vary`. 자동사 `varies from` 은 제각각이라는 말. ≈ was adjustable between, we could set it anywhere from ... to ... (구어). ↔ was fixed at. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The fan speed could be varied from 800 to 2,400 rpm during the test.
+- **was thinned to a desired thickness in the range of 10–100 μm** — 10~100 μm 범위에서 원하는 두께로 얇게 갈아 냈다. 도달한 값은 `to`, 줄어든 양은 `by`. ≈ ground down to (구어), reduced to a target thickness of (격식). [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The images were scaled to a desired width in the range of 600–1,200 pixels.
+- **the thermal boundary resistance was measured to be** — 열 경계 저항은 ~로 측정되었다. 계산값은 `was calculated to be`, 어림값은 `was estimated to be`. ≈ came out to (구어), we measured ... at. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The average response time was measured to be 180 milliseconds.
+- **chosen according to a thermal model** — 열 모델에 따라 고른. `according to` 가 기준 앞에서는 "~에 맞추어", 자료 앞에서는 "~에 따르면". ≈ based on, in line with. ↔ chosen at random. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Seats are assigned according to the order in which people sign up.
+- **struggle to detect sub-micron voids** — 1 μm 보다 작은 보이드는 잘 찾아내지 못한다. `cannot` 보다 여지를 남긴다. ≈ have a hard time -ing (구어), have difficulty -ing. ↔ reliably detect. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Most speech tools struggle to understand two people talking at once.
+- **enables high-resolution imaging of voids as small as 1 µm** — 1 µm 크기의 작은 보이드까지 고해상도로 영상화한다. `enable + 명사` 또는 `enable + 사람 + to`. ≈ lets you see voids down to 1 µm (구어), resolves features down to 1 µm. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: The new camera enables clear tracking of objects as small as a coin.

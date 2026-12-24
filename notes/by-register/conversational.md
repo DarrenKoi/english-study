@@ -1710,3 +1710,11 @@
   - 예: The old laptop isn't up to the task of running three containers at once.
 - **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24/new-expressions.md)
   - 예: The team is sticking with the current database, postponing the migration until spring.
+- **If you saw that label somewhere else, it did not come from this page** — 다른 데서 보셨다면 이 페이지에서 나온 것은 아니다. 가정법이 아니라 과거 사실을 건 조건문. ≈ it must have come from another source, that wasn't us (구어). [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: If you got a second invoice, it did not come from our system.
+- **I mark which items rely on it** — 어느 항목이 그것에 기댄 것인지 표시해 둔다. `which` 절은 간접의문문이라 `do` 를 넣지 않는다. ≈ I flag the items based on it, items that depend on it are noted (격식). [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Some of these prices are estimates, and I mark which rows rely on them.
+- **yes, but only briefly** — 그렇긴 한데 잠깐만. 답과 단서만 남긴 짧은 대답. ≈ just in passing, it's touched on. ↔ yes, at length. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: "Did they talk about the budget?" "Yes, but only briefly."
+- **Re-fetching either page will not change this result** — 어느 쪽 페이지를 다시 받아 와도 결과는 달라지지 않는다. `either` 뒤에는 단수 명사. ≈ there's no point in trying again (구어), a retry would give the same result. [→ daily](../../daily/2026-12-25/new-expressions.md)
+  - 예: Restarting either server will not change the result, because the disk is full.
