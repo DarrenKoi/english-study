@@ -3008,3 +3008,21 @@
   - 예: Most speech tools struggle to understand two people talking at once.
 - **enables high-resolution imaging of voids as small as 1 µm** — 1 µm 크기의 작은 보이드까지 고해상도로 영상화한다. `enable + 명사` 또는 `enable + 사람 + to`. ≈ lets you see voids down to 1 µm (구어), resolves features down to 1 µm. [→ daily](../../daily/2026-12-25/new-expressions.md)
   - 예: The new camera enables clear tracking of objects as small as a coin.
+- **reads §10 as true when it no longer is** — 이제는 사실이 아닌데 사실로 읽는다. `when` 은 "~인데도". ≈ still takes it at face value. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: New hires read the old guide as current when it no longer is.
+- **A contract that contradicts itself on ordering is worse than no contract** — 순서를 두고 스스로 모순되는 계약 문서는 없느니만 못하다. `worse than no + 명사`. ≈ does more harm than good. ↔ better than nothing. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: A map that contradicts itself is worse than no map at all.
+- **so nobody trusts a green home run as coverage of the filter** — 테스트가 통과했다고 필터까지 검증됐다고 믿지 않도록. `trust A as B`, 목적의 `so (that)`. ≈ read too much into a green build (구어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: Label the demo data clearly so nobody trusts it as real sales figures.
+- **the copies disagree … one day after landing** — 들어간 지 하루 만에 사본끼리 어긋난다. `land` 는 변경이 본 브랜치에 들어가다. ≈ are already out of sync. ↔ still match. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The two price lists disagree on shipping costs only one day after the update.
+- **If any film pinches off at the top, a void will form** — 어느 막이든 위쪽에서 먼저 막히면 보이드가 생긴다. `pinch off` 는 좁아지다 닫혀 끊기다. ≈ close up at the top. ↔ fill completely from the bottom up. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: If the opening pinches off too early, a void will form inside the trench.
+- **cut chip thickness, gap height, and bump pitch roughly in half to fit the taller stack** — 더 높은 적층을 넣으려고 두께·간격·피치를 대략 절반으로 줄였다. `cut A in half`. ≈ halved (격식). ↔ doubled. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: We cut the meeting roughly in half to fit the client's schedule.
+- **handles thin-die warpage better at the cost of higher thermal resistivity** — 얇은 다이의 휨은 더 잘 다루지만 대신 열저항률이 높아진다. 금액이면 `at a cost of $500`. ≈ at the expense of. ↔ with no downside. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The new schedule gives us more time to test at the cost of a later launch.
+- **12-high in production and 16-high under qualification** — 12단은 양산 중, 16단은 인증 평가 중. `under + 명사` 는 무엇을 받는 중. ≈ still being tested (평이). ↔ fully qualified. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The first model is in production, and the second is still under qualification.
+- **only if yield levels can be maintained as bumps scale below 20 microns** — 범프가 20미크론 아래로 작아져도 수율이 유지될 때에만. ≈ as long as yields don't drop (구어), provided that yields hold (격식). ↔ regardless of yield. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The plan saves money, but only if quality can be maintained as we grow.

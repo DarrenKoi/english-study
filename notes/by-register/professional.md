@@ -3556,3 +3556,35 @@
   - 예: Most speech tools struggle to understand two people talking at once.
 - **enables high-resolution imaging of voids as small as 1 µm** — 1 µm 크기의 작은 보이드까지 고해상도로 영상화한다. `enable + 명사` 또는 `enable + 사람 + to`. ≈ lets you see voids down to 1 µm (구어), resolves features down to 1 µm. [→ daily](../../daily/2026-12-25/new-expressions.md)
   - 예: The new camera enables clear tracking of objects as small as a coin.
+- **the motivation is genuine, but it is unsanctioned** — 동기는 정당하지만 승인받지 않았다. `but` 뒤가 결론. 명사 `sanctions` 는 "제재"라 뜻이 뒤집힌다. ≈ well-meant but not approved (평이). ↔ signed off. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The motivation is genuine, but the change is unsanctioned, so please get it approved first.
+- **reads §10 as true when it no longer is** — 이제는 사실이 아닌데 사실로 읽는다. `when` 은 "~인데도". ≈ still takes it at face value. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: New hires read the old guide as current when it no longer is.
+- **this ticket is about the record, not the code behavior** — 이 티켓은 기록 얘기지 코드 동작 얘기가 아니다. 범위를 자르는 `X is about A, not B`. ≈ this concerns A rather than B (격식). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: This meeting is about the schedule, not the budget.
+- **A contract that contradicts itself on ordering is worse than no contract** — 순서를 두고 스스로 모순되는 계약 문서는 없느니만 못하다. `worse than no + 명사`. ≈ does more harm than good. ↔ better than nothing. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: A map that contradicts itself is worse than no map at all.
+- **will trust the stronger claim** — 더 단정적인 쪽 주장을 믿게 된다. `stronger` 는 근거가 아니라 말투의 세기. ≈ go with the more confident version (구어). ↔ take it with a grain of salt. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: If the two reports disagree, most readers will trust the stronger claim.
+- **a reader may wait forever for a cleanup that never runs** — 결코 실행되지 않을 정리 작업을 하염없이 기다릴지 모른다. `wait for + 명사 + that never 동사`. ≈ wait in vain for (문어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: We waited an hour for a bus that never came.
+- **so nobody trusts a green home run as coverage of the filter** — 테스트가 통과했다고 필터까지 검증됐다고 믿지 않도록. `trust A as B`, 목적의 `so (that)`. ≈ read too much into a green build (구어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: Label the demo data clearly so nobody trusts it as real sales figures.
+- **has already confused one reader** — 벌써 한 사람이 헷갈렸다. 추측이 아니라 일어난 일. ≈ has already tripped someone up (구어). ↔ hasn't caused any trouble so far. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The new button label has already confused one customer, so let's change it today.
+- **the first time someone forgets one file** — 누군가 파일 하나를 빠뜨리는 순간. 절 안은 현재형. ≈ as soon as someone slips up (구어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: This checklist will fail the first time someone skips a step.
+- **cut chip thickness, gap height, and bump pitch roughly in half to fit the taller stack** — 더 높은 적층을 넣으려고 두께·간격·피치를 대략 절반으로 줄였다. `cut A in half`. ≈ halved (격식). ↔ doubled. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: We cut the meeting roughly in half to fit the client's schedule.
+- **handles thin-die warpage better at the cost of higher thermal resistivity** — 얇은 다이의 휨은 더 잘 다루지만 대신 열저항률이 높아진다. 금액이면 `at a cost of $500`. ≈ at the expense of. ↔ with no downside. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The new schedule gives us more time to test at the cost of a later launch.
+- **12-high in production and 16-high under qualification** — 12단은 양산 중, 16단은 인증 평가 중. `under + 명사` 는 무엇을 받는 중. ≈ still being tested (평이). ↔ fully qualified. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The first model is in production, and the second is still under qualification.
+- **only if yield levels can be maintained as bumps scale below 20 microns** — 범프가 20미크론 아래로 작아져도 수율이 유지될 때에만. ≈ as long as yields don't drop (구어), provided that yields hold (격식). ↔ regardless of yield. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The plan saves money, but only if quality can be maintained as we grow.
+- **gives two footprints for HBM4 … and does not reconcile them** — 면적을 두 가지로 적고 왜 다른지 설명하지 않는다. `reconcile` 은 어긋난 수치를 맞춰 정리하다. ≈ leaves the discrepancy unexplained. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The report gives two different totals and does not reconcile them.
+- **Nothing from memory has been filled in** — 기억에 기대어 채워 넣은 것은 없다. ≈ I haven't guessed at anything (구어). ↔ the gaps were filled with estimates. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: Two answers are still blank, and nothing from memory has been filled in.
+- **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: Your email answered part of the question, but I still need the delivery date.

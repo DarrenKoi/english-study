@@ -1718,3 +1718,15 @@
   - 예: "Did they talk about the budget?" "Yes, but only briefly."
 - **Re-fetching either page will not change this result** — 어느 쪽 페이지를 다시 받아 와도 결과는 달라지지 않는다. `either` 뒤에는 단수 명사. ≈ there's no point in trying again (구어), a retry would give the same result. [→ daily](../../daily/2026-12-25/new-expressions.md)
   - 예: Restarting either server will not change the result, because the disk is full.
+- **this ticket is about the record, not the code behavior** — 이 티켓은 기록 얘기지 코드 동작 얘기가 아니다. 범위를 자르는 `X is about A, not B`. ≈ this concerns A rather than B (격식). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: This meeting is about the schedule, not the budget.
+- **a reader may wait forever for a cleanup that never runs** — 결코 실행되지 않을 정리 작업을 하염없이 기다릴지 모른다. `wait for + 명사 + that never 동사`. ≈ wait in vain for (문어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: We waited an hour for a bus that never came.
+- **has already confused one reader** — 벌써 한 사람이 헷갈렸다. 추측이 아니라 일어난 일. ≈ has already tripped someone up (구어). ↔ hasn't caused any trouble so far. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The new button label has already confused one customer, so let's change it today.
+- **the copies disagree … one day after landing** — 들어간 지 하루 만에 사본끼리 어긋난다. `land` 는 변경이 본 브랜치에 들어가다. ≈ are already out of sync. ↔ still match. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: The two price lists disagree on shipping costs only one day after the update.
+- **the first time someone forgets one file** — 누군가 파일 하나를 빠뜨리는 순간. 절 안은 현재형. ≈ as soon as someone slips up (구어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: This checklist will fail the first time someone skips a step.
+- **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26/new-expressions.md)
+  - 예: Your email answered part of the question, but I still need the delivery date.
