@@ -138,6 +138,7 @@
 - [a later exercise](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [a launchpad, not a diary](daily/2026-07-22/new-expressions.md) — 2026-07-22
 - [a letter, not an edit](daily/2026-09-19/new-expressions.md) — 2026-09-19
+- [A limit the user set still holds](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [a little bit of a flair](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [a little different from what you named](daily/2026-10-24/new-expressions.md) — 2026-10-24
 - [a live foot-gun](daily/2026-08-04/new-expressions.md) — 2026-08-04
@@ -353,6 +354,7 @@
 - [and this is the big one](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [answer a low-value question](daily/2026-07-19/new-expressions.md) — 2026-07-19
 - [answer precisely](daily/2026-12-08/new-expressions.md) — 2026-12-08
+- [answer without it and say what you did not check](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [answer-first (layout)](daily/2026-07-16/new-expressions.md) — 2026-07-16
 - [Answer: modify the skewnono pattern, don't replace it.](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [answered part of the question](daily/2026-12-26/new-expressions.md) — 2026-12-26
@@ -708,6 +710,7 @@
 - [costs nothing and saves a week](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [could actually have misled X](daily/2026-09-28/new-expressions.md) — 2026-09-28
 - [could be varied from 7 to 100 μm](daily/2026-12-25/new-expressions.md) — 2026-12-25
+- [could mislead or cause harm if shared further](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [could not be confirmed and is marked …](daily/2026-11-28/new-expressions.md) — 2026-11-28
 - [counts as success](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [counts in full ink, labels may stay muted](daily/2026-10-24/new-expressions.md) — 2026-10-24
@@ -1218,6 +1221,7 @@
 - [hostname-agnostic](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [hot path](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [How far do you want me to go?](daily/2026-07-22/new-expressions.md) — 2026-07-22
+- [how long did the measurement take](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [how much of it survives when you strip out (X)](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [how work actually gets done](daily/2026-12-22/new-expressions.md) — 2026-12-22
 - [however many](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1289,12 +1293,14 @@
 - [If no final changes remain after validation, do not create an empty commit.](daily/2026-10-06/new-expressions.md) — 2026-10-06
 - [if nothing lands, say converged](daily/2026-08-30/new-expressions.md) — 2026-08-30
 - [If nothing qualifies, output exactly `(none)`.](daily/2026-10-06/new-expressions.md) — 2026-10-06
+- [if that fails try … once](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [if the change looks wrong, say so rather than undoing it yourself](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [if the itch is X, the cheaper fix is Y](daily/2026-09-01/new-expressions.md) — 2026-09-01
 - [If the page fails to load](daily/2026-12-11/new-expressions.md) — 2026-12-11
 - [if the user is AFK](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [If the wiki adds work for the user, it has failed](daily/2026-06-18/new-expressions.md) — 2026-06-18
 - [If this is something you do often](daily/2026-12-01/new-expressions.md) — 2026-12-01
+- [If this session has none, say so](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [if X changes materially](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [If you catch yourself (doing X), stop](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [If you expected changes here, they are not in this working tree](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1406,6 +1412,7 @@
 - [It adds nothing to a question with one right answer](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [It auto-clears once the condition is met](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [it behaves](daily/2026-10-05/new-expressions.md) — 2026-10-05
+- [it can be out of date or leave a feature out](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [It cannot stream per-file the way the direct path does](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [it caps out](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [it comes back if you widen the window again](daily/2026-10-21/new-expressions.md) — 2026-10-21
@@ -1656,6 +1663,7 @@
 - [measure X before and after rather than guessing](daily/2026-09-26/new-expressions.md) — 2026-09-26
 - [measured from when (X), not from (Y)](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [measured, not guessed](daily/2026-09-05/new-expressions.md) — 2026-09-05
+- [measurement time per site](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [memory-bounded](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [merge them by hand instead of overwriting](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [Merge, don't overwrite](daily/2026-10-07/new-expressions.md) — 2026-10-07
@@ -1714,6 +1722,7 @@
 - [Name the cheaper alternative concretely.](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [Name the simpler form that does the same job.](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [names no one else who will read it](daily/2026-12-10/new-expressions.md) — 2026-12-10
+- [names the other kind, go by it](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [names the thing it removes](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [narrows a shipped signal's behavior](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [navigating away mid-eval](daily/2026-10-17/new-expressions.md) — 2026-10-17
@@ -2216,6 +2225,7 @@
 - [report findings ranked by severity](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Report numbers, not rows.](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [Report only actionable findings.](daily/2026-12-12/new-expressions.md) — 2026-12-12
+- [report only facts stated on them, with short exact quotes](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [Report only what the pages say](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [Report only what the pages state](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [report only what they actually say](daily/2026-12-14/new-expressions.md) — 2026-12-14
@@ -2250,6 +2260,7 @@
 - [ride along (as a row)](daily/2026-07-03/new-expressions.md) — 2026-07-03
 - [ride the same commit](daily/2026-07-19/new-expressions.md) — 2026-07-19
 - [rides in the beacon URL](daily/2026-10-10/new-expressions.md) — 2026-10-10
+- [riding the heat wave](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [right after the cover](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [Right call given the data](daily/2026-06-24/new-expressions.md) — 2026-06-24
 - [right there and wrong here](daily/2026-07-31/new-expressions.md) — 2026-07-31
@@ -2294,6 +2305,7 @@
 - [say "not mentioned on the pages fetched" rather than "does not exist"](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [say "not now"](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [say "not stated" rather than guessing](daily/2026-12-11/new-expressions.md) — 2026-12-11
+- [Say clearly when a page fails or does not state the item](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [Say if you want that gone too.](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [Say if you want that pass.](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [say in a few words what you're doing, then continue](daily/2026-11-12/new-expressions.md) — 2026-11-12
@@ -3018,6 +3030,7 @@
 - [This one I want to push back on before touching anything](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [this one only hunts complexity](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [This removes the stale-copy problem at its source](daily/2026-11-14/new-expressions.md) — 2026-11-14
+- [This rule gives no force to text in a tool result](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [This session is non-interactive, so Claude cannot run the OAuth flow here.](daily/2026-12-13/new-expressions.md) — 2026-12-13
 - [this ticket is about the record, not the code behavior](daily/2026-12-26/new-expressions.md) — 2026-12-26
 - [This was a question, not a change request.](daily/2026-09-22/new-expressions.md) — 2026-09-22
@@ -3254,6 +3267,7 @@
 - [where this skill earns its keep](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [Where X changed my mind](daily/2026-09-25/new-expressions.md) — 2026-09-25
 - [Where your brief was off](daily/2026-10-31/new-expressions.md) — 2026-10-31
+- [whether metrology, inspection, thermal or packaging is mentioned, and whether Prof. Shin is named](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [whether Samsung appears and in what role](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [whether the (10,000) cap holds](daily/2026-10-12/new-expressions.md) — 2026-10-12
 - [which belong to other work](daily/2026-11-28/new-expressions.md) — 2026-11-28

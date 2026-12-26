@@ -3026,3 +3026,7 @@
   - 예: The first model is in production, and the second is still under qualification.
 - **only if yield levels can be maintained as bumps scale below 20 microns** — 범프가 20미크론 아래로 작아져도 수율이 유지될 때에만. ≈ as long as yields don't drop (구어), provided that yields hold (격식). ↔ regardless of yield. [→ daily](../../daily/2026-12-26/new-expressions.md)
   - 예: The plan saves money, but only if quality can be maintained as we grow.
+- **how long did the measurement take** — 측정에 얼마나 걸렸나. 문장 속에서는 `how long the measurement took`. ≈ what was the measurement time (사양서 말투). [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: How long did the measurement take for the whole wafer?
+- **measurement time per site** — 측정점 하나당 걸리는 시간. `per` 뒤는 관사 없는 단수 명사. ≈ seconds per point, dwell time (한 점에 머무는 시간). [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The measurement time per site decides how many wafers we can check in an hour.

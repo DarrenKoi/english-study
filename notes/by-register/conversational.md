@@ -1730,3 +1730,19 @@
   - 예: This checklist will fail the first time someone skips a step.
 - **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26/new-expressions.md)
   - 예: Your email answered part of the question, but I still need the delivery date.
+- **if that fails try … once** — 그게 안 되면 …을 한 번만 해 봐라. 끝에 온 `once` 는 한 번만. ≈ if that doesn't work (회화), failing that (격식). ↔ keep trying until it works. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Call the front desk first, and if that fails, try my cell once.
+- **how long did the measurement take** — 측정에 얼마나 걸렸나. 문장 속에서는 `how long the measurement took`. ≈ what was the measurement time (사양서 말투). [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: How long did the measurement take for the whole wafer?
+- **riding the heat wave** — 열풍을 타다. `ride the wave`(흐름을 타다)와 `heat wave`(폭염)를 겹친 말장난. ≈ cash in on (한몫 잡다). ↔ miss the boat. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Ice cream shops are riding the heat wave this summer.
+- **A limit the user set still holds** — 사용자가 정한 제한은 여전히 유효하다. `hold` 는 목적어 없이 유효하다. ≈ still stands, is still in effect (격식). ↔ no longer applies. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The deadline moved, but the limit you set last week still holds.
+- **If this session has none, say so** — 없으면 없다고 말하라. `none` 은 명사 없이 혼자 선다. ≈ if there aren't any, just tell me (회화). [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If you have none left, say so and I'll order more.
+- **it can be out of date or leave a feature out** — 낡았거나 기능 하나가 빠져 있기도 하다. 대명사는 `leave it out` 만 된다. ≈ omit (격식). ↔ complete and up to date. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The summary is handy, but it can be out of date or leave a key step out.
+- **names the other kind, go by it** — 다른 쪽이 적혀 있으면 그것을 따르라. `go by` 는 기준으로 삼다. ≈ follow, base your decision on (격식). ↔ disregard. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If the label names the other kind, go by it, not by my note.
+- **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If the database is down, answer without it and say what you did not check.

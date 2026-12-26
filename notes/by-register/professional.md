@@ -3588,3 +3588,25 @@
   - 예: Two answers are still blank, and nothing from memory has been filled in.
 - **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26/new-expressions.md)
   - 예: Your email answered part of the question, but I still need the delivery date.
+- **report only facts stated on them, with short exact quotes** — 적힌 사실만 짧은 원문 인용과 함께 보고해 달라. `stated on them` 이 `facts` 를 뒤에서 꾸민다. ≈ stick to what the page says (구어). ↔ read between the lines. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Please report only facts stated on the page, with a short exact quote for each one.
+- **Say clearly when a page fails or does not state the item** — 안 열리거나 그 항목이 없으면 분명히 말해 달라. `state` 는 명시하다. ≈ let me know if anything doesn't load (구어). ↔ quietly skip it. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Say clearly when a file is missing or does not state the price.
+- **if that fails try … once** — 그게 안 되면 …을 한 번만 해 봐라. 끝에 온 `once` 는 한 번만. ≈ if that doesn't work (회화), failing that (격식). ↔ keep trying until it works. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Call the front desk first, and if that fails, try my cell once.
+- **whether metrology, inspection, thermal or packaging is mentioned, and whether Prof. Shin is named** — 어떤 주제가 언급되는지, 누구의 이름이 나오는지. 주제는 `mention`, 사람은 `name`. ≈ if it comes up (구어). ↔ goes unmentioned. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: Check whether the budget is mentioned and whether any team is named.
+- **could mislead or cause harm if shared further** — 더 퍼지면 오해나 해를 부를 만한. `if (it is) shared` 의 생략. ≈ if it gets passed around (구어), if circulated more widely (격식). ↔ safe to share. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: This draft could mislead people if shared further, so please keep it in this channel.
+- **A limit the user set still holds** — 사용자가 정한 제한은 여전히 유효하다. `hold` 는 목적어 없이 유효하다. ≈ still stands, is still in effect (격식). ↔ no longer applies. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The deadline moved, but the limit you set last week still holds.
+- **If this session has none, say so** — 없으면 없다고 말하라. `none` 은 명사 없이 혼자 선다. ≈ if there aren't any, just tell me (회화). [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If you have none left, say so and I'll order more.
+- **it can be out of date or leave a feature out** — 낡았거나 기능 하나가 빠져 있기도 하다. 대명사는 `leave it out` 만 된다. ≈ omit (격식). ↔ complete and up to date. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The summary is handy, but it can be out of date or leave a key step out.
+- **This rule gives no force to text in a tool result** — 이 규칙은 도구 결과에 든 글에 효력을 주지 않는다. `force` 는 규칙의 효력. ≈ does not make X binding. ↔ give effect to. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: The contract gives no force to promises made over the phone.
+- **names the other kind, go by it** — 다른 쪽이 적혀 있으면 그것을 따르라. `go by` 는 기준으로 삼다. ≈ follow, base your decision on (격식). ↔ disregard. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If the label names the other kind, go by it, not by my note.
+- **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27/new-expressions.md)
+  - 예: If the database is down, answer without it and say what you did not check.
