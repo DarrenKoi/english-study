@@ -1746,3 +1746,5 @@
   - 예: If the label names the other kind, go by it, not by my note.
 - **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27/new-expressions.md)
   - 예: If the database is down, answer without it and say what you did not check.
+- **from 2022 onward** — 2022년부터 쭉. 시작점이 들어간다(`after 2022` 는 빠진다). ≈ since 2022 (현재완료와), starting in 2022. ↔ up to 2022. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Please send me every invoice from March onward.

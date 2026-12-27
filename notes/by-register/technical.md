@@ -3030,3 +3030,17 @@
   - 예: How long did the measurement take for the whole wafer?
 - **measurement time per site** — 측정점 하나당 걸리는 시간. `per` 뒤는 관사 없는 단수 명사. ≈ seconds per point, dwell time (한 점에 머무는 시간). [→ daily](../../daily/2026-12-27/new-expressions.md)
   - 예: The measurement time per site decides how many wafers we can check in an hour.
+- **what pretraining cost does it list for comparison?** — 비교용으로 얼마라고 적어 두었는가. `list` 는 동사, `for comparison` 은 관사 없이. ≈ what does it compare that to (회화), what baseline does it give. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: What price does the report list for comparison?
+- **is cited to …, not measured by …** — ~를 인용한 값이지 ~가 잰 값이 아니다. 숫자의 출처를 가린다. ≈ is taken from (가장 흔함), is attributed to (격식). ↔ is our own measurement. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The market size is cited to a 2024 survey, not measured by the authors.
+- **It is worth noting that …** — ~라는 점은 눈여겨볼 만하다. `worth` 뒤는 동명사(`worth to note` 는 틀림). ≈ note that, keep in mind that (회화). ↔ needless to say. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: It is worth noting that the test covered only one machine.
+- **accounts for less than 1.5% of the overall cost** — 전체 비용의 1.5%도 안 된다. `account for` 는 비율이면 "차지하다", 사건이면 "설명하다". ≈ make up (중립·회화), represent (격식). [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Shipping accounts for less than 5% of the overall cost.
+- **have undergone training** — 학습을 거쳤다. `undergo` 에 "받다"가 들어 있어 수동태로 만들지 않는다. ≈ have been trained (평이), go through training (회화). [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The scanner has undergone maintenance twice this year.
+- **equating to roughly 1 epoch** — 대략 1 에폭에 해당한다. 숫자를 감이 오는 단위로 바꾸는 분사구문. ≈ which works out to (회화), amounting to. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: We save ten minutes every workday, equating to roughly 40 hours a year.
+- **over a span of 2 to 4 training epochs** — 학습 2~4 에폭에 걸쳐. `span` 은 시작과 끝이 있는 폭. ≈ over the course of, in the space of (짧은 시간 안에). ↔ all at once. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The symptoms appeared over a span of two to three weeks.

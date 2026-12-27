@@ -280,6 +280,7 @@
 - [acceptable, or propose cheaper that is still trustworthy](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [Accepted guesses are free tokens.](daily/2026-09-09/new-expressions.md) — 2026-09-09
 - [accounted for](daily/2026-08-01/new-expressions.md) — 2026-08-01
+- [accounts for less than 1.5% of the overall cost](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [accuracy trap under class imbalance](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [acknowledged intent, not accident](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [`action_enabled`/`typing_enabled` default to the inverse of `SAFE_MODE`](daily/2026-11-22/new-expressions.md) — 2026-11-22
@@ -938,6 +939,7 @@
 - [ends it early](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [enhancing ... with modern AI tools](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [environment-coupled](daily/2026-07-25/new-expressions.md) — 2026-07-25
+- [equating to roughly 1 epoch](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [err on the side of X](daily/2026-07-07/new-expressions.md) — 2026-07-07
 - [escalate to (a second opinion / a human)](daily/2026-06-28/new-expressions.md) — 2026-06-28
 - [escape hatch](daily/2026-06-21/new-expressions.md) — 2026-06-21
@@ -1055,6 +1057,7 @@
 - [Follow each claim to the page that owns it.](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [Follow every claim back to the source that owns it.](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [follow from (the applications)](daily/2026-10-15/new-expressions.md) — 2026-10-15
+- [follow those that fit](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [follows on from](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [for context](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [for free](daily/2026-06-28/new-expressions.md) — 2026-06-28
@@ -1069,6 +1072,7 @@
 - [Found the shape of it.](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [Frames are about 200 ms apart](daily/2026-12-20/new-expressions.md) — 2026-12-20
 - [framework-free pure util](daily/2026-06-27/new-expressions.md) — 2026-06-27
+- [from 2022 onward](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [from a (memory) standpoint](daily/2026-06-19/new-expressions.md) — 2026-06-19
 - [from helpful to actively dangerous](daily/2026-08-13/new-expressions.md) — 2026-08-13
 - [from here on](daily/2026-12-13/new-expressions.md) — 2026-12-13
@@ -1179,6 +1183,7 @@
 - [have it backwards](daily/2026-08-12/new-expressions.md) — 2026-08-12
 - [have no counterpart on the X side](daily/2026-08-06/new-expressions.md) — 2026-08-06
 - [have no X excuse](daily/2026-08-18/new-expressions.md) — 2026-08-18
+- [have undergone training](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [heading into quarterly planning](daily/2026-12-22/new-expressions.md) — 2026-12-22
 - [headline numbers on the SEM dataset](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [headroom](daily/2026-07-09/new-expressions.md) — 2026-07-09
@@ -1238,6 +1243,7 @@
 - [I did not observe a 429.](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [I did not re-run the browser check, since the change is sentence text in a pure function.](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [I did not read or act on it.](daily/2026-10-22/new-expressions.md) — 2026-10-22
+- [I did not see that sentence verbatim, so treat it as unverified](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [I did not trace which route exposes it](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [I did not verify that coverage myself.](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [I drew the expressions from X](daily/2026-11-09/new-expressions.md) — 2026-11-09
@@ -1377,6 +1383,7 @@
 - [is back to what it was](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [is bounded at](daily/2026-09-13/new-expressions.md) — 2026-09-13
 - [is cheaper than a wrong assertion](daily/2026-11-05/new-expressions.md) — 2026-11-05
+- [is cited to …, not measured by …](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [is coarse for CD work](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [is concurrently editing this same folder](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [is covered only by a unit test, not seen in the browser](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -1434,6 +1441,7 @@
 - [It is only safe if …](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [It is still unclear how backside technologies will affect heat management](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [it is what makes the rest work](daily/2026-10-04/new-expressions.md) — 2026-10-04
+- [It is worth noting that …](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [it isn't a <tool> job](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [It isn't interfering with our work.](daily/2026-10-01/new-expressions.md) — 2026-10-01
 - [it isn't part of the user's message](daily/2026-12-13/new-expressions.md) — 2026-12-13
@@ -1797,6 +1805,7 @@
 - [not a stylistic preference](daily/2026-08-24/new-expressions.md) — 2026-08-24
 - [Not at all confident … Extremely confident](daily/2026-11-29/new-expressions.md) — 2026-11-29
 - [not confirmed from the hunk whether …](daily/2026-10-18/new-expressions.md) — 2026-10-18
+- [not "GPU hours" as in your question](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [Not hunting for correctness bugs — skip those.](daily/2026-11-04/new-expressions.md) — 2026-11-04
 - [Not in scope:](daily/2026-10-16/new-expressions.md) — 2026-10-16
 - [not inherently riskier than](daily/2026-10-19/new-expressions.md) — 2026-10-19
@@ -1993,6 +2002,7 @@
 - [out-of-band](daily/2026-08-02/new-expressions.md) — 2026-08-02
 - [outrun your headlights](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [outward-facing](daily/2026-08-01/new-expressions.md) — 2026-08-01
+- [over a span of 2 to 4 training epochs](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [over-correct](daily/2026-09-27/new-expressions.md) — 2026-09-27
 - [over-engineering at this stage](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [over-fetch](daily/2026-09-02/new-expressions.md) — 2026-09-02
@@ -2302,6 +2312,7 @@
 - [sanity-check whether a state model or logic feels right](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [satisfice](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [Saving this to memory so it sticks for later sessions](daily/2026-11-08/new-expressions.md) — 2026-11-08
+- [say "not found" otherwise](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [say "not mentioned on the pages fetched" rather than "does not exist"](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [say "not now"](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [say "not stated" rather than guessing](daily/2026-12-11/new-expressions.md) — 2026-12-11
@@ -3031,6 +3042,7 @@
 - [this one only hunts complexity](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [This removes the stale-copy problem at its source](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [This rule gives no force to text in a tool result](daily/2026-12-27/new-expressions.md) — 2026-12-27
+- [This sentence covers all models, not DAPT specifically](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [This session is non-interactive, so Claude cannot run the OAuth flow here.](daily/2026-12-13/new-expressions.md) — 2026-12-13
 - [this ticket is about the record, not the code behavior](daily/2026-12-26/new-expressions.md) — 2026-12-26
 - [This was a question, not a change request.](daily/2026-09-22/new-expressions.md) — 2026-09-22
@@ -3167,6 +3179,7 @@
 - [Value is in the tail, not the happy path.](daily/2026-09-16/new-expressions.md) — 2026-09-16
 - [vendor (a package)](daily/2026-07-27/new-expressions.md) — 2026-07-27
 - [verbatim](daily/2026-07-16/new-expressions.md) — 2026-07-16
+- [verbatim where it concerns …](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [verified by reading only](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [verify by reading the actual code](daily/2026-07-08/new-expressions.md) — 2026-07-08
 - [Verify each of these against the code and docs before relying on it.](daily/2026-11-02/new-expressions.md) — 2026-11-02
@@ -3223,6 +3236,7 @@
 - [What is missing is that …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [what keeps it from becoming (the rejected hub)](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [what must be true of X for Y to work](daily/2026-10-20/new-expressions.md) — 2026-10-20
+- [what pretraining cost does it list for comparison?](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [what separate a guess from a confirmed fact](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [what separates A from B](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [what stands between A and B](daily/2026-07-31/new-expressions.md) — 2026-07-31

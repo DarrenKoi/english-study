@@ -3610,3 +3610,31 @@
   - 예: If the label names the other kind, go by it, not by my note.
 - **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27/new-expressions.md)
   - 예: If the database is down, answer without it and say what you did not check.
+- **verbatim where it concerns …** — ~에 관한 부분은 원문 그대로. `where` 는 "~인 경우에는", `concern` 은 "~에 관한 것이다". ≈ word for word when it's about … (회화). ↔ in your own words. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Summarize the meeting, but keep the notes verbatim where they concern the budget.
+- **from 2022 onward** — 2022년부터 쭉. 시작점이 들어간다(`after 2022` 는 빠진다). ≈ since 2022 (현재완료와), starting in 2022. ↔ up to 2022. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Please send me every invoice from March onward.
+- **follow those that fit** — 그중 맞는 것을 따라가 봐라. `those` 는 앞의 복수 명사를 받고 `fit` 은 목적어 없이 "목적에 맞다". ≈ pick the ones that make sense (구어). ↔ go through every single one. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The folder has about thirty templates, so look through them and use those that fit.
+- **say "not found" otherwise** — 그렇지 않으면 "없음"이라고 말해라. 문장 끝 `otherwise` 가 조건절을 대신한다. ≈ if not, just say so (회화). [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Give me the exact price if it is listed; say "not listed" otherwise.
+- **what pretraining cost does it list for comparison?** — 비교용으로 얼마라고 적어 두었는가. `list` 는 동사, `for comparison` 은 관사 없이. ≈ what does it compare that to (회화), what baseline does it give. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: What price does the report list for comparison?
+- **not "GPU hours" as in your question** — 질문에 쓰신 그 말이 아니라. 문서를 주어로 세워 용어를 부드럽게 바로잡는다. ≈ contrary to what you wrote (격식, 날이 섬). ↔ exactly as you wrote it. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The contract says "30 business days", not "30 days" as in your email.
+- **is cited to …, not measured by …** — ~를 인용한 값이지 ~가 잰 값이 아니다. 숫자의 출처를 가린다. ≈ is taken from (가장 흔함), is attributed to (격식). ↔ is our own measurement. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The market size is cited to a 2024 survey, not measured by the authors.
+- **This sentence covers all models, not DAPT specifically** — 모두를 두고 한 말이지 그것만 짚은 말이 아니다. `cover` 는 적용 범위에 넣다. ≈ isn't just about X (회화). ↔ refers specifically to X. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The new policy covers all contractors, not our team specifically.
+- **It is worth noting that …** — ~라는 점은 눈여겨볼 만하다. `worth` 뒤는 동명사(`worth to note` 는 틀림). ≈ note that, keep in mind that (회화). ↔ needless to say. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: It is worth noting that the test covered only one machine.
+- **accounts for less than 1.5% of the overall cost** — 전체 비용의 1.5%도 안 된다. `account for` 는 비율이면 "차지하다", 사건이면 "설명하다". ≈ make up (중립·회화), represent (격식). [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: Shipping accounts for less than 5% of the overall cost.
+- **have undergone training** — 학습을 거쳤다. `undergo` 에 "받다"가 들어 있어 수동태로 만들지 않는다. ≈ have been trained (평이), go through training (회화). [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The scanner has undergone maintenance twice this year.
+- **equating to roughly 1 epoch** — 대략 1 에폭에 해당한다. 숫자를 감이 오는 단위로 바꾸는 분사구문. ≈ which works out to (회화), amounting to. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: We save ten minutes every workday, equating to roughly 40 hours a year.
+- **over a span of 2 to 4 training epochs** — 학습 2~4 에폭에 걸쳐. `span` 은 시작과 끝이 있는 폭. ≈ over the course of, in the space of (짧은 시간 안에). ↔ all at once. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: The symptoms appeared over a span of two to three weeks.
+- **I did not see that sentence verbatim, so treat it as unverified** — 원문을 직접 못 봤으니 미확인으로 다뤄 달라. `unverified` 는 원본과 대조하지 않은 것. ≈ take it with a grain of salt (구어). ↔ I checked it against the original. [→ daily](../../daily/2026-12-28/new-expressions.md)
+  - 예: I heard it from a coworker and did not see the memo myself, so treat it as unverified.
