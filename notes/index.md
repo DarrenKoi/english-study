@@ -73,6 +73,7 @@
 - [a design call that's genuinely yours](daily/2026-09-01/new-expressions.md) — 2026-09-01
 - [a design change, not a convenience](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [a different failure that happens to be nearby](daily/2026-11-11/new-expressions.md) — 2026-11-11
+- [a different, larger base, listed for reference](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [a discoverability decision, not a security one](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [a distinct quantity from](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [(a distinction that) has teeth](daily/2026-08-03/new-expressions.md) — 2026-08-03
@@ -274,6 +275,7 @@
 - [abandoned that check and used `git log` with times instead](daily/2026-12-14/new-expressions.md) — 2026-12-14
 - [abbreviated notes ending in noun forms](daily/2026-11-09/new-expressions.md) — 2026-11-09
 - [aborts the whole run](daily/2026-10-03/new-expressions.md) — 2026-10-03
+- [about three quarters are …](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [absent-fact probe](daily/2026-11-30/new-expressions.md) — 2026-11-30
 - [Absolute paths are generally the most reliable](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [abstain](daily/2026-06-21/new-expressions.md) — 2026-06-21
@@ -373,8 +375,10 @@
 - [Applies nothing. One-shot.](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [Apply all four, or only some?](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [are intentionally outside the bundle](daily/2026-12-15/new-expressions.md) — 2026-12-15
+- [are merged back with equal weight](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [are my picks](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [are precedents (with no API prefix of their own)](daily/2026-10-13/new-expressions.md) — 2026-10-13
+- [are reported from original source material](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [are taken second-hand](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [are you fine (doing X)?](daily/2026-07-12/new-expressions.md) — 2026-07-12
 - [areas you checked and found clean](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -388,6 +392,7 @@
 - [as decisions crystallise](daily/2026-06-17/new-expressions.md) — 2026-06-17
 - [as fast as the network and the GPU allow](daily/2026-12-16/new-expressions.md) — 2026-12-16
 - [as many times as you like](daily/2026-10-01/new-expressions.md) — 2026-10-01
+- [as measured by …](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [as of the generation time](daily/2026-11-06/new-expressions.md) — 2026-11-06
 - [as stated on docs.gitlab.com](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [as you chose](daily/2026-12-07/new-expressions.md) — 2026-12-07
@@ -534,6 +539,7 @@
 - [burn the (full) retry budget](daily/2026-06-24/new-expressions.md) — 2026-06-24
 - [bury (real signal under noise)](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [bus-factor 1](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [but that is a different base](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [butt against](daily/2026-07-20/new-expressions.md) — 2026-07-20
 - [buy (someone) something](daily/2026-07-23/new-expressions.md) — 2026-07-23
 - [buy (you) one thing](daily/2026-06-29/new-expressions.md) — 2026-06-29
@@ -571,6 +577,7 @@
 - [candor over sycophancy](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [cannot be asked](daily/2026-11-08/new-expressions.md) — 2026-11-08
 - [cannot be created retroactively](daily/2026-10-10/new-expressions.md) — 2026-10-10
+- [cannot be determined](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [cannot be judged from code](daily/2026-10-10/new-expressions.md) — 2026-10-10
 - [cannot be masked as a bad request](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [cannot distinguish A from B](daily/2026-11-03/new-expressions.md) — 2026-11-03
@@ -831,6 +838,7 @@
 - [do NOT assume (parens or a function context)](daily/2026-10-23/new-expressions.md) — 2026-10-23
 - [Do not derive them from sidebar order or examples.](daily/2026-11-12/new-expressions.md) — 2026-11-12
 - [do not execute trades or move money](daily/2026-11-24/new-expressions.md) — 2026-11-24
+- [do not fill gaps from memory](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [do not get a blocked action done another way](daily/2026-12-21/new-expressions.md) — 2026-12-21
 - [Do not hedge or try to be balanced](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [do not infer a larger topology from X](daily/2026-08-10/new-expressions.md) — 2026-08-10
@@ -1152,6 +1160,7 @@
 - [hand-wavy](daily/2026-07-02/new-expressions.md) — 2026-07-02
 - [hand-worked literals, not recomputed with the same formula](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [handed to you the moment it downloads, then dropped](daily/2026-10-19/new-expressions.md) — 2026-10-19
+- [handles known interfaces well](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [handles thin-die warpage better at the cost of higher thermal resistivity](daily/2026-12-26/new-expressions.md) — 2026-12-26
 - [hands back](daily/2026-12-04/new-expressions.md) — 2026-12-04
 - [hands over state](daily/2026-11-06/new-expressions.md) — 2026-11-06
@@ -1395,6 +1404,7 @@
 - [is guaranteed to emit](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [is hindered by](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [is isolated to X](daily/2026-11-11/new-expressions.md) — 2026-11-11
+- [is kept only if …](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [is light by comparison](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [is misleadingly named](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [is not a true EUV exposure](daily/2026-12-24/new-expressions.md) — 2026-12-24
@@ -1743,6 +1753,7 @@
 - [needs less room](daily/2026-10-04/new-expressions.md) — 2026-10-04
 - [negligible (the risk is negligible)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [neither card needs to know how wide it is](daily/2026-09-14/new-expressions.md) — 2026-09-14
+- [neither page makes a statement about …](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [net about zero lines](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [neutral for (both paths)](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [never by the metric alone](daily/2026-10-25/new-expressions.md) — 2026-10-25
@@ -3151,6 +3162,7 @@
 - [Undo: set that key back to `false`.](daily/2026-09-08/new-expressions.md) — 2026-09-08
 - [unfalsifiable from here](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [unit-testable in isolation](daily/2026-07-17/new-expressions.md) — 2026-07-17
+- [unless noted](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [unless the user asked to switch context](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [unless the user explicitly intends to …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [unless they are pruned before this line](daily/2026-10-16/new-expressions.md) — 2026-10-16
@@ -3203,6 +3215,7 @@
 - [was being thrown away](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [was held back by … (by 0.001)](daily/2026-10-01/new-expressions.md) — 2026-10-01
 - [was left contradicting it](daily/2026-08-28/new-expressions.md) — 2026-08-28
+- [was not in my fetch list, so its … details are unread](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [was not pinned down](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [was offered … — not confirmed](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [was thinned to a desired thickness in the range of 10–100 μm](daily/2026-12-25/new-expressions.md) — 2026-12-25
@@ -3272,6 +3285,7 @@
 - [where my head was](daily/2026-09-20/new-expressions.md) — 2026-09-20
 - [where the ceiling is](daily/2026-10-20/new-expressions.md) — 2026-10-20
 - [where the evidence was thin](daily/2026-10-29/new-expressions.md) — 2026-10-29
+- [where the page admits weakness](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [where the payload enters the page, so every card inherits the order](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [Where the slot is not known at all](daily/2026-10-14/new-expressions.md) — 2026-10-14
 - [Where the time really goes](daily/2026-09-26/new-expressions.md) — 2026-09-26

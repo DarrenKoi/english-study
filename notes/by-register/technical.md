@@ -3044,3 +3044,15 @@
   - 예: We save ten minutes every workday, equating to roughly 40 hours a year.
 - **over a span of 2 to 4 training epochs** — 학습 2~4 에폭에 걸쳐. `span` 은 시작과 끝이 있는 폭. ≈ over the course of, in the space of (짧은 시간 안에). ↔ all at once. [→ daily](../../daily/2026-12-28/new-expressions.md)
   - 예: The symptoms appeared over a span of two to three weeks.
+- **unless noted** — 따로 적지 않은 한. 표나 목록 전체의 기본값을 정한다. ≈ unless otherwise stated (격식), unless I say otherwise (회화). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: All prices are in US dollars unless noted.
+- **a different, larger base, listed for reference** — 더 큰 다른 기반 모델이며 참고용으로 실음. `for reference` 는 관사 없이. ≈ included for comparison. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Last year's figures are listed for reference and are not part of this report.
+- **are merged back with equal weight** — 같은 비중으로 다시 합쳐진다. `back` 은 갈라져 나온 곳으로. ≈ averaged together (쉬운 말). ↔ split off. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The two survey samples are merged back with equal weight before the final score is computed.
+- **cannot be determined** — 판단할 수 없다. 사람이 아니라 자료의 한계를 말하는 수동태. ≈ there's no way to tell (구어), is inconclusive. ↔ has been established. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The log file was deleted, so the exact time of the failure cannot be determined.
+- **as measured by …** — ~가 측정한 바로는, ~로 재면. `by` 뒤에 잰 사람도 잣대도 온다. ≈ according to, going by (구어). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Customer satisfaction, as measured by our yearly survey, has improved.
+- **is kept only if …** — ~일 때만 남긴다. `only` 를 빼면 다른 길로도 남을 수 있다. ≈ is retained provided that (격식). ↔ is discarded unless. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: A photo is kept only if it is sharp and everyone's eyes are open.

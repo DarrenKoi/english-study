@@ -3638,3 +3638,29 @@
   - 예: The symptoms appeared over a span of two to three weeks.
 - **I did not see that sentence verbatim, so treat it as unverified** — 원문을 직접 못 봤으니 미확인으로 다뤄 달라. `unverified` 는 원본과 대조하지 않은 것. ≈ take it with a grain of salt (구어). ↔ I checked it against the original. [→ daily](../../daily/2026-12-28/new-expressions.md)
   - 예: I heard it from a coworker and did not see the memo myself, so treat it as unverified.
+- **do not fill gaps from memory** — 빈 곳을 기억으로 채우지 마라. 자료에 있는 것만 적으라는 지시. ≈ don't guess (구어). ↔ fill in the blanks yourself. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: If a date is missing from the form, leave it blank and do not fill gaps from memory.
+- **where the page admits weakness** — 페이지가 약점을 인정하는 대목. `admit` 은 마지못해 인정하는 느낌. ≈ concedes a shortcoming (문어), owns up to a flaw (구어). ↔ glosses over its weaknesses. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The most useful part of the brochure is where the company admits weakness in cold weather.
+- **was not in my fetch list, so its … details are unread** — 받은 목록에 없어서 그 부분은 읽지 않았다. `unread` 는 내용이 있는지 없는지는 판단하지 않는다. ≈ fell outside the scope of this review (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The appendix was not in my reading list, so its cost details are unread.
+- **unless noted** — 따로 적지 않은 한. 표나 목록 전체의 기본값을 정한다. ≈ unless otherwise stated (격식), unless I say otherwise (회화). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: All prices are in US dollars unless noted.
+- **a different, larger base, listed for reference** — 더 큰 다른 기반 모델이며 참고용으로 실음. `for reference` 는 관사 없이. ≈ included for comparison. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Last year's figures are listed for reference and are not part of this report.
+- **about three quarters are …** — 약 4분의 3은 ~이다. 동사의 수는 가리키는 명사를 따른다. ≈ roughly 75%, the bulk of. ↔ only a quarter. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: We received 200 replies, and about three quarters are from existing customers.
+- **cannot be determined** — 판단할 수 없다. 사람이 아니라 자료의 한계를 말하는 수동태. ≈ there's no way to tell (구어), is inconclusive. ↔ has been established. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The log file was deleted, so the exact time of the failure cannot be determined.
+- **neither page makes a statement about …** — 두 페이지 모두 ~에 관한 언급이 없다. `neither` 뒤는 단수 명사와 단수 동사. ≈ both are silent on (격식). ↔ both pages spell out. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Neither contract makes a statement about late fees.
+- **as measured by …** — ~가 측정한 바로는, ~로 재면. `by` 뒤에 잰 사람도 잣대도 온다. ≈ according to, going by (구어). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Customer satisfaction, as measured by our yearly survey, has improved.
+- **handles known interfaces well** — 아는 화면은 잘 다룬다. `known` 이 칭찬의 범위를 좁힌다. ≈ is good with (구어), performs reliably on. ↔ struggles with. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The new assistant handles routine questions well, but it struggles with complaints.
+- **are reported from original source material** — 원자료에 실린 값을 옮긴 것이다. 직접 재지 않았다는 표시. ≈ taken from the original (쉬운 말). ↔ measured in-house. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The figures in the last column are reported from original source material and were not checked by us.
+- **is kept only if …** — ~일 때만 남긴다. `only` 를 빼면 다른 길로도 남을 수 있다. ≈ is retained provided that (격식). ↔ is discarded unless. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: A photo is kept only if it is sharp and everyone's eyes are open.
+- **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Sales look lower than in the March report, but that is a different region.

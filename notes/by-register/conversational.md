@@ -1748,3 +1748,9 @@
   - 예: If the database is down, answer without it and say what you did not check.
 - **from 2022 onward** — 2022년부터 쭉. 시작점이 들어간다(`after 2022` 는 빠진다). ≈ since 2022 (현재완료와), starting in 2022. ↔ up to 2022. [→ daily](../../daily/2026-12-28/new-expressions.md)
   - 예: Please send me every invoice from March onward.
+- **about three quarters are …** — 약 4분의 3은 ~이다. 동사의 수는 가리키는 명사를 따른다. ≈ roughly 75%, the bulk of. ↔ only a quarter. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: We received 200 replies, and about three quarters are from existing customers.
+- **handles known interfaces well** — 아는 화면은 잘 다룬다. `known` 이 칭찬의 범위를 좁힌다. ≈ is good with (구어), performs reliably on. ↔ struggles with. [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: The new assistant handles routine questions well, but it struggles with complaints.
+- **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
+  - 예: Sales look lower than in the March report, but that is a different region.

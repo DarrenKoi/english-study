@@ -1248,7 +1248,10 @@
     "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a6c5cad0229fa8b8c.jsonl": 47,
     "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-ac214d3d746935a24.jsonl": 43,
     "-Users-daeyoung-Codes-pm-notes/892ca8a9-df90-4944-a99e-53fcf41ec133/subagents/agent-a7fcf67f8c627c3fb.jsonl": 48,
-    "-Users-daeyoung-Codes-pm-notes/c02caff6-3870-4b0b-a2b1-cf1696ada3d7/subagents/agent-a12f69e8c1c882087.jsonl": 37
+    "-Users-daeyoung-Codes-pm-notes/c02caff6-3870-4b0b-a2b1-cf1696ada3d7/subagents/agent-a12f69e8c1c882087.jsonl": 37,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/ca2bd44d-3e33-4888-8326-57d44a3e1d11.jsonl": 22,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/deea20e6-b71d-4fbc-ba44-147af720908e.jsonl": 31,
+    "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08/subagents/agent-a4ab691b665459591.jsonl": 59
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -2078,19 +2081,25 @@
     "skewnono-design-refresh/docs/study/13-testing/README.md": "skewnono-design-refresh/docs/study/13-testing/README.md:1798096349.2099965:17768",
     "skewnono-design-refresh/docs/study/12-statistics-wafer/README.md": "skewnono-design-refresh/docs/study/12-statistics-wafer/README.md:1798096349.2097895:18136",
     "prototypes/foup_manager/docs/letters/office-start-here.md": "prototypes/foup_manager/docs/letters/office-start-here.md:1798353454.8474352:4960",
-    "prototypes/hht_file_manager/docs/param-cleanup/map.md": "prototypes/hht_file_manager/docs/param-cleanup/map.md:1798352744.838855:5220",
+    "prototypes/hht_file_manager/docs/param-cleanup/map.md": "prototypes/hht_file_manager/docs/param-cleanup/map.md:1798442715.561366:5429",
     "prototypes/hht_file_manager/docs/letters/office-start-here.md": "prototypes/hht_file_manager/docs/letters/office-start-here.md:1798065030.1514206:7673",
     "prototypes/hht_file_manager/docs/param-cleanup/tickets/02-impact-rules.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/02-impact-rules.md:1798352744.8381805:5446",
-    "prototypes/hht_file_manager/docs/spec/tickets/20-edit-delete-params.md": "prototypes/hht_file_manager/docs/spec/tickets/20-edit-delete-params.md:1798352744.8386655:3328",
-    "prototypes/hht_file_manager/docs/architecture/06-external-copy-checklist.md": "prototypes/hht_file_manager/docs/architecture/06-external-copy-checklist.md:1798064034.571418:15324",
-    "prototypes/hht_file_manager/docs/modern-ui/07-file-manager-ui.md": "prototypes/hht_file_manager/docs/modern-ui/07-file-manager-ui.md:1798064034.5711663:25269",
-    "prototypes/hht_file_manager/docs/architecture/03-system-architecture.md": "prototypes/hht_file_manager/docs/architecture/03-system-architecture.md:1798352744.8379574:91764",
+    "prototypes/hht_file_manager/docs/spec/tickets/20-edit-delete-params.md": "prototypes/hht_file_manager/docs/spec/tickets/20-edit-delete-params.md:1798442751.0976546:4180",
+    "prototypes/hht_file_manager/docs/architecture/06-external-copy-checklist.md": "prototypes/hht_file_manager/docs/architecture/06-external-copy-checklist.md:1798442715.553727:16224",
+    "prototypes/hht_file_manager/docs/modern-ui/07-file-manager-ui.md": "prototypes/hht_file_manager/docs/modern-ui/07-file-manager-ui.md:1798442751.0974827:26230",
+    "prototypes/hht_file_manager/docs/architecture/03-system-architecture.md": "prototypes/hht_file_manager/docs/architecture/03-system-architecture.md:1798442751.0981402:96916",
     "prototypes/hht_file_manager/docs/param-cleanup/tickets/09-screen-prototype.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/09-screen-prototype.md:1798063341.3096619:3887",
     "prototypes/hht_file_manager/docs/param-cleanup/tickets/04-who-answers.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/04-who-answers.md:1798063341.3095498:1527",
-    "prototypes/hht_file_manager/docs/param-cleanup/tickets/07-run-on-jobs.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/07-run-on-jobs.md:1798063219.4079406:2038",
+    "prototypes/hht_file_manager/docs/param-cleanup/tickets/07-run-on-jobs.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/07-run-on-jobs.md:1798442715.5553699:2203",
     "prototypes/hht_file_manager/docs/param-cleanup/tickets/03-source-and-targets.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/03-source-and-targets.md:1798063219.407862:2667",
-    "prototypes/hht_file_manager/docs/datatables/hitachi/recipe-structure.md": "prototypes/hht_file_manager/docs/datatables/hitachi/recipe-structure.md:1798352744.8384724:18172",
-    "skewnono_v3_nuxt/docs/board/2026-12-27-first-posts.md": "skewnono_v3_nuxt/docs/board/2026-12-27-first-posts.md:1798352975.8315597:3567"
+    "prototypes/hht_file_manager/docs/datatables/hitachi/recipe-structure.md": "prototypes/hht_file_manager/docs/datatables/hitachi/recipe-structure.md:1798442715.554006:19018",
+    "skewnono_v3_nuxt/docs/board/2026-12-27-first-posts.md": "skewnono_v3_nuxt/docs/board/2026-12-27-first-posts.md:1798352975.8315597:3567",
+    "prototypes/hht_file_manager/docs/param-cleanup/tickets/06-backup-and-undo.md": "prototypes/hht_file_manager/docs/param-cleanup/tickets/06-backup-and-undo.md:1798442715.555182:1481",
+    "prototypes/hht_file_manager/docs/spec/tickets/06-preflight-confirm.md": "prototypes/hht_file_manager/docs/spec/tickets/06-preflight-confirm.md:1798442715.554923:2855",
+    "prototypes/hht_file_manager/docs/spec/tickets/15-overwrite-backup.md": "prototypes/hht_file_manager/docs/spec/tickets/15-overwrite-backup.md:1798442715.5547817:2414",
+    "prototypes/hht_file_manager/docs/spec/tickets/00-index.md": "prototypes/hht_file_manager/docs/spec/tickets/00-index.md:1798442715.5546367:3844",
+    "prototypes/hht_file_manager/docs/modern-ui/09-screen-data.md": "prototypes/hht_file_manager/docs/modern-ui/09-screen-data.md:1798442715.554567:29361",
+    "prototypes/hht_file_manager/docs/letters/to-office-261228-open-checks.md": "prototypes/hht_file_manager/docs/letters/to-office-261228-open-checks.md:1798442715.55303:17323"
   },
-  "last_run": "2026-12-28"
+  "last_run": "2026-12-29"
 }
