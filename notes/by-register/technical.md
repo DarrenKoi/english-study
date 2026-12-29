@@ -3056,3 +3056,17 @@
   - 예: Customer satisfaction, as measured by our yearly survey, has improved.
 - **is kept only if …** — ~일 때만 남긴다. `only` 를 빼면 다른 길로도 남을 수 있다. ≈ is retained provided that (격식). ↔ is discarded unless. [→ daily](../../daily/2026-12-29/new-expressions.md)
   - 예: A photo is kept only if it is sharp and everyone's eyes are open.
+- **hover or inspect to get the real destination** — 링크를 누르기 전에 실제 주소를 확인하라. 일상 문장에서는 `hover over it` 처럼 목적어를 살린다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Before you click a link in an email, hover over it to get the real destination.
+- **approves each application explicitly** — 하나씩 분명히 승인한다. `each` 뒤는 단수, 반대는 `blanket approval`. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The finance team approves each expense explicitly, so nothing is paid by default.
+- **is not needed to accomplish a task** — 일을 마치는 데 필요 없다. 말로는 `you can get by without it`. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Leave the heavy tools at home if they are not needed to accomplish the task.
+- **for broad, simple retrieval** — 넓고 단순한 조회용. `for targeted queries` 와 짝지어 쓰임을 가른다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Use the catalog for broad, simple retrieval and ask a librarian for anything specific.
+- **isolated from the project** — 본 작업과 분리된. 전치사는 `from`. ≈ kept separate from, sandboxed. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The test kitchen is isolated from the restaurant, so a failed recipe never reaches a customer.
+- **once you actually know what the change has to touch** — 어디까지 건드려야 하는지 제대로 알고 나면. `once` 는 일단 ~하고 나면. ≈ once the scope is clear (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The repair is quick once you actually know what it has to touch.
+- **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Two time zones are listed, so look up the one you are flying to.

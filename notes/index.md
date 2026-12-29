@@ -374,6 +374,7 @@
 - [append-only](daily/2026-09-22/new-expressions.md) — 2026-09-22
 - [Applies nothing. One-shot.](daily/2026-09-07/new-expressions.md) — 2026-09-07
 - [Apply all four, or only some?](daily/2026-09-20/new-expressions.md) — 2026-09-20
+- [approves each application explicitly](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [are intentionally outside the bundle](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [are merged back with equal weight](daily/2026-12-29/new-expressions.md) — 2026-12-29
 - [are my picks](daily/2026-10-05/new-expressions.md) — 2026-10-05
@@ -952,6 +953,7 @@
 - [escalate to (a second opinion / a human)](daily/2026-06-28/new-expressions.md) — 2026-06-28
 - [escape hatch](daily/2026-06-21/new-expressions.md) — 2026-06-21
 - [even granting (that) X](daily/2026-08-16/new-expressions.md) — 2026-08-16
+- [even if the request names no kind](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [even if they didn't name it explicitly](daily/2026-12-13/new-expressions.md) — 2026-12-13
 - [even stacked on an 800 MB pandas task](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [even when the request is phrased as a question](daily/2026-12-10/new-expressions.md) — 2026-12-10
@@ -1067,6 +1069,7 @@
 - [follow from (the applications)](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [follow those that fit](daily/2026-12-28/new-expressions.md) — 2026-12-28
 - [follows on from](daily/2026-10-04/new-expressions.md) — 2026-10-04
+- [for broad, simple retrieval](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [for context](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [for free](daily/2026-06-28/new-expressions.md) — 2026-06-28
 - [for no gain](daily/2026-08-05/new-expressions.md) — 2026-08-05
@@ -1234,6 +1237,7 @@
 - [horizontal slicing](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [hostname-agnostic](daily/2026-07-25/new-expressions.md) — 2026-07-25
 - [hot path](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [hover or inspect to get the real destination](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [How far do you want me to go?](daily/2026-07-22/new-expressions.md) — 2026-07-22
 - [how long did the measurement take](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [how much of it survives when you strip out (X)](daily/2026-10-29/new-expressions.md) — 2026-10-29
@@ -1318,6 +1322,7 @@
 - [If this session has none, say so](daily/2026-12-27/new-expressions.md) — 2026-12-27
 - [if X changes materially](daily/2026-09-06/new-expressions.md) — 2026-09-06
 - [If you catch yourself (doing X), stop](daily/2026-09-20/new-expressions.md) — 2026-09-20
+- [if you discover you need another …](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [If you expected changes here, they are not in this working tree](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [If you find yourself wanting one, stop and report.](daily/2026-10-29/new-expressions.md) — 2026-10-29
 - [if you happen to be interviewing at](daily/2026-12-05/new-expressions.md) — 2026-12-05
@@ -1409,6 +1414,7 @@
 - [is misleadingly named](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [is not a true EUV exposure](daily/2026-12-24/new-expressions.md) — 2026-12-24
 - [is not directly comparable](daily/2026-10-15/new-expressions.md) — 2026-10-15
+- [is not needed to accomplish a task](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [is not part of the PNG export, since it sits above the canvas](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [is not tied to (CPU count)](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [is not untidy, it is an app that does not start](daily/2026-10-18/new-expressions.md) — 2026-10-18
@@ -1425,6 +1431,7 @@
 - [is well-chosen](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [is where the real cost of this page is](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [isolate exactly one variable](daily/2026-08-15/new-expressions.md) — 2026-08-15
+- [isolated from the project](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [Issues live in GitHub Issues](daily/2026-11-19/new-expressions.md) — 2026-11-19
 - [It adds nothing to a question with one right answer](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [It auto-clears once the condition is met](daily/2026-11-27/new-expressions.md) — 2026-11-27
@@ -1622,6 +1629,7 @@
 - [Look before you write](daily/2026-10-18/new-expressions.md) — 2026-10-18
 - [look fine all day and take the instance down at night](daily/2026-09-19/new-expressions.md) — 2026-09-19
 - [look it up there … rather than asking them to repeat it](daily/2026-11-24/new-expressions.md) — 2026-11-24
+- [Look up the one you port to.](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [looks off](daily/2026-11-05/new-expressions.md) — 2026-11-05
 - [lopsided](daily/2026-08-12/new-expressions.md) — 2026-08-12
 - [lose sight of what it's doing](daily/2026-10-01/new-expressions.md) — 2026-10-01
@@ -1915,6 +1923,7 @@
 - [on top of (X)](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [on your behalf](daily/2026-08-17/new-expressions.md) — 2026-08-17
 - [on your own terms](daily/2026-07-19/new-expressions.md) — 2026-07-19
+- [once you actually know what the change has to touch](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [once you reach that floor, cut words](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [One assumption to flag:](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [One breakpoint beats ten logs.](daily/2026-10-17/new-expressions.md) — 2026-10-17
@@ -2157,6 +2166,7 @@
 - [rather than assuming](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [rather than falling through to computer use](daily/2026-11-19/new-expressions.md) — 2026-11-19
 - [rather than lose them](daily/2026-10-12/new-expressions.md) — 2026-10-12
+- [rather than only read it](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [rationalising a widening](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [re-derived every session](daily/2026-09-03/new-expressions.md) — 2026-09-03
 - [re-export hub](daily/2026-10-30/new-expressions.md) — 2026-10-30
@@ -2486,6 +2496,7 @@
 - [so you haven't noticed](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [sold and used for](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [solve different problems](daily/2026-09-25/new-expressions.md) — 2026-09-25
+- [some of it by others](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [something it says has not happened yet may already have happened](daily/2026-11-10/new-expressions.md) — 2026-11-10
 - [something users truly must not miss](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [(something) takes care of itself](daily/2026-07-22/new-expressions.md) — 2026-07-22
@@ -2922,6 +2933,7 @@
 - [the rewrite this ADR deliberately defers](daily/2026-10-19/new-expressions.md) — 2026-10-19
 - [the right move is deletion, not inversion](daily/2026-08-07/new-expressions.md) — 2026-08-07
 - [the risk prices into X](daily/2026-08-17/new-expressions.md) — 2026-08-17
+- [the rule is only against …](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [the rule's substance holds](daily/2026-08-26/new-expressions.md) — 2026-08-26
 - [the safest reading](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [The safety story moved rather than vanished.](daily/2026-09-23/new-expressions.md) — 2026-09-23
@@ -2958,6 +2970,7 @@
 - [The suite has not rotted — that is where the seconds go.](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [the suite stays green](daily/2026-10-27/new-expressions.md) — 2026-10-27
 - [The summary's claim that the page lacks the full text is wrong](daily/2026-12-24/new-expressions.md) — 2026-12-24
+- [the suspicion check still applies](daily/2026-12-30/new-expressions.md) — 2026-12-30
 - [the system's own case law](daily/2026-06-18/new-expressions.md) — 2026-06-18
 - [the tail is just hook noise](daily/2026-09-13/new-expressions.md) — 2026-09-13
 - [the team feels overallocated and you need the numbers](daily/2026-11-23/new-expressions.md) — 2026-11-23

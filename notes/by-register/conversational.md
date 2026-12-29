@@ -1754,3 +1754,13 @@
   - 예: The new assistant handles routine questions well, but it struggles with complaints.
 - **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
   - 예: Sales look lower than in the March report, but that is a different region.
+- **the suspicion check still applies** — 허용한 뒤에도 남는 규칙을 짚는다. 규칙이 주어면 `apply` 는 목적어 없이 쓴다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: You can work from home on Friday, but the usual deadline still applies.
+- **if you discover you need another …** — 도중에 필요를 알게 되면. `if you need` 보다 뒤늦게 안 상황을 가리킨다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Call me if you discover you need another key for the back door.
+- **once you actually know what the change has to touch** — 어디까지 건드려야 하는지 제대로 알고 나면. `once` 는 일단 ~하고 나면. ≈ once the scope is clear (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The repair is quick once you actually know what it has to touch.
+- **the rule is only against …** — 규칙이 막는 건 ~뿐이다. `against` 만으로 금지를 나타낸다. ≈ only prohibits (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: You can bring snacks; the rule is only against hot food.
+- **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Two time zones are listed, so look up the one you are flying to.

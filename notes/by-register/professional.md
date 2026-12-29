@@ -3664,3 +3664,19 @@
   - 예: A photo is kept only if it is sharp and everyone's eyes are open.
 - **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
   - 예: Sales look lower than in the March report, but that is a different region.
+- **the suspicion check still applies** — 허용한 뒤에도 남는 규칙을 짚는다. 규칙이 주어면 `apply` 는 목적어 없이 쓴다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: You can work from home on Friday, but the usual deadline still applies.
+- **even if the request names no kind** — 종류를 지정하지 않았더라도. `name` 은 콕 집어 말하다, `no + 명사` 로 부정을 짧게 쓴다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Please reply to every inquiry, even if the message names no product.
+- **some of it by others** — 그중 일부는 다른 사람이 만든 것. 동사가 없어 쉼표만으로 붙고, 셀 수 없는 명사는 `it` 으로 받는다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The museum shows early furniture, some of it by unknown makers.
+- **approves each application explicitly** — 하나씩 분명히 승인한다. `each` 뒤는 단수, 반대는 `blanket approval`. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: The finance team approves each expense explicitly, so nothing is paid by default.
+- **if you discover you need another …** — 도중에 필요를 알게 되면. `if you need` 보다 뒤늦게 안 상황을 가리킨다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Call me if you discover you need another key for the back door.
+- **is not needed to accomplish a task** — 일을 마치는 데 필요 없다. 말로는 `you can get by without it`. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: Leave the heavy tools at home if they are not needed to accomplish the task.
+- **the rule is only against …** — 규칙이 막는 건 ~뿐이다. `against` 만으로 금지를 나타낸다. ≈ only prohibits (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: You can bring snacks; the rule is only against hot food.
+- **rather than only read it** — 읽기만 하는 게 아니라. `rather than` 은 앞 동사와 꼴을 맞추고 `instead of` 는 -ing 를 받는다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+  - 예: We want visitors to play the instrument rather than only look at it.
