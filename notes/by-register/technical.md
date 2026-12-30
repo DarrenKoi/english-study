@@ -3070,3 +3070,17 @@
   - 예: The repair is quick once you actually know what it has to touch.
 - **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30/new-expressions.md)
   - 예: Two time zones are listed, so look up the one you are flying to.
+- **the two sessions have since diverged** — 두 세션은 그 뒤로 갈라졌다. `since` 는 혼자 쓰인 부사로 `have` 와 과거분사 사이에 온다. ≈ have drifted apart ↔ have converged. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The two teams started from the same template, but their documents have since diverged.
+- **it may have been renamed since** — 그 뒤로 이름이 바뀌었을지도 모른다. `may have + 과거분사` 로 지난 일을 추측한다. ≈ the name might have changed (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Look for a folder called "Budget 2025", though it may have been renamed since.
+- **began as a fork (copy) of another session** — 다른 세션의 복사본으로 시작했다. `begin as` 는 처음 정체, `begin with` 는 첫 순서. ≈ started out as (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The tool began as a weekend experiment and is now used by three departments.
+- **the conversation up to … is shared history** — ~까지의 대화는 둘이 공유하는 이력이다. `up to + 시점` 이 명사 뒤에서 범위를 자른다. ≈ what we both already know (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Everything up to the March meeting is shared history, so I'll start from April.
+- **short stable handles** — 짧고 변하지 않는 식별용 이름. `handle` 은 대상을 붙잡아 다루게 하는 이름이나 번호. ≈ identifiers. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Give each sample a short stable handle so that people can refer to it in chat.
+- **may not yet contain** — 아직 들어 있지 않을 수도 있다. `not yet` 을 동사 앞에 두면 격식체, 말로는 `yet` 이 끝으로 간다. ↔ already contains. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The shared folder may not yet contain the final figures.
+- **anything on a live website goes through browser tools** — 실제 웹사이트에서 하는 일은 모두 브라우저 도구를 거친다. `go through` 로 수동태 없이 절차를 말한다. ≈ is handled by ↔ bypasses. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Anything over one million won goes through the finance team.

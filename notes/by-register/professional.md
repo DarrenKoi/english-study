@@ -3680,3 +3680,25 @@
   - 예: You can bring snacks; the rule is only against hot food.
 - **rather than only read it** — 읽기만 하는 게 아니라. `rather than` 은 앞 동사와 꼴을 맞추고 `instead of` 는 -ing 를 받는다. [→ daily](../../daily/2026-12-30/new-expressions.md)
   - 예: We want visitors to play the instrument rather than only look at it.
+- **the two sessions have since diverged** — 두 세션은 그 뒤로 갈라졌다. `since` 는 혼자 쓰인 부사로 `have` 와 과거분사 사이에 온다. ≈ have drifted apart ↔ have converged. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The two teams started from the same template, but their documents have since diverged.
+- **neither sees the other's new activity** — 어느 쪽도 상대의 새 활동을 못 본다. `neither` 가 이미 부정이라 동사는 긍정형 단수. ≈ they can't see each other's activity (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Both offices keep their own calendar, and neither sees the other's holidays.
+- **ask what it has done since** — 그 뒤로 무엇을 했는지 묻다. 문장 끝 `since` 는 `since then` 의 줄임이고 어순은 간접의문문. ≈ ask for an update. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: I last spoke to the vendor in October, so let me ask what they have done since.
+- **hand results back** — 끝낸 결과를 맡긴 쪽에 넘기다. 대명사는 가운데에 둔다(`hand it back`). ≈ return the results (문어). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Finish the survey by Thursday and hand the results back to the planning team.
+- **avoid duplicating its work** — 그쪽이 한 일을 중복해서 하지 않다. `avoid` 뒤는 동명사. ≈ avoid doing the same work twice (회화) ↔ build on its work. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Let's check with the Icheon team first to avoid duplicating their work.
+- **it may have been renamed since** — 그 뒤로 이름이 바뀌었을지도 모른다. `may have + 과거분사` 로 지난 일을 추측한다. ≈ the name might have changed (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Look for a folder called "Budget 2025", though it may have been renamed since.
+- **began as a fork (copy) of another session** — 다른 세션의 복사본으로 시작했다. `begin as` 는 처음 정체, `begin with` 는 첫 순서. ≈ started out as (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The tool began as a weekend experiment and is now used by three departments.
+- **the conversation up to … is shared history** — ~까지의 대화는 둘이 공유하는 이력이다. `up to + 시점` 이 명사 뒤에서 범위를 자른다. ≈ what we both already know (회화). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Everything up to the March meeting is shared history, so I'll start from April.
+- **find it in the listing under that name** — 목록에서 그 이름으로 찾다. 등록된 이름은 `under` 로 말한다. ≈ listed as. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The booking is under my manager's name, so please look for it in the guest list under that name.
+- **may not yet contain** — 아직 들어 있지 않을 수도 있다. `not yet` 을 동사 앞에 두면 격식체, 말로는 `yet` 이 끝으로 간다. ↔ already contains. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: The shared folder may not yet contain the final figures.
+- **anything on a live website goes through browser tools** — 실제 웹사이트에서 하는 일은 모두 브라우저 도구를 거친다. `go through` 로 수동태 없이 절차를 말한다. ≈ is handled by ↔ bypasses. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Anything over one million won goes through the finance team.

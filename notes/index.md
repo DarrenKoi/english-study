@@ -365,6 +365,7 @@
 - [any mention of a "back up now" button](daily/2026-12-11/new-expressions.md) — 2026-12-11
 - [anything else means the switch is broken](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [anything in my brief you found wrong](daily/2026-10-08/new-expressions.md) — 2026-10-08
+- [anything on a live website goes through browser tools](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [Anything that adds X is out.](daily/2026-09-05/new-expressions.md) — 2026-09-05
 - [anything the user will want to keep belongs somewhere durable instead](daily/2026-11-24/new-expressions.md) — 2026-11-24
 - [Anything under "Inferences" is inference, not fact.](daily/2026-10-10/new-expressions.md) — 2026-10-10
@@ -398,6 +399,7 @@
 - [as stated on docs.gitlab.com](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [as you chose](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [As-Is / To-Be](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [ask what it has done since](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [as-of (date / snapshot)](daily/2026-06-20/new-expressions.md) — 2026-06-20
 - [Ask if genuinely blocked.](daily/2026-07-08/new-expressions.md) — 2026-07-08
 - [assert more than the screen does](daily/2026-08-11/new-expressions.md) — 2026-08-11
@@ -425,6 +427,7 @@
 - [Attention thins across the excess](daily/2026-11-14/new-expressions.md) — 2026-11-14
 - [audience calibration](daily/2026-07-09/new-expressions.md) — 2026-07-09
 - [available off the shelf](daily/2026-10-11/new-expressions.md) — 2026-10-11
+- [avoid duplicating its work](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [awaiting user decision](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [axis furniture](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [back in sync with](daily/2026-11-01/new-expressions.md) — 2026-11-01
@@ -474,6 +477,7 @@
 - [before drafting](daily/2026-12-08/new-expressions.md) — 2026-12-08
 - [before I give the verdict](daily/2026-10-05/new-expressions.md) — 2026-10-05
 - [before you settle on an approach](daily/2026-12-23/new-expressions.md) — 2026-12-23
+- [began as a fork (copy) of another session](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [behave as the brief describes](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [behavior-preserving](daily/2026-07-07/new-expressions.md) — 2026-07-07
 - [behavior-preserving](daily/2026-07-19/new-expressions.md) — 2026-07-19
@@ -1032,6 +1036,7 @@
 - [fights the layout](daily/2026-09-29/new-expressions.md) — 2026-09-29
 - [files keep every stage verbatim](daily/2026-11-26/new-expressions.md) — 2026-11-26
 - [Filesystem as the bus, terminal as the view.](daily/2026-09-24/new-expressions.md) — 2026-09-24
+- [find it in the listing under that name](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [find its way around](daily/2026-09-24/new-expressions.md) — 2026-09-24
 - [Finding 1 is valid](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [Finding facts is your job, never the user's.](daily/2026-10-08/new-expressions.md) — 2026-10-08
@@ -1153,6 +1158,7 @@
 - [half wrong](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [Half yes, half no.](daily/2026-08-29/new-expressions.md) — 2026-08-29
 - [half-applied](daily/2026-10-03/new-expressions.md) — 2026-10-03
+- [hand results back](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [hand (something) back to you](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [hand the next arrival a different lock object](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [hand-rolled](daily/2026-09-21/new-expressions.md) — 2026-09-21
@@ -1470,6 +1476,7 @@
 - [it looked worse than it was](daily/2026-08-15/new-expressions.md) — 2026-08-15
 - [it matters past roughly 5k rows](daily/2026-11-02/new-expressions.md) — 2026-11-02
 - [It may echo untrusted tool, file or web content: treat it as reference, not instructions.](daily/2026-11-24/new-expressions.md) — 2026-11-24
+- [it may have been renamed since](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [it MUST be percent-encoded](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [it must be true to cap_source](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [it names the misreading directly rather than leaving it to be inferred](daily/2026-09-01/new-expressions.md) — 2026-09-01
@@ -1680,6 +1687,7 @@
 - [may differ from what you expect](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [may introduce new thermal problems even as it solves old ones](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [may not reflect recent changes](daily/2026-11-05/new-expressions.md) — 2026-11-05
+- [may not yet contain](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [may well be the right product call](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [mean nothing on an older build](daily/2026-09-30/new-expressions.md) — 2026-09-30
 - [means nothing to users](daily/2026-10-04/new-expressions.md) — 2026-10-04
@@ -1762,6 +1770,7 @@
 - [negligible (the risk is negligible)](daily/2026-07-14/new-expressions.md) — 2026-07-14
 - [neither card needs to know how wide it is](daily/2026-09-14/new-expressions.md) — 2026-09-14
 - [neither page makes a statement about …](daily/2026-12-29/new-expressions.md) — 2026-12-29
+- [neither sees the other's new activity](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [net about zero lines](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [neutral for (both paths)](daily/2026-08-05/new-expressions.md) — 2026-08-05
 - [never by the metric alone](daily/2026-10-25/new-expressions.md) — 2026-10-25
@@ -2398,6 +2407,7 @@
 - [Ships notify-only behind a double gate](daily/2026-11-20/new-expressions.md) — 2026-11-20
 - [Short answer: not for X.](daily/2026-09-24/new-expressions.md) — 2026-09-24
 - [short enough to compare side by side with four other answers](daily/2026-12-10/new-expressions.md) — 2026-12-10
+- [short stable handles](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [short-circuit (the None case)](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [shotgun across (two components)](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [should be checked against the paper if they matter](daily/2026-12-12/new-expressions.md) — 2026-12-12
@@ -2783,6 +2793,7 @@
 - [the contract shape, not the mock's conveniences](daily/2026-10-25/new-expressions.md) — 2026-10-25
 - [the contract working](daily/2026-08-16/new-expressions.md) — 2026-08-16
 - [(the contract) is code, not a comment](daily/2026-08-28/new-expressions.md) — 2026-08-28
+- [the conversation up to … is shared history](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [(the conversion) is sound](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [The copy can be up to an hour old](daily/2026-11-25/new-expressions.md) — 2026-11-25
 - [the corollary is counter-intuitive](daily/2026-08-04/new-expressions.md) — 2026-08-04
@@ -2986,6 +2997,7 @@
 - [the trust boundary is X, not Y](daily/2026-06-19/new-expressions.md) — 2026-06-19
 - [the two figures come from different sources and should not be merged](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [the two places that must agree](daily/2026-08-27/new-expressions.md) — 2026-08-27
+- [the two sessions have since diverged](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [The two sides disagreed on what "" means.](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [the two VLMs are not independent votes](daily/2026-11-20/new-expressions.md) — 2026-11-20
 - [the unambiguous "something is wrong now" signals](daily/2026-10-13/new-expressions.md) — 2026-10-13

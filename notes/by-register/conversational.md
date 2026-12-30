@@ -1764,3 +1764,7 @@
   - 예: You can bring snacks; the rule is only against hot food.
 - **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30/new-expressions.md)
   - 예: Two time zones are listed, so look up the one you are flying to.
+- **ask what it has done since** — 그 뒤로 무엇을 했는지 묻다. 문장 끝 `since` 는 `since then` 의 줄임이고 어순은 간접의문문. ≈ ask for an update. [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: I last spoke to the vendor in October, so let me ask what they have done since.
+- **hand results back** — 끝낸 결과를 맡긴 쪽에 넘기다. 대명사는 가운데에 둔다(`hand it back`). ≈ return the results (문어). [→ daily](../../daily/2026-12-31/new-expressions.md)
+  - 예: Finish the survey by Thursday and hand the results back to the planning team.
