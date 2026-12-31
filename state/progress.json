@@ -1254,7 +1254,9 @@
     "-Users-daeyoung-Codes-pm-notes/c3e7edae-7f61-490f-bb55-2c93ee5a8e08/subagents/agent-a4ab691b665459591.jsonl": 59,
     "-Users-daeyoung-Codes-pm-notes/d65e7a0c-be71-42bc-afeb-3accb72dec74/subagents/agent-aa33d2f11c2f66dd9.jsonl": 73,
     "-Users-daeyoung-Codes-skewnono-v3-nuxt/32aa2790-9cc0-4ea9-8a07-1b407f7b69c5.jsonl": 447,
-    "-Users-daeyoung-Codes-pm-notes/d65e7a0c-be71-42bc-afeb-3accb72dec74/subagents/agent-aa3729f05b9db7119.jsonl": 49
+    "-Users-daeyoung-Codes-pm-notes/d65e7a0c-be71-42bc-afeb-3accb72dec74/subagents/agent-aa3729f05b9db7119.jsonl": 49,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/79bc1942-bd7d-48d9-9f87-0f579d4d5d9e.jsonl": 537,
+    "-Users-daeyoung-Codes-skewnono-v3-nuxt/10626b3a-23f5-4419-a4eb-64d782f36d6f.jsonl": 26
   },
   "docs_seen": {
     "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md": "auto_recipe_creator/docs/journals/260618/260618_102452_vlm-align-point-kimi-migration-debugging.md:1781745958.4095376:7758",
@@ -1765,9 +1767,9 @@
     "equipment-data-map/docs/reviews/2026-09-10-office-guide.md": "equipment-data-map/docs/reviews/2026-09-10-office-guide.md:1789003819.4009278:6312",
     "skewnono_v3_nuxt/docs/contributing/linked/README.md": "skewnono_v3_nuxt/docs/contributing/linked/README.md:1797226169.019885:2191",
     "skewnono_v3_nuxt/docs/contributing/linked/AGENTS.md": "skewnono_v3_nuxt/docs/contributing/linked/AGENTS.md:1797226161.2442098:2555",
-    "skewnono_v3_nuxt/docs/contributing/in-repo/README.md": "skewnono_v3_nuxt/docs/contributing/in-repo/README.md:1797228835.7694058:9625",
+    "skewnono_v3_nuxt/docs/contributing/in-repo/README.md": "skewnono_v3_nuxt/docs/contributing/in-repo/README.md:1798667828.0784655:9670",
     "skewnono_v3_nuxt/docs/contributing/in-repo/AGENTS.md": "skewnono_v3_nuxt/docs/contributing/in-repo/AGENTS.md:1797228835.7690628:4132",
-    "skewnono_v3_nuxt/docs/contributing/README.md": "skewnono_v3_nuxt/docs/contributing/README.md:1797227451.7611425:3786",
+    "skewnono_v3_nuxt/docs/contributing/README.md": "skewnono_v3_nuxt/docs/contributing/README.md:1798667828.0766263:4076",
     "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-07-multi-fab-phase-b-design.md": "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-07-multi-fab-phase-b-design.md:1789082962.1744823:12309",
     "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-07-activity-admin-logs-upgrade-design.md": "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-07-activity-admin-logs-upgrade-design.md:1789082962.1731935:15780",
     "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-01-para-trend-chart-design.md": "skewnono_v3_nuxt/docs/superpowers/specs/2026-08-01-para-trend-chart-design.md:1789082962.1703124:8456",
@@ -1975,12 +1977,12 @@
     "skewnono_v3_nuxt/docs/datatables/veritysem/meas_hist.txt": "skewnono_v3_nuxt/docs/datatables/veritysem/meas_hist.txt:1798581015.4356215:7311",
     "skewnono_v3_nuxt/docs/office-migration/reply-skewvoir-set-lookup-261210.md": "skewnono_v3_nuxt/docs/office-migration/reply-skewvoir-set-lookup-261210.md:1796872660.6918244:3959",
     "skewnono_v3_nuxt/docs/office-migration/to-office-skewvoir-set-lookup-261210.md": "skewnono_v3_nuxt/docs/office-migration/to-office-skewvoir-set-lookup-261210.md:1796871061.4750042:7691",
-    "skewnono_v3_nuxt/docs/contributing/file-structure.md": "skewnono_v3_nuxt/docs/contributing/file-structure.md:1797228835.768742:4036",
-    "skewnono_v3_nuxt/docs/contributing/office-workflow.md": "skewnono_v3_nuxt/docs/contributing/office-workflow.md:1797226161.7003143:4802",
-    "skewnono_v3_nuxt/docs/contributing/architecture.md": "skewnono_v3_nuxt/docs/contributing/architecture.md:1797226161.7673867:3518",
+    "skewnono_v3_nuxt/docs/contributing/file-structure.md": "skewnono_v3_nuxt/docs/contributing/file-structure.md:1798667828.0781054:4257",
+    "skewnono_v3_nuxt/docs/contributing/office-workflow.md": "skewnono_v3_nuxt/docs/contributing/office-workflow.md:1798667828.0814266:4789",
+    "skewnono_v3_nuxt/docs/contributing/architecture.md": "skewnono_v3_nuxt/docs/contributing/architecture.md:1798667828.077268:3555",
     "skewnono_v3_nuxt/docs/office-migration/to-office-workspace-contrib-261214.md": "skewnono_v3_nuxt/docs/office-migration/to-office-workspace-contrib-261214.md:1797228835.779264:11424",
     "skewnono_v3_nuxt/docs/office-migration/reply-workspace-contrib-261214.md": "skewnono_v3_nuxt/docs/office-migration/reply-workspace-contrib-261214.md:1797228835.7789705:7030",
-    "skewnono_v3_nuxt/docs/contributing/starter/README.md": "skewnono_v3_nuxt/docs/contributing/starter/README.md:1797228835.7696629:9294",
+    "skewnono_v3_nuxt/docs/contributing/starter/README.md": "skewnono_v3_nuxt/docs/contributing/starter/README.md:1798667828.082235:9421",
     "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md": "skewnono_v3_nuxt/docs/contributing/starter/backend/contrib/my_tool/MIGRATION.md:1797227451.7633142:764",
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/msr_image_ftp.txt": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/msr_image_ftp.txt:1797577614.362339:9912",
     "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/recipe_idp.txt": "prototypes/file_manager_ftp_servers/bulk_recipe_copy/docs/datatables/hitachi/recipe_idp.txt:1797577614.3620827:66192",
@@ -2120,7 +2122,10 @@
     "prototypes/hht_file_manager/docs/spec/spec.md": "prototypes/hht_file_manager/docs/spec/spec.md:1798342240.7953036:36099",
     "prototypes/hht_file_manager/docs/letters/to-office-261221-design-check.md": "prototypes/hht_file_manager/docs/letters/to-office-261221-design-check.md:1798342217.7592506:19669",
     "prototypes/hht_file_manager/docs/spec/tickets/16-version-check.md": "prototypes/hht_file_manager/docs/spec/tickets/16-version-check.md:1798342217.7586055:1680",
-    "prototypes/hht_file_manager/docs/modern-ui/05-modern-ui.md": "prototypes/hht_file_manager/docs/modern-ui/05-modern-ui.md:1798342217.7566047:12926"
+    "prototypes/hht_file_manager/docs/modern-ui/05-modern-ui.md": "prototypes/hht_file_manager/docs/modern-ui/05-modern-ui.md:1798342217.7566047:12926",
+    "skewnono_v3_nuxt/docs/contributing/template-structure.md": "skewnono_v3_nuxt/docs/contributing/template-structure.md:1798667828.0828884:12009",
+    "prototypes/hht_file_manager/docs/architecture/old-repo-carryover.md": "prototypes/hht_file_manager/docs/architecture/old-repo-carryover.md:1798342217.7561736:7403",
+    "prototypes/hht_file_manager/docs/architecture/01-technical-design.md": "prototypes/hht_file_manager/docs/architecture/01-technical-design.md:1798342217.7548864:24451"
   },
-  "last_run": "2026-12-31"
+  "last_run": "2027-01-01"
 }

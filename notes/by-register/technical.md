@@ -3084,3 +3084,19 @@
   - 예: The shared folder may not yet contain the final figures.
 - **anything on a live website goes through browser tools** — 실제 웹사이트에서 하는 일은 모두 브라우저 도구를 거친다. `go through` 로 수동태 없이 절차를 말한다. ≈ is handled by ↔ bypasses. [→ daily](../../daily/2026-12-31/new-expressions.md)
   - 예: Anything over one million won goes through the finance team.
+- **make slow commands finish sooner** — 더 일찍 끝나게 하다. `sooner` 는 시점, `faster` 는 속도. ≈ speed up ↔ drag on. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: If two of us split the checks, the review will finish sooner.
+- **unless you need a longer run to get a reliable answer** — 더 길게 돌려야 믿을 만한 답이 나오는 경우가 아니라면. `unless` 뒤는 긍정문. ≈ except when. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Two weeks of data is enough unless you need a longer run to see the trend.
+- **everything we delete on a schedule** — 일정에 맞춰 반복해서 지우는 모든 것. `on schedule`(예정대로)과 구분. ≈ at regular intervals ↔ on demand. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Everything we back up on a schedule is listed on this page.
+- **update it in the same change whenever a new key starts accumulating** — 새로 쌓이기 시작하면 같은 변경 안에서 함께 고치기. `accumulate` 는 자동사. ≈ in one go (구어) ↔ in a follow-up. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Update the price list in the same change whenever a new product is added.
+- **its source need not still exist** — 지금도 남아 있을 필요는 없다. 조동사 `need` 라 `s` 도 `to` 도 없다. ≈ doesn't have to (회화) ↔ must. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: The original receipt need not still exist, as long as you have a copy.
+- **the named .vue file is innocent** — 지목된 것은 죄가 없다. 오류 원인을 용의자에 빗댄 말. ≈ is not to blame ↔ is the culprit. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: I checked the printer settings, and the printer is innocent; the file itself is broken.
+- **is a false signal** — 믿으면 안 되는 단서다. ≈ is misleading, a red herring (관용구) ↔ a reliable indicator. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: A full parking lot is a false signal, because most of those cars belong to the office next door.
+- **only as real friction appears** — 실제로 불편이 생길 때에만 그때그때. `as` 는 "~함에 따라". ≈ as the need arises ↔ up front. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Let's add new approval steps only as real problems appear.

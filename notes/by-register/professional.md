@@ -3702,3 +3702,31 @@
   - 예: The shared folder may not yet contain the final figures.
 - **anything on a live website goes through browser tools** — 실제 웹사이트에서 하는 일은 모두 브라우저 도구를 거친다. `go through` 로 수동태 없이 절차를 말한다. ≈ is handled by ↔ bypasses. [→ daily](../../daily/2026-12-31/new-expressions.md)
   - 예: Anything over one million won goes through the finance team.
+- **just as often, including the slow ones** — 전과 똑같이 자주. `as before` 가 생략된 비교. ≈ as frequently as before (격식) ↔ less often. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: We moved the weekly meeting online, but we still meet just as often.
+- **make slow commands finish sooner** — 더 일찍 끝나게 하다. `sooner` 는 시점, `faster` 는 속도. ≈ speed up ↔ drag on. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: If two of us split the checks, the review will finish sooner.
+- **Don't save time in a way that could overload the computer** — ~할 만한 식으로 시간을 아끼지 말 것. `in a way that` 이 방식을 한정. ≈ at the expense of ↔ without compromising. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Please don't shorten the survey in a way that could change the meaning of the questions.
+- **unless you need a longer run to get a reliable answer** — 더 길게 돌려야 믿을 만한 답이 나오는 경우가 아니라면. `unless` 뒤는 긍정문. ≈ except when. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Two weeks of data is enough unless you need a longer run to see the trend.
+- **ask first if it holds anything the user didn't mention** — 말하지 않은 것이 들어 있으면 먼저 묻기. 이 `if` 는 "~이면". ≈ check with me first ↔ go ahead without asking. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Feel free to clear out that cabinet, but ask first if it holds anything we didn't mention.
+- **everything we delete on a schedule** — 일정에 맞춰 반복해서 지우는 모든 것. `on schedule`(예정대로)과 구분. ≈ at regular intervals ↔ on demand. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Everything we back up on a schedule is listed on this page.
+- **update it in the same change whenever a new key starts accumulating** — 새로 쌓이기 시작하면 같은 변경 안에서 함께 고치기. `accumulate` 는 자동사. ≈ in one go (구어) ↔ in a follow-up. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Update the price list in the same change whenever a new product is added.
+- **when it bears on the task** — 할 일과 관련이 있을 때. 판단에 영향을 준다는 느낌. ≈ is relevant to, has to do with (회화) ↔ has nothing to do with. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Please forward any email that bears on the contract.
+- **its source need not still exist** — 지금도 남아 있을 필요는 없다. 조동사 `need` 라 `s` 도 `to` 도 없다. ≈ doesn't have to (회화) ↔ must. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: The original receipt need not still exist, as long as you have a copy.
+- **poses as anything else** — 다른 무언가인 척하다. 속이려는 뜻이 있다. ≈ pretend to be (회화), masquerade as (격식) ↔ be what it claims to be. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Be careful with messages that pose as delivery notices.
+- **the disguise counts against its note** — 불리하게 작용하다, 감점 요인이 되다. ≈ work against ↔ count in one's favor. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Arriving late to the interview will count against you.
+- **matter but come second** — 중요하지만 그다음이다. 관사 없이 `come second (to A)`. ≈ take a back seat ↔ come first. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: For this report, design matters but comes second to accuracy.
+- **is a false signal** — 믿으면 안 되는 단서다. ≈ is misleading, a red herring (관용구) ↔ a reliable indicator. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: A full parking lot is a false signal, because most of those cars belong to the office next door.
+- **only as real friction appears** — 실제로 불편이 생길 때에만 그때그때. `as` 는 "~함에 따라". ≈ as the need arises ↔ up front. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Let's add new approval steps only as real problems appear.

@@ -1768,3 +1768,15 @@
   - 예: I last spoke to the vendor in October, so let me ask what they have done since.
 - **hand results back** — 끝낸 결과를 맡긴 쪽에 넘기다. 대명사는 가운데에 둔다(`hand it back`). ≈ return the results (문어). [→ daily](../../daily/2026-12-31/new-expressions.md)
   - 예: Finish the survey by Thursday and hand the results back to the planning team.
+- **just as often, including the slow ones** — 전과 똑같이 자주. `as before` 가 생략된 비교. ≈ as frequently as before (격식) ↔ less often. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: We moved the weekly meeting online, but we still meet just as often.
+- **ask first if it holds anything the user didn't mention** — 말하지 않은 것이 들어 있으면 먼저 묻기. 이 `if` 는 "~이면". ≈ check with me first ↔ go ahead without asking. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Feel free to clear out that cabinet, but ask first if it holds anything we didn't mention.
+- **poses as anything else** — 다른 무언가인 척하다. 속이려는 뜻이 있다. ≈ pretend to be (회화), masquerade as (격식) ↔ be what it claims to be. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Be careful with messages that pose as delivery notices.
+- **the disguise counts against its note** — 불리하게 작용하다, 감점 요인이 되다. ≈ work against ↔ count in one's favor. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: Arriving late to the interview will count against you.
+- **matter but come second** — 중요하지만 그다음이다. 관사 없이 `come second (to A)`. ≈ take a back seat ↔ come first. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: For this report, design matters but comes second to accuracy.
+- **the named .vue file is innocent** — 지목된 것은 죄가 없다. 오류 원인을 용의자에 빗댄 말. ≈ is not to blame ↔ is the culprit. [→ daily](../../daily/2027-01-01/new-expressions.md)
+  - 예: I checked the printer settings, and the printer is innocent; the file itself is broken.

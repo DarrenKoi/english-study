@@ -399,6 +399,7 @@
 - [as stated on docs.gitlab.com](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [as you chose](daily/2026-12-07/new-expressions.md) — 2026-12-07
 - [As-Is / To-Be](daily/2026-06-17/new-expressions.md) — 2026-06-17
+- [ask first if it holds anything the user didn't mention](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [ask what it has done since](daily/2026-12-31/new-expressions.md) — 2026-12-31
 - [as-of (date / snapshot)](daily/2026-06-20/new-expressions.md) — 2026-06-20
 - [Ask if genuinely blocked.](daily/2026-07-08/new-expressions.md) — 2026-07-08
@@ -890,6 +891,7 @@
 - [Don't invent jobs.](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Don't lowball `max_tokens`](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [don't over-read (it)](daily/2026-07-11/new-expressions.md) — 2026-07-11
+- [Don't save time in a way that could overload the computer](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [Don't silently work around it.](daily/2026-11-18/new-expressions.md) — 2026-11-18
 - [Don't skimp on size contrast](daily/2026-11-15/new-expressions.md) — 2026-11-15
 - [don't skip because it 'looks like a one-liner'](daily/2026-12-09/new-expressions.md) — 2026-12-09
@@ -976,6 +978,7 @@
 - [everything here comes from the abstract](daily/2026-12-18/new-expressions.md) — 2026-12-18
 - [Everything orca-related is gone from …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [everything to the right stays aligned](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [everything we delete on a schedule](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [Evidence here is thinner](daily/2026-10-11/new-expressions.md) — 2026-10-11
 - [exactly as printed](daily/2026-12-12/new-expressions.md) — 2026-12-12
 - [(exactly the one file) the brief named](daily/2026-10-29/new-expressions.md) — 2026-10-29
@@ -1397,6 +1400,7 @@
 - [invisible to git tooling](daily/2026-09-08/new-expressions.md) — 2026-09-08
 - [invite analysis it cannot support](daily/2026-07-15/new-expressions.md) — 2026-07-15
 - [irrelevant to X anyway](daily/2026-09-24/new-expressions.md) — 2026-09-24
+- [is a false signal](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [is a filesystem check, not a config flag](daily/2026-12-15/new-expressions.md) — 2026-12-15
 - [is a fine answer](daily/2026-10-03/new-expressions.md) — 2026-10-03
 - [is a library, not an entry point](daily/2026-11-20/new-expressions.md) — 2026-11-20
@@ -1504,6 +1508,7 @@
 - [it's preservation, not invention](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [It's recorded here as context for later messages.](daily/2026-11-17/new-expressions.md) — 2026-11-17
 - [It's six lines to restore if you want it back.](daily/2026-09-07/new-expressions.md) — 2026-09-07
+- [its source need not still exist](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [it's spent](daily/2026-09-02/new-expressions.md) — 2026-09-02
 - [it's the only place X is observable](daily/2026-08-08/new-expressions.md) — 2026-08-08
 - [it's the shortest path](daily/2026-09-10/new-expressions.md) — 2026-09-10
@@ -1522,6 +1527,7 @@
 - [judge's call](daily/2026-08-11/new-expressions.md) — 2026-08-11
 - [judgement calls bundled by theme](daily/2026-09-12/new-expressions.md) — 2026-09-12
 - [jumping straight to a hypothesis](daily/2026-11-11/new-expressions.md) — 2026-11-11
+- [just as often, including the slow ones](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [just the request people noticed](daily/2026-08-24/new-expressions.md) — 2026-08-24
 - [just to hide a warning](daily/2026-09-15/new-expressions.md) — 2026-09-15
 - [just vibe with me](daily/2026-11-16/new-expressions.md) — 2026-11-16
@@ -1658,6 +1664,7 @@
 - [Make illegal states unrepresentable](daily/2026-10-09/new-expressions.md) — 2026-10-09
 - [make it sound like a step](daily/2026-09-23/new-expressions.md) — 2026-09-23
 - [make reasonable calls yourself](daily/2026-10-05/new-expressions.md) — 2026-10-05
+- [make slow commands finish sooner](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [make the call and record it](daily/2026-10-22/new-expressions.md) — 2026-10-22
 - [make the comparison apples-to-apples](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [make the typecheck go red](daily/2026-07-29/new-expressions.md) — 2026-07-29
@@ -1683,6 +1690,7 @@
 - [match the existing convention, and if there is none, put it somewhere sensible and say where](daily/2026-11-27/new-expressions.md) — 2026-11-27
 - [matches existing practice](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [matches the file's house style](daily/2026-06-30/new-expressions.md) — 2026-06-30
+- [matter but come second](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [may carry numbers that the text extraction did not capture](daily/2026-12-23/new-expressions.md) — 2026-12-23
 - [may differ from what you expect](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [may introduce new thermal problems even as it solves old ones](daily/2026-12-23/new-expressions.md) — 2026-12-23
@@ -1981,6 +1989,7 @@
 - [one-for-one](daily/2026-09-21/new-expressions.md) — 2026-09-21
 - [one-off fixes unlikely to recur](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [Only an empty string gets the dash.](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [only as real friction appears](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [only exists once the sibling branch merges](daily/2026-10-21/new-expressions.md) — 2026-10-21
 - [Only go lower when you have a hard reason](daily/2026-11-21/new-expressions.md) — 2026-11-21
 - [only hits if it happens to be (X)](daily/2026-10-26/new-expressions.md) — 2026-10-26
@@ -2100,6 +2109,7 @@
 - [poison (a stored value)](daily/2026-08-09/new-expressions.md) — 2026-08-09
 - [Ponytail governs what you build, not how you talk](daily/2026-11-13/new-expressions.md) — 2026-11-13
 - [pop in late](daily/2026-08-15/new-expressions.md) — 2026-08-15
+- [poses as anything else](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [positions X as Y](daily/2026-10-15/new-expressions.md) — 2026-10-15
 - [positive control](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [Positives first:](daily/2026-08-23/new-expressions.md) — 2026-08-23
@@ -2815,6 +2825,7 @@
 - [The direct Airflow path is unaffected](daily/2026-12-19/new-expressions.md) — 2026-12-19
 - [the disciplined move is to X](daily/2026-07-09/new-expressions.md) — 2026-07-09
 - [the discriminator is X](daily/2026-08-13/new-expressions.md) — 2026-08-13
+- [the disguise counts against its note](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [the docstring describes the old bug as the new behavior](daily/2026-08-23/new-expressions.md) — 2026-08-23
 - [the documented normal case](daily/2026-07-30/new-expressions.md) — 2026-07-30
 - [the done bar](daily/2026-07-18/new-expressions.md) — 2026-07-18
@@ -2884,6 +2895,7 @@
 - [the most likely to bite you](daily/2026-06-19/new-expressions.md) — 2026-06-19
 - [the motivation is genuine, but it is unsanctioned](daily/2026-12-26/new-expressions.md) — 2026-12-26
 - [the name tells you what it was](daily/2026-10-14/new-expressions.md) — 2026-10-14
+- [the named .vue file is innocent](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [the new slide is one further on](daily/2026-12-16/new-expressions.md) — 2026-12-16
 - [the next sync can be a plain diff](daily/2026-11-01/new-expressions.md) — 2026-11-01
 - [the objections that landed](daily/2026-08-24/new-expressions.md) — 2026-08-24
@@ -3191,6 +3203,7 @@
 - [unless the user asked to switch context](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [unless the user explicitly intends to …](daily/2026-10-08/new-expressions.md) — 2026-10-08
 - [unless they are pruned before this line](daily/2026-10-16/new-expressions.md) — 2026-10-16
+- [unless you need a longer run to get a reliable answer](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [unless you say otherwise](daily/2026-10-02/new-expressions.md) — 2026-10-02
 - [Untagged logs survive; tagged logs die.](daily/2026-10-17/new-expressions.md) — 2026-10-17
 - [untested fixes don't stick](daily/2026-07-09/new-expressions.md) — 2026-07-09
@@ -3199,6 +3212,7 @@
 - [unusually thorough](daily/2026-08-27/new-expressions.md) — 2026-08-27
 - [unverified where noted](daily/2026-10-13/new-expressions.md) — 2026-10-13
 - [up to the task](daily/2026-12-24/new-expressions.md) — 2026-12-24
+- [update it in the same change whenever a new key starts accumulating](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [upgrade-only (it must never downgrade)](daily/2026-06-30/new-expressions.md) — 2026-06-30
 - [Use headers, tables, and bullet lists only when they carry real structure, never as decoration.](daily/2026-11-22/new-expressions.md) — 2026-11-22
 - [Use it even when they do not say how](daily/2026-12-13/new-expressions.md) — 2026-12-13
@@ -3290,6 +3304,7 @@
 - [when a one-liner suffices](daily/2026-08-10/new-expressions.md) — 2026-08-10
 - [when colors and terminal styling are evidence](daily/2026-12-02/new-expressions.md) — 2026-12-02
 - [When fab doesn't settle it](daily/2026-11-08/new-expressions.md) — 2026-11-08
+- [when it bears on the task](daily/2027-01-01/new-expressions.md) — 2027-01-01
 - [when it comes to (actually doing it)](daily/2026-12-05/new-expressions.md) — 2026-12-05
 - [When it might be passed along but nothing says so](daily/2026-12-10/new-expressions.md) — 2026-12-10
 - [When scaled to full-size pellicles](daily/2026-12-24/new-expressions.md) — 2026-12-24
