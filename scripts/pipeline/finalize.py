@@ -11,7 +11,7 @@ def _git_commit_push(root: Path, msg: str) -> None:
     subprocess.run(["git", "-C", str(root), "commit", "-m", msg], check=False)
     subprocess.run(["git", "-C", str(root), "push"], check=False)
 
-def prune_old_daily(root: Path, today: str, retention_days: int = 20) -> list[str]:
+def prune_old_daily(root: Path, today: str, retention_days: int = 14) -> list[str]:
     """`daily/<YYYY-MM-DD>.md` 중 today 보다 retention_days 넘게 오래된 파일을 지운다.
 
     경계(정확히 retention_days 전)는 보존하고, 이름이 날짜가 아닌 파일은 건드리지 않는다.
@@ -72,12 +72,12 @@ def finalize(root: Path | None = None, today: str | None = None) -> dict:
     # 오늘 파일의 새 표현을 notes/ 에 누적한다.
     recorded = notes.record(root, today)
 
-    # 오래된 daily 파일 정리 (다시 안 볼 자료). config 없으면 기본 20일.
+    # 오래된 daily 파일 정리 (다시 안 볼 자료). config 없으면 기본 14일.
     try:
         cfg = config.load_config(root / "config" / "sources.json")
-        retention = int(cfg.get("daily_retention_days", 20))
+        retention = int(cfg.get("daily_retention_days", 14))
     except FileNotFoundError:
-        retention = 20
+        retention = 14
     pruned = prune_old_daily(root, today, retention)
     # prune 로 죽은 notes/index.md 링크 중 복습 끝난 것 정리(미복습은 복습 큐로 보존).
     pruned_index = review.prune_dead_index_links(root)

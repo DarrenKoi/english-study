@@ -95,7 +95,7 @@ def test_prune_old_daily_noop_when_dir_missing(tmp_path):
 
 
 def test_finalize_prunes_old_daily(tmp_path, monkeypatch):
-    # finalize 가 오래된 daily 파일을 정리한다(config 없으면 기본 20일).
+    # finalize 가 오래된 daily 파일을 정리한다(config 없으면 기본 14일).
     root = tmp_path
     (root / "state").mkdir()
     (root / "daily").mkdir()
