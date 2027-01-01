@@ -462,6 +462,7 @@
 - [Before committing to X, validate that …](daily/2026-09-16.md) — 2026-09-16
 - [before declaring done](daily/2026-07-04.md) — 2026-07-04
 - [before drafting](daily/2026-12-08.md) — 2026-12-08
+- [before going further](daily/2027-01-02.md) — 2027-01-02
 - [before I give the verdict](daily/2026-10-05.md) — 2026-10-05
 - [before you settle on an approach](daily/2026-12-23.md) — 2026-12-23
 - [began as a fork (copy) of another session](daily/2026-12-31.md) — 2026-12-31
@@ -2214,6 +2215,7 @@
 - [reads wrong](daily/2026-12-17.md) — 2026-12-17
 - [read the constant, not the data flow](daily/2026-08-27.md) — 2026-08-27
 - [read those on their own merits](daily/2026-11-15.md) — 2026-11-15
+- [read through](daily/2027-01-02.md) — 2027-01-02
 - [read X as proof that …](daily/2026-09-24.md) — 2026-09-24
 - [read X by eye](daily/2026-09-16.md) — 2026-09-16
 - [ready to paste](daily/2026-12-10.md) — 2026-12-10
@@ -2610,6 +2612,7 @@
 - [stop X cold](daily/2026-09-17.md) — 2026-09-17
 - [storage on hold](daily/2026-12-11.md) — 2026-12-11
 - [stored nowhere](daily/2026-11-06.md) — 2026-11-06
+- [straight from](daily/2027-01-02.md) — 2027-01-02
 - [stranded](daily/2026-07-27.md) — 2026-07-27
 - [stress-test (a plan / a design)](daily/2026-06-17.md) — 2026-06-17
 - [strictly better than](daily/2026-08-03.md) — 2026-08-03
@@ -3394,6 +3397,7 @@
 - [without numbers](daily/2026-10-15.md) — 2026-10-15
 - [without spec sanction](daily/2026-08-09.md) — 2026-08-09
 - [without the user's say-so](daily/2026-10-06.md) — 2026-10-06
+- [without touching](daily/2027-01-02.md) — 2027-01-02
 - [with room to spare](daily/2026-07-24.md) — 2026-07-24
 - [with the brief in reach it becomes a fifth insider](daily/2026-11-26.md) — 2026-11-26
 - [with the details pushed out to linked docs](daily/2026-11-11.md) — 2026-11-11
@@ -3449,6 +3453,7 @@
 - [wrap together as one unit](daily/2026-10-04.md) — 2026-10-04
 - [write a rebuttal directly under the finding](daily/2026-10-22.md) — 2026-10-22
 - [Write as little as possible](daily/2026-10-29.md) — 2026-10-29
+- [write out](daily/2027-01-02.md) — 2027-01-02
 - [write the file's complete absolute path in one piece](daily/2026-11-27.md) — 2026-11-27
 - [write them out as full sentences](daily/2026-10-21.md) — 2026-10-21
 - [writing escalation paths for when things go wrong](daily/2026-12-22.md) — 2026-12-22

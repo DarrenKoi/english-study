@@ -3730,3 +3730,9 @@
   - 예: A full parking lot is a false signal, because most of those cars belong to the office next door.
 - **only as real friction appears** — 실제로 불편이 생길 때에만 그때그때. `as` 는 "~함에 따라". ≈ as the need arises ↔ up front. [→ daily](../../daily/2027-01-01.md)
   - 예: Let's add new approval steps only as real problems appear.
+- **before going further** — 더 진행하기 전에. ≈ before I go any further (말로 할 때 더 흔함), before proceeding (격식 있는 글) ↔ press on regardless (개의치 않고 계속하다) [→ daily](../../daily/2027-01-02.md)
+  - 예: I need to know why before going further.
+- **write out** — 줄이지 않고 전부 풀어서 적다. ≈ spell out (하나하나 명시하다, 설명 쪽에 가까움), write in full (격식) ↔ abbreviate (줄여 쓰다) [→ daily](../../daily/2027-01-02.md)
+  - 예: The search-and-retry graph was written out in four docs.
+- **read through** — 처음부터 끝까지 읽어 보다. ≈ go over (검토하다, 회화), look through (훑어보다, 더 가벼움), review (격식) ↔ skim (대충 훑다) [→ daily](../../daily/2027-01-02.md)
+  - 예: Before publishing I'll read through the docs I haven't opened yet.

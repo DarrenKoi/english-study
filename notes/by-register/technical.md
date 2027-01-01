@@ -3100,3 +3100,7 @@
   - 예: A full parking lot is a false signal, because most of those cars belong to the office next door.
 - **only as real friction appears** — 실제로 불편이 생길 때에만 그때그때. `as` 는 "~함에 따라". ≈ as the need arises ↔ up front. [→ daily](../../daily/2027-01-01.md)
   - 예: Let's add new approval steps only as real problems appear.
+- **straight from** — ~에서 곧바로, 중간 단계 없이. ≈ directly from (중립, 글에 더 맞음), right out of (더 구어적) ↔ by way of (~을 거쳐) [→ daily](../../daily/2027-01-02.md)
+  - 예: I'll extract the code straight from the edited documents and run it against fakes.
+- **without touching** — ~은 건드리지 않고. ≈ without affecting (결과에 영향이 없음을 강조, 격식), leaving X as is (그대로 둔 채) [→ daily](../../daily/2027-01-02.md)
+  - 예: The deletions have their own commit, so you can undo them without touching the RAG work.

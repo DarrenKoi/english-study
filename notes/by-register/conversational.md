@@ -1780,3 +1780,13 @@
   - 예: For this report, design matters but comes second to accuracy.
 - **the named .vue file is innocent** — 지목된 것은 죄가 없다. 오류 원인을 용의자에 빗댄 말. ≈ is not to blame ↔ is the culprit. [→ daily](../../daily/2027-01-01.md)
   - 예: I checked the printer settings, and the printer is innocent; the file itself is broken.
+- **before going further** — 더 진행하기 전에. ≈ before I go any further (말로 할 때 더 흔함), before proceeding (격식 있는 글) ↔ press on regardless (개의치 않고 계속하다) [→ daily](../../daily/2027-01-02.md)
+  - 예: I need to know why before going further.
+- **write out** — 줄이지 않고 전부 풀어서 적다. ≈ spell out (하나하나 명시하다, 설명 쪽에 가까움), write in full (격식) ↔ abbreviate (줄여 쓰다) [→ daily](../../daily/2027-01-02.md)
+  - 예: The search-and-retry graph was written out in four docs.
+- **read through** — 처음부터 끝까지 읽어 보다. ≈ go over (검토하다, 회화), look through (훑어보다, 더 가벼움), review (격식) ↔ skim (대충 훑다) [→ daily](../../daily/2027-01-02.md)
+  - 예: Before publishing I'll read through the docs I haven't opened yet.
+- **straight from** — ~에서 곧바로, 중간 단계 없이. ≈ directly from (중립, 글에 더 맞음), right out of (더 구어적) ↔ by way of (~을 거쳐) [→ daily](../../daily/2027-01-02.md)
+  - 예: I'll extract the code straight from the edited documents and run it against fakes.
+- **without touching** — ~은 건드리지 않고. ≈ without affecting (결과에 영향이 없음을 강조, 격식), leaving X as is (그대로 둔 채) [→ daily](../../daily/2027-01-02.md)
+  - 예: The deletions have their own commit, so you can undo them without touching the RAG work.
