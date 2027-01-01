@@ -32,3 +32,16 @@ def test_new_messages_respects_offset(tmp_path):
     recs2, offsets2 = transcripts.new_messages(tmp_path, offsets)
     assert recs2 == []
     assert offsets2[rel] == 2
+
+
+def test_new_messages_keeps_only_real_conversation(tmp_path):
+    # 시스템 프롬프트 사본(api-request-blob)과 isMeta 는 대화가 아니다.
+    _write_jsonl(tmp_path / "s.jsonl", [
+        {"type": "api-request-blob", "message": {"role": "system", "content": "You are Claude"}},
+        {"type": "api-request-blob", "message": {"role": "user", "content": "<system-reminder>"}},
+        {"type": "user", "isMeta": True, "message": {"role": "user", "content": "caveat"}},
+        {"type": "user", "message": {"role": "user", "content": "진짜 질문"}},
+    ])
+    recs, offsets = transcripts.new_messages(tmp_path, {})
+    assert [r["text"] for r in recs] == ["진짜 질문"]
+    assert offsets["s.jsonl"] == 4

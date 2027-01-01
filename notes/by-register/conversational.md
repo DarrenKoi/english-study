@@ -3,7 +3,7 @@
 격식은 덜하지만 동료와의 일상 업무 대화에서 자연스러운 표현.
 
 ## 2026-06-17
-- **the bridge between X and Y** — 두 세계를 잇는 다리. [→ daily](../../daily/2026-06-17/new-expressions.md)
+- **the bridge between X and Y** — 두 세계를 잇는 다리. [→ daily](../../daily/2026-06-17.md)
 - **bus-factor 1** — "그 사람 빠지면 멈춘다" — 지식이 한 명에게 묶인 위험.
 - **easier to grant later than to take away** — 주는 게 뺏는 것보다 쉽다.
 
@@ -649,7 +649,7 @@
   - 예: Nothing left to commit; the fix went in with yesterday's merge.
 
 ## 2026-09-23
-- **knobs with one sensible value** — 조정 가능해 보이지만 정답이 하나뿐인 설정값들. "묻지 말고 기본값으로"의 근거. ≈ settings that only have one right answer. ↔ a genuine per-site decision. [→ daily](../../daily/2026-09-23/new-expressions.md)
+- **knobs with one sensible value** — 조정 가능해 보이지만 정답이 하나뿐인 설정값들. "묻지 말고 기본값으로"의 근거. ≈ settings that only have one right answer. ↔ a genuine per-site decision. [→ daily](../../daily/2026-09-23.md)
   - 예: Most of those aren't per-equipment decisions; they're knobs with one sensible value.
 - **X it is.** — 상대가 고른 선택지를 "그럼 그걸로" 하고 확정하는 도치. 바로 행동으로 넘어간다. ≈ Going with X, then. ↔ Let's keep both options open.
   - 예: Defaults approach it is. Let me read the spots that define what init asks.
@@ -663,1120 +663,1120 @@
   - 예: "Why do I need to fill in the budgets by hand?" "You don't. Every one of those is a default already."
 
 ## 2026-09-24
-- **Short answer: not for X.** — 결론부터 던지는 머리말. `not for` 로 "이 용도로는 아니다"라고 범위를 좁힌다. ≈ In a word, no. / Bottom line: … ↔ It's complicated — let me walk through it. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **Short answer: not for X.** — 결론부터 던지는 머리말. `not for` 로 "이 용도로는 아니다"라고 범위를 좁힌다. ≈ In a word, no. / Bottom line: … ↔ It's complicated — let me walk through it. [→ daily](../../daily/2026-09-24.md)
   - 예: Short answer: not for the equipment file stores themselves.
-- **find its way around** — 낯선 코드베이스·장소에서 길을 찾아다니다. 소유격은 주어에 맞춘다. ≈ get one's bearings. ↔ get lost in. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **find its way around** — 낯선 코드베이스·장소에서 길을 찾아다니다. 소유격은 주어에 맞춘다. ≈ get one's bearings. ↔ get lost in. [→ daily](../../daily/2026-09-24.md)
   - 예: The execution agent could use graphify to find its way around its own build.
-- **the only takeaway** — 긴 검토 끝에 건질 건 그것 하나뿐. ≈ the one thing worth keeping. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **the only takeaway** — 긴 검토 끝에 건질 건 그것 하나뿐. ≈ the one thing worth keeping. [→ daily](../../daily/2026-09-24.md)
   - 예: Yes, that's the only takeaway, and the spec already has it as `observed_vs_inferred`.
-- **Direction change noted** — 상대가 방향을 바꿨을 때 짧게 접수하고 다음 행동으로. 대시 뒤에 바뀐 내용을 요약. ≈ Got it, switching over. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **Direction change noted** — 상대가 방향을 바꿨을 때 짧게 접수하고 다음 행동으로. 대시 뒤에 바뀐 내용을 요약. ≈ Got it, switching over. [→ daily](../../daily/2026-09-24.md)
   - 예: Direction change noted — dropping herdr, going pi-only.
-- **Now the riskiest part —** — 진행 보고에서 가장 위험한 단계를 예고. `Now the real test —` 와 같은 틀. ≈ Here's where it could go wrong. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **Now the riskiest part —** — 진행 보고에서 가장 위험한 단계를 예고. `Now the real test —` 와 같은 틀. ≈ Here's where it could go wrong. [→ daily](../../daily/2026-09-24.md)
   - 예: Now the riskiest part — parallel fan-out with the `--wait` race.
-- **irrelevant to X anyway** — 못 한 검사가 이번 변경과 무관하다고 덧붙이는 조각. ≈ moot for this diff. ↔ essential for this change. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **irrelevant to X anyway** — 못 한 검사가 이번 변경과 무관하다고 덧붙이는 조각. ≈ moot for this diff. ↔ essential for this change. [→ daily](../../daily/2026-09-24.md)
   - 예: I didn't run the transport check — irrelevant to a docs-only diff anyway.
-- **This changes the answer.** — 새 사실 때문에 앞선 권고를 뒤집는다. 사실을 주어로 세운다. ≈ Well, that changes things. ↔ That doesn't change anything. [→ daily](../../daily/2026-09-24/new-expressions.md)
+- **This changes the answer.** — 새 사실 때문에 앞선 권고를 뒤집는다. 사실을 주어로 세운다. ≈ Well, that changes things. ↔ That doesn't change anything. [→ daily](../../daily/2026-09-24.md)
   - 예: This changes the answer — pi-subagents already does most of what I hand-rolled.
 
 ## 2026-09-25
-- **I think you're right to question it.** — 상대 의문이 타당하다고 먼저 인정한다. `be right to + 동사`. ≈ Good instinct. ↔ I don't think that's a concern. [→ daily](../../daily/2026-09-25/new-expressions.md)
+- **I think you're right to question it.** — 상대 의문이 타당하다고 먼저 인정한다. `be right to + 동사`. ≈ Good instinct. ↔ I don't think that's a concern. [→ daily](../../daily/2026-09-25.md)
   - 예: I think you're right to question it: every time someone picks a tool on home, 장비 상태 gets counted.
-- **The data is already there; what's missing is X.** — 수집은 되고 있고 보여 줄 수단만 없다고 범위를 좁힌다. ≈ We already capture it; we just don't surface it. ↔ We'd have to start logging it first. [→ daily](../../daily/2026-09-25/new-expressions.md)
+- **The data is already there; what's missing is X.** — 수집은 되고 있고 보여 줄 수단만 없다고 범위를 좁힌다. ≈ We already capture it; we just don't surface it. ↔ We'd have to start logging it first. [→ daily](../../daily/2026-09-25.md)
   - 예: Yes. The data is already there; what's missing is a screen that shows it.
-- **"Who" really means "whose X"** — 질문 속 단어의 실제 의미를 한 단어 바꿔치기로 바로잡는다. ≈ Strictly speaking, X is Y. [→ daily](../../daily/2026-09-25/new-expressions.md)
+- **"Who" really means "whose X"** — 질문 속 단어의 실제 의미를 한 단어 바꿔치기로 바로잡는다. ≈ Strictly speaking, X is Y. [→ daily](../../daily/2026-09-25.md)
   - 예: "Who" really means "whose token": a token shared with a colleague still shows up under the owner.
-- **so one tool can't hog X** — 하나가 공유 자원을 독차지하지 못하게. `hog` 는 구어, 문서체는 `monopolize`. ≈ starve the others. ↔ take turns. [→ daily](../../daily/2026-09-25/new-expressions.md)
+- **so one tool can't hog X** — 하나가 공유 자원을 독차지하지 못하게. `hog` 는 구어, 문서체는 `monopolize`. ≈ starve the others. ↔ take turns. [→ daily](../../daily/2026-09-25.md)
   - 예: Tools that fail go into a 300s cooldown, so one tool can't hog the RCS cursor.
-- **which I don't think is worth it** — 대책이 있지만 비용 대비 가치가 없다는 판단을 덧붙인다. 부정은 `think` 쪽에. ≈ which I'd skip. ↔ which is well worth doing. [→ daily](../../daily/2026-09-25/new-expressions.md)
+- **which I don't think is worth it** — 대책이 있지만 비용 대비 가치가 없다는 판단을 덧붙인다. 부정은 `think` 쪽에. ≈ which I'd skip. ↔ which is well worth doing. [→ daily](../../daily/2026-09-25.md)
   - 예: Fixing that would mean tagging output per thread, which I don't think is worth it.
 ## 2026-09-26
-- **It's by design.** — 이상해 보이는 동작이 버그가 아니라 설계라고 첫마디에 정리한다. 뒤에 근거를 붙여야 변명이 안 된다. ≈ It's working as intended. ↔ It's a bug. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **It's by design.** — 이상해 보이는 동작이 버그가 아니라 설계라고 첫마디에 정리한다. 뒤에 근거를 붙여야 변명이 안 된다. ≈ It's working as intended. ↔ It's a bug. [→ daily](../../daily/2026-09-26.md)
   - 예: It's by design. The spec and letters require it; the agent didn't choose it.
-- **Mostly yes, with two catches.** — 대체로 맞다고 인정하며 단서 개수를 먼저 밝힌다. ≈ Yes, with a couple of caveats. ↔ Yes, no strings attached. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **Mostly yes, with two catches.** — 대체로 맞다고 인정하며 단서 개수를 먼저 밝힌다. ≈ Yes, with a couple of caveats. ↔ Yes, no strings attached. [→ daily](../../daily/2026-09-26.md)
   - 예: Mostly yes, with two catches. Once stage 4 has run, the wiki is the place to read.
-- **a stray keystroke** — 무심코 잘못 누른 키 하나. 편집 가능한 파일의 사고 위험을 말할 때. ≈ a slip of the finger. ↔ a deliberate edit. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **a stray keystroke** — 무심코 잘못 누른 키 하나. 편집 가능한 파일의 사고 위험을 말할 때. ≈ a slip of the finger. ↔ a deliberate edit. [→ daily](../../daily/2026-09-26.md)
   - 예: Obsidian opens notes ready for editing, so a stray keystroke changes a page.
-- **too minor to churn a commit over** — 흠은 밝히되 커밋을 새로 만들 가치는 없다. `too A to B` 끝에 `over` 가 남는다. ≈ not worth its own commit. ↔ worth a follow-up commit. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **too minor to churn a commit over** — 흠은 밝히되 커밋을 새로 만들 가치는 없다. `too A to B` 끝에 `over` 가 남는다. ≈ not worth its own commit. ↔ worth a follow-up commit. [→ daily](../../daily/2026-09-26.md)
   - 예: One imprecision I found in my own code, too minor to churn a commit over: the message misleads when you hit the abort.
-- **the wrong rung to stop at** — 단계적 시험의 사다리에서 지금 멈추기엔 틀린 단계다. ≈ premature at this stage. ↔ the right place to start. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **the wrong rung to stop at** — 단계적 시험의 사다리에서 지금 멈추기엔 틀린 단계다. ≈ premature at this stage. ↔ the right place to start. [→ daily](../../daily/2026-09-26.md)
   - 예: It's 3 lines, so no — but it's still the wrong rung to stop at right now.
-- **it cuts harder than I said** — 상대 지적이 내가 인정한 것보다 더 아프게 들어맞는다고 솔직히 인정한다. ≈ I understated it. ↔ it's less of an issue than it looks. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **it cuts harder than I said** — 상대 지적이 내가 인정한 것보다 더 아프게 들어맞는다고 솔직히 인정한다. ≈ I understated it. ↔ it's less of an issue than it looks. [→ daily](../../daily/2026-09-26.md)
   - 예: That's the same uncertainty I flagged, but Codex is right that it cuts harder than I said.
-- **the request nobody actually maintains** — 그럴듯해도 막상 아무도 관리하지 않게 되는 요청. ≈ sounds good on paper. ↔ a feature people actually use. [→ daily](../../daily/2026-09-26/new-expressions.md)
+- **the request nobody actually maintains** — 그럴듯해도 막상 아무도 관리하지 않게 되는 요청. ≈ sounds good on paper. ↔ a feature people actually use. [→ daily](../../daily/2026-09-26.md)
   - 예: Per-page sets are the request nobody actually maintains.
 
 ## 2026-09-27
-- **Fair question.** — 허점을 찌르는 질문이 정당하다고 먼저 인정하는 쿠션 말. ≈ Fair point. / You got me there. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **Fair question.** — 허점을 찌르는 질문이 정당하다고 먼저 인정하는 쿠션 말. ≈ Fair point. / You got me there. [→ daily](../../daily/2026-09-27.md)
   - 예: Fair question. The two earlier icon attempts failed on a full-window capture and on a strip cut to the box height.
-- **over-correct** — 실패를 피하려다 반대쪽으로 너무 나가다. `by + -ing` 로 무엇을 지나치게 했는지 밝힌다. ≈ overshoot, swing too far the other way. ↔ not go far enough. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **over-correct** — 실패를 피하려다 반대쪽으로 너무 나가다. `by + -ing` 로 무엇을 지나치게 했는지 밝힌다. ≈ overshoot, swing too far the other way. ↔ not go far enough. [→ daily](../../daily/2026-09-27.md)
   - 예: I over-corrected by never retrying once the strip covered the full column.
-- **Not quite.** — `No` 보다 부드러운 정정. 다음 문장에서 어디가 다른지 바로 짚는다. ≈ Close, but …. ↔ Exactly. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **Not quite.** — `No` 보다 부드러운 정정. 다음 문장에서 어디가 다른지 바로 짚는다. ≈ Close, but …. ↔ Exactly. [→ daily](../../daily/2026-09-27.md)
   - 예: Not quite. With what I just wrote, the office agent still writes inside the parser folder.
-- **has stopped mattering** — 상황이 바뀌어 할 일이 의미를 잃었다. 현재완료 + `probably` 로 단정을 누그러뜨린다. ≈ is now moot. ↔ still matters. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **has stopped mattering** — 상황이 바뀌어 할 일이 의미를 잃었다. 현재완료 + `probably` 로 단정을 누그러뜨린다. ≈ is now moot. ↔ still matters. [→ daily](../../daily/2026-09-27.md)
   - 예: One side note: the proxy redeploy has probably stopped mattering.
-- **slip back in** — 막아 둔 것이 슬그머니 다시 끼어들다. `so … can't slip back in` 으로 장치의 목적을 밝힌다. ≈ creep back in. ↔ stay out. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **slip back in** — 막아 둔 것이 슬그머니 다시 끼어들다. `so … can't slip back in` 으로 장치의 목적을 밝힌다. ≈ creep back in. ↔ stay out. [→ daily](../../daily/2026-09-27.md)
   - 예: If the model adds `### Inferred` or any other `###` section anyway, it counts as `llm_failed`, so guesses can't slip back in.
-- **go the other way** — 판정이 반대쪽으로 나다. 경계 사례를 보여 주고 뒤집을 게 있으면 알려 달라고 할 때. ≈ be flipped. ↔ stay as they are. [→ daily](../../daily/2026-09-27/new-expressions.md)
+- **go the other way** — 판정이 반대쪽으로 나다. 경계 사례를 보여 주고 뒤집을 게 있으면 알려 달라고 할 때. ≈ be flipped. ↔ stay as they are. [→ daily](../../daily/2026-09-27.md)
   - 예: Tell me if any of those should go the other way.
 
 ## 2026-09-28
-- **The cause is almost certainly X.** — 원인을 거의 확신하지만 현장 확인은 아직일 때 결론부터 여는 첫 문장. ≈ The most likely culprit is X. ↔ It's hard to say what's causing it. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **The cause is almost certainly X.** — 원인을 거의 확신하지만 현장 확인은 아직일 때 결론부터 여는 첫 문장. ≈ The most likely culprit is X. ↔ It's hard to say what's causing it. [→ daily](../../daily/2026-09-28.md)
   - 예: The cause is almost certainly the folder rename.
-- **stayed behind** — 이동·rename 뒤에 따라가지 못하고 원래 자리에 남았다. 파일에도 그대로 쓴다. ≈ weren't carried over. ↔ moved over with the rename. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **stayed behind** — 이동·rename 뒤에 따라가지 못하고 원래 자리에 남았다. 파일에도 그대로 쓴다. ≈ weren't carried over. ↔ moved over with the rename. [→ daily](../../daily/2026-09-28.md)
   - 예: The ignored files stayed behind in the old folder when the repo was renamed.
-- **best first** — 선택지를 좋은 순서대로 적었다고 먼저 알리는 머리말. `easiest first` 처럼 형용사만 바꾼다. ≈ in order of preference. ↔ in no particular order. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **best first** — 선택지를 좋은 순서대로 적었다고 먼저 알리는 머리말. `easiest first` 처럼 형용사만 바꾼다. ≈ in order of preference. ↔ in no particular order. [→ daily](../../daily/2026-09-28.md)
   - 예: Here are three places to get it back, best first.
-- **The catch is that …** — 설계가 옳다고 인정한 뒤 숨은 함정을 꺼낸다. `The problem is` 보다 덜 비난조. ≈ The downside is that … ↔ There's no catch. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **The catch is that …** — 설계가 옳다고 인정한 뒤 숨은 함정을 꺼낸다. `The problem is` 보다 덜 비난조. ≈ The downside is that … ↔ There's no catch. [→ daily](../../daily/2026-09-28.md)
   - 예: The catch is that a misconfigured office PC looks exactly like a home PC.
-- **That will pin it down.** — 특정 정보를 부탁한 뒤 그걸로 원인이 확정된다고 알린다. `narrow it down` 보다 한 걸음 더 나간 말. ≈ That should settle it. ↔ That won't tell us much. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **That will pin it down.** — 특정 정보를 부탁한 뒤 그걸로 원인이 확정된다고 알린다. `narrow it down` 보다 한 걸음 더 나간 말. ≈ That should settle it. ↔ That won't tell us much. [→ daily](../../daily/2026-09-28.md)
   - 예: Tell me which page shows mock data and paste its row from the boot log (or the whole table). That will pin it down.
-- **That error isn't why you're seeing X.** — 상대가 새로 찾은 에러를 곁가지로 정리하고 본론으로 돌아간다. `A isn't why B` 틀. ≈ That's a separate issue. ↔ That's exactly why you're seeing X. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **That error isn't why you're seeing X.** — 상대가 새로 찾은 에러를 곁가지로 정리하고 본론으로 돌아간다. `A isn't why B` 틀. ≈ That's a separate issue. ↔ That's exactly why you're seeing X. [→ daily](../../daily/2026-09-28.md)
   - 예: That error isn't why you're seeing mock data.
-- **Your setup is in good shape.** — 점검 보고를 결론부터 여는 말. 뒤에 근거와 남은 일을 붙인다. ≈ Everything looks healthy. ↔ It's in rough shape. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **Your setup is in good shape.** — 점검 보고를 결론부터 여는 말. 뒤에 근거와 남은 일을 붙인다. ≈ Everything looks healthy. ↔ It's in rough shape. [→ daily](../../daily/2026-09-28.md)
   - 예: Your setup is in good shape.
-- **Agreed, and that is cleaner given X.** — 동의 한 단어 뒤에 `given + 절` 로 근거를 바로 붙인다. ≈ Good call — that's cleaner since X. ↔ I'd push back on that. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **Agreed, and that is cleaner given X.** — 동의 한 단어 뒤에 `given + 절` 로 근거를 바로 붙인다. ≈ Good call — that's cleaner since X. ↔ I'd push back on that. [→ daily](../../daily/2026-09-28.md)
   - 예: Agreed, and that is cleaner given `ftp_handler/` is read-only here.
-- **could actually have misled X** — `could have + p.p.` 로 일어날 뻔한 피해를 짚고 `actually` 로 목록 중 진짜 중요한 하나를 강조한다. ≈ might have sent X down the wrong path. ↔ was harmless. [→ daily](../../daily/2026-09-28/new-expressions.md)
+- **could actually have misled X** — `could have + p.p.` 로 일어날 뻔한 피해를 짚고 `actually` 로 목록 중 진짜 중요한 하나를 강조한다. ≈ might have sent X down the wrong path. ↔ was harmless. [→ daily](../../daily/2026-09-28.md)
   - 예: This one could actually have misled Codex.
-- **that's a signal** — 없거나 어긋난 상황 자체가 단서라는 말. 대시 뒤에 가능성을 `either … or` 로 편다. ≈ that tells you something. ↔ that's just noise. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **that's a signal** — 없거나 어긋난 상황 자체가 단서라는 말. 대시 뒤에 가능성을 `either … or` 로 편다. ≈ that tells you something. ↔ that's just noise. [→ daily](../../daily/2026-09-29.md)
   - 예: If the concept you need isn't in the glossary yet, that's a signal — either you're inventing language the project doesn't use, or there's a real gap.
-- **Office truth wins.** — 두 출처가 어긋날 때 기준을 한마디로. `X wins` 는 충돌 시 우선순위. ≈ the office is the source of truth. ↔ our local copy is authoritative. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **Office truth wins.** — 두 출처가 어긋날 때 기준을 한마디로. `X wins` 는 충돌 시 우선순위. ≈ the office is the source of truth. ↔ our local copy is authoritative. [→ daily](../../daily/2026-09-29.md)
   - 예: Office truth wins, so the writer helper gets realigned before anything reads those fields.
-- **something users truly must not miss** — 고정·알림 같은 강조 장치를 아껴 쓸 대상. `save A for B` 와 짝. ≈ a must-see. ↔ nice-to-know information. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **something users truly must not miss** — 고정·알림 같은 강조 장치를 아껴 쓸 대상. `save A for B` 와 짝. ≈ a must-see. ↔ nice-to-know information. [→ daily](../../daily/2026-09-29.md)
   - 예: They'd show above the timeline whatever page of the list you're on, so save the flag for something users truly must not miss.
-- **fights the layout** — 구조와 맞지 않아 억지로 씨름하게 된다는 구어 비유. ≈ goes against the grain. ↔ works with the layout. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **fights the layout** — 구조와 맞지 않아 억지로 씨름하게 된다는 구어 비유. ≈ goes against the grain. ↔ works with the layout. [→ daily](../../daily/2026-09-29.md)
   - 예: Scrolling the inner container fights the layout. Instead I'll make the viewport tall enough to show everything at once.
-- **That's a flaw in the check, not in Codex's code.** — 결함 위치를 검사 쪽으로 바로잡는 공정한 말. ≈ the test was wrong, not the code. ↔ the code itself is broken. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **That's a flaw in the check, not in Codex's code.** — 결함 위치를 검사 쪽으로 바로잡는 공정한 말. ≈ the test was wrong, not the code. ↔ the code itself is broken. [→ daily](../../daily/2026-09-29.md)
   - 예: My oracle had a bug: the output format is `ℹ fail 0`, not `# fail 0`. That's a flaw in the check, not in Codex's code.
-- **without being asked** — 시키지도 않았는데. 동명사 수동형. ≈ unprompted. ↔ as requested. [→ daily](../../daily/2026-09-29/new-expressions.md)
+- **without being asked** — 시키지도 않았는데. 동명사 수동형. ≈ unprompted. ↔ as requested. [→ daily](../../daily/2026-09-29.md)
   - 예: I reviewed its diff; it had deleted the `중복 없음` warning without being asked, so I restored it.
-- **stay … for good** — 영영 …인 채로 남다. `for good` = permanently. ≈ for keeps. ↔ for now. [→ daily](../../daily/2026-09-30/new-expressions.md)
+- **stay … for good** — 영영 …인 채로 남다. `for good` = permanently. ≈ for keeps. ↔ for now. [→ daily](../../daily/2026-09-30.md)
   - 예: About 6.8% of docs written during the transition stay fieldless for good.
-- **guess at a fix** — 원인을 모른 채 짐작으로 고치다. `guess at` = 확신 없이 짐작. ≈ fix it blind. ↔ fix it from evidence. [→ daily](../../daily/2026-09-30/new-expressions.md)
+- **guess at a fix** — 원인을 모른 채 짐작으로 고치다. `guess at` = 확신 없이 짐작. ≈ fix it blind. ↔ fix it from evidence. [→ daily](../../daily/2026-09-30.md)
   - 예: From the code alone I can't tell which gate stops it, and I don't want to guess at a fix for a real click.
-- **take your hands off** — 입력 장치에서 손을 떼다. ≈ let go of the mouse and keyboard, step away from the keyboard. ↔ take over. [→ daily](../../daily/2026-09-30/new-expressions.md)
+- **take your hands off** — 입력 장치에서 손을 떼다. ≈ let go of the mouse and keyboard, step away from the keyboard. ↔ take over. [→ daily](../../daily/2026-09-30.md)
   - 예: I added a countdown so you can take your hands off before recording starts.
-- **This comes from last time, when …** — 이건 지난번 …했던 일에서 배운 거다. 쉼표 + when 계속적 용법. ≈ I learned this the hard way last time. [→ daily](../../daily/2026-09-30/new-expressions.md)
+- **This comes from last time, when …** — 이건 지난번 …했던 일에서 배운 거다. 쉼표 + when 계속적 용법. ≈ I learned this the hard way last time. [→ daily](../../daily/2026-09-30.md)
   - 예: This comes from last time, when I predicted from the latest commit and was wrong.
-- **until you trust it** — 믿을 만해질 때까지. 기간을 신뢰라는 조건으로 정한다. ≈ until it has earned your trust, until you're comfortable with it. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **until you trust it** — 믿을 만해질 때까지. 기간을 신뢰라는 조건으로 정한다. ≈ until it has earned your trust, until you're comfortable with it. [→ daily](../../daily/2026-10-01.md)
   - 예: Keep a notification, or run visibly by default, until you trust it.
-- **I wouldn't go there.** — 나라면 거기까진 안 간다(권하지 않는다). ≈ I'd steer clear of that, That's a rabbit hole. ↔ I'd go for it. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **I wouldn't go there.** — 나라면 거기까진 안 간다(권하지 않는다). ≈ I'd steer clear of that, That's a rabbit hole. ↔ I'd go for it. [→ daily](../../daily/2026-10-01.md)
   - 예: The third option would be a different, vendor-dependent project; I wouldn't go there.
-- **won't work the way you expect** — 생각하는 대로 동작하지 않는다. 상대 계획을 부드럽게 부정. ≈ won't do what you think. ↔ works out of the box. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **won't work the way you expect** — 생각하는 대로 동작하지 않는다. 상대 계획을 부드럽게 부정. ≈ won't do what you think. ↔ works out of the box. [→ daily](../../daily/2026-10-01.md)
   - 예: Copying the folder won't work the way you expect, because every import still points at the original package.
-- **by guesswork** — 짐작으로, 감으로. ≈ on a hunch, by trial and error. ↔ by measurement. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **by guesswork** — 짐작으로, 감으로. ≈ on a hunch, by trial and error. ↔ by measurement. [→ daily](../../daily/2026-10-01.md)
   - 예: Not yet for all recipes, and not by adding branches by guesswork either.
-- **instead of racing the hotkey** — 단축키로 타이밍 싸움을 하는 대신. `race` 타동사 = ~와 시간 싸움을 하다. ≈ rather than a race against the clock. ↔ take your time. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **instead of racing the hotkey** — 단축키로 타이밍 싸움을 하는 대신. `race` 타동사 = ~와 시간 싸움을 하다. ≈ rather than a race against the clock. ↔ take your time. [→ daily](../../daily/2026-10-01.md)
   - 예: A cleaner way to run this: instead of racing the hotkey, run with the search turned off.
-- **This last line tells you nothing.** — 이 마지막 줄로는 알 수 있는 게 없다. 무생물 주어 + tell you. ≈ This line is noise. ↔ This line tells you everything. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **This last line tells you nothing.** — 이 마지막 줄로는 알 수 있는 게 없다. 무생물 주어 + tell you. ≈ This line is noise. ↔ This line tells you everything. [→ daily](../../daily/2026-10-01.md)
   - 예: This last line tells you nothing: it only says you stopped the search.
-- **as many times as you like** — 원하는 만큼 몇 번이든. ≈ as often as you want, freely. ↔ only once. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **as many times as you like** — 원하는 만큼 몇 번이든. ≈ as often as you want, freely. ↔ only once. [→ daily](../../daily/2026-10-01.md)
   - 예: You can edit the captions or order and re-run as many times as you like.
-- **the one to watch** — 지켜봐야 할 것. `the one` 이 앞 명사를 받는다. ≈ the one to keep an eye on, the key risk. ↔ the one you can ignore. [→ daily](../../daily/2026-10-01/new-expressions.md)
+- **the one to watch** — 지켜봐야 할 것. `the one` 이 앞 명사를 받는다. ≈ the one to keep an eye on, the key risk. ↔ the one you can ignore. [→ daily](../../daily/2026-10-01.md)
   - 예: That's why the periodic-wrong-neighbour row is the one to watch.
-- **unless you say otherwise** — 달리 말씀이 없으면. 기본값을 정하고 거부권만 준다. ≈ unless you tell me differently, unless you object. ↔ only if you say so. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **unless you say otherwise** — 달리 말씀이 없으면. 기본값을 정하고 거부권만 준다. ≈ unless you tell me differently, unless you object. ↔ only if you say so. [→ daily](../../daily/2026-10-02.md)
   - 예: I'm leaving the toggle markup alone unless you say otherwise.
-- **along the way** — 하는 도중에, 하는 김에. 본래 작업 중 덤으로 한 일을 덧붙일 때. ≈ in passing, while I was at it. ↔ on purpose. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **along the way** — 하는 도중에, 하는 김에. 본래 작업 중 덤으로 한 일을 덧붙일 때. ≈ in passing, while I was at it. ↔ on purpose. [→ daily](../../daily/2026-10-02.md)
   - 예: I found a blank-icon bug along the way and fixed it in the same commit.
-- **cancel out** — 서로 상쇄되다. ≈ offset each other, balance out. ↔ add up. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **cancel out** — 서로 상쇄되다. ≈ offset each other, balance out. ↔ add up. [→ daily](../../daily/2026-10-02.md)
   - 예: The test count stays 1839: the removed `wallClockIso` test and the new icon test cancel out.
-- **take on** — (일을) 맡다. ≈ pick up, tackle. ↔ pass on, hand off. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **take on** — (일을) 맡다. ≈ pick up, tackle. ↔ pass on, hand off. [→ daily](../../daily/2026-10-02.md)
   - 예: Want me to take on either of these?
-- **My mistake:** — 제 실수입니다. 콜론 뒤에 경위를 바로 붙인다. ≈ My bad., That one's on me., I got that wrong. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **My mistake:** — 제 실수입니다. 콜론 뒤에 경위를 바로 붙인다. ≈ My bad., That one's on me., I got that wrong. [→ daily](../../daily/2026-10-02.md)
   - 예: My mistake: I restored with `git checkout --`, which reset `chartNearest.ts` to the last commit and wiped the uncommitted `gridDetail` edit.
-- **sort out** — 해결하다, 정리하다. 엉킨 것을 풀어 제자리에 둔다는 느낌. ≈ straighten out, resolve. ↔ mess up. [→ daily](../../daily/2026-10-02/new-expressions.md)
+- **sort out** — 해결하다, 정리하다. 엉킨 것을 풀어 제자리에 둔다는 느낌. ≈ straighten out, resolve. ↔ mess up. [→ daily](../../daily/2026-10-02.md)
   - 예: To silence only the log shipping while you sort out the network, set `OPENSEARCH_LOGGING_DISABLED=1`.
-- **got the … treatment and these did not** — 저긴 그 처리를 받았는데 여긴 안 받았다. 한 곳만 고치고 나머지를 빠뜨렸다는 일관성 지적. ≈ was given the same fix, was handled the same way. ↔ was left untouched. [→ daily](../../daily/2026-10-03/new-expressions.md)
+- **got the … treatment and these did not** — 저긴 그 처리를 받았는데 여긴 안 받았다. 한 곳만 고치고 나머지를 빠뜨렸다는 일관성 지적. ≈ was given the same fix, was handled the same way. ↔ was left untouched. [→ daily](../../daily/2026-10-03.md)
   - 예: `manual_open_recipe.py:237` got the `or '(열린 tool 창)'` treatment and these did not.
-- **Gotchas seen so far:** — 지금까지 겪은 함정: 문서 소제목. `gotcha` 는 모르면 당하는 함정. ≈ Known pitfalls:, Caveats:, Things that have bitten us:. [→ daily](../../daily/2026-10-03/new-expressions.md)
+- **Gotchas seen so far:** — 지금까지 겪은 함정: 문서 소제목. `gotcha` 는 모르면 당하는 함정. ≈ Known pitfalls:, Caveats:, Things that have bitten us:. [→ daily](../../daily/2026-10-03.md)
   - 예: Gotchas seen so far: `wait --text` times out at 25 s with no partial output, so wait on a string the mock is guaranteed to emit, not on one branch of it.
-- **is a fine answer** — 그렇게 해도 괜찮다. `fine` 은 "그 정도면 된다". ≈ is perfectly acceptable, is a reasonable fallback, works too. ↔ is a last resort. [→ daily](../../daily/2026-10-03/new-expressions.md)
+- **is a fine answer** — 그렇게 해도 괜찮다. `fine` 은 "그 정도면 된다". ≈ is perfectly acceptable, is a reasonable fallback, works too. ↔ is a last resort. [→ daily](../../daily/2026-10-03.md)
   - 예: If the extension reports "Browser extension is not connected", switching to Playwright is a fine answer — just say which one is being used.
-- **pick by situation** — 상황 보고 골라라. `by` 는 기준. ≈ choose case by case, use whichever fits. ↔ always use the default. [→ daily](../../daily/2026-10-03/new-expressions.md)
+- **pick by situation** — 상황 보고 골라라. `by` 는 기준. ≈ choose case by case, use whichever fits. ↔ always use the default. [→ daily](../../daily/2026-10-03.md)
   - 예: The other two remain available — pick by situation.
-- **hard to spot** — 눈에 잘 안 띄는. 있는 줄 모르고 지나친다는 쪽. ≈ easy to miss, inconspicuous. ↔ stands out, hard to miss. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **hard to spot** — 눈에 잘 안 띄는. 있는 줄 모르고 지나친다는 쪽. ≈ easy to miss, inconspicuous. ↔ stands out, hard to miss. [→ daily](../../daily/2026-10-04.md)
   - 예: If it's still hard to spot, the next steps would be a slightly bigger label or moving the selector to the table's header row.
-- **needs less room** — 자리가 덜 필요하다. `room` 은 셀 수 없는 명사라 `less`. ≈ takes up less space, has a smaller footprint. ↔ needs more room. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **needs less room** — 자리가 덜 필요하다. `room` 은 셀 수 없는 명사라 `less`. ≈ takes up less space, has a smaller footprint. ↔ needs more room. [→ daily](../../daily/2026-10-04.md)
   - 예: I narrowed it from `w-48` to `w-36` because the count needs less room.
-- **tied with the date** — 날짜와 동률인. 비중이 같아 우열이 없다는 말을 경기 용어로. ≈ on a par with, the same weight as. ↔ outranks. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **tied with the date** — 날짜와 동률인. 비중이 같아 우열이 없다는 말을 경기 용어로. ≈ on a par with, the same weight as. ↔ outranks. [→ daily](../../daily/2026-10-04.md)
   - 예: Before the change the recipe was 14px semibold, tied with the date.
-- **lead the row** — 행을 이끌다. 여러 요소 중 눈이 먼저 가는 자리를 차지한다. ≈ be the focal point, draw the eye first. ↔ recede, take a back seat. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **lead the row** — 행을 이끌다. 여러 요소 중 눈이 먼저 가는 자리를 차지한다. ≈ be the focal point, draw the eye first. ↔ recede, take a back seat. [→ daily](../../daily/2026-10-04.md)
   - 예: While the date stayed the boldest element, the recipe couldn't lead the row.
-- **a deeper pass** — 더 깊이 한 번 훑기. `pass` 는 처음부터 끝까지 한 번 보는 일. ≈ a more thorough review, a closer look. ↔ a quick skim. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **a deeper pass** — 더 깊이 한 번 훑기. `pass` 는 처음부터 끝까지 한 번 보는 일. ≈ a more thorough review, a closer look. ↔ a quick skim. [→ daily](../../daily/2026-10-04.md)
   - 예: Say `/code-review high` if you want a deeper pass.
-- **Reads cleanly in light mode.** — 라이트 모드에서 깔끔하게 읽힌다. `read` 를 자동사로, 화면이 주어. ≈ looks clean, is easy to scan. ↔ reads as cluttered. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **Reads cleanly in light mode.** — 라이트 모드에서 깔끔하게 읽힌다. `read` 를 자동사로, 화면이 주어. ≈ looks clean, is easy to scan. ↔ reads as cluttered. [→ daily](../../daily/2026-10-04.md)
   - 예: The new row reads cleanly in light mode, so I'm checking dark mode next.
-- **Both themes hold.** — 두 테마 다 버틴다. `hold` 는 조건을 바꿔도 무너지지 않는다는 자동사. ≈ Both themes hold up, It works in both themes. ↔ falls apart in dark mode. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **Both themes hold.** — 두 테마 다 버틴다. `hold` 는 조건을 바꿔도 무너지지 않는다는 자동사. ≈ Both themes hold up, It works in both themes. ↔ falls apart in dark mode. [→ daily](../../daily/2026-10-04.md)
   - 예: Both themes hold, so I'm committing the one file to `main`.
-- **page scroll did nothing** — 페이지 스크롤이 아무 일도 안 했다. 무생물 주어 + `do nothing`. ≈ had no effect, was a no-op. ↔ did the trick. [→ daily](../../daily/2026-10-04/new-expressions.md)
+- **page scroll did nothing** — 페이지 스크롤이 아무 일도 안 했다. 무생물 주어 + `do nothing`. ≈ had no effect, was a no-op. ↔ did the trick. [→ daily](../../daily/2026-10-04.md)
   - 예: The SPA scrolls an inner container, so page scroll did nothing.
-- **however many** — 몇 개가 되든 그만큼. 개수가 미정인 항을 그대로 두고 말한다. ≈ an unknown number of, whatever number of. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **however many** — 몇 개가 되든 그만큼. 개수가 미정인 항을 그대로 두고 말한다. ≈ an unknown number of, whatever number of. [→ daily](../../daily/2026-10-05.md)
   - 예: OpenSearch load: the warm job runs about 9 endpoints × 2 tool types × however many fab scopes, every hour.
-- **Tell me which it is** — 어느 쪽인지 알려 줘. 간접의문문 어순 `which it is`. ≈ Let me know which one applies, Which one is it? [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **Tell me which it is** — 어느 쪽인지 알려 줘. 간접의문문 어순 `which it is`. ≈ Let me know which one applies, Which one is it? [→ daily](../../daily/2026-10-05.md)
   - 예: Tell me which it is, plus the refresh minute, and I'll build the matching version.
-- **are my picks** — 내가 고른 값이다. 바꿔도 된다는 여지를 둔다. ≈ are my defaults, are what I went with. ↔ are fixed requirements. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **are my picks** — 내가 고른 값이다. 바꿔도 된다는 여지를 둔다. ≈ are my defaults, are what I went with. ↔ are fixed requirements. [→ daily](../../daily/2026-10-05.md)
   - 예: The 45-day window and 3-hour expiry are my picks; change them in the letter if you want different values.
-- **start to finish** — 처음부터 끝까지. `from` 없이 쉼표 사이에 끼우는 부사구. ≈ from beginning to end, all the way through. ↔ partway, piecemeal. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **start to finish** — 처음부터 끝까지. `from` 없이 쉼표 사이에 끼우는 부사구. ≈ from beginning to end, all the way through. ↔ partway, piecemeal. [→ daily](../../daily/2026-10-05.md)
   - 예: Read `AFM_TREND_BRIEF.md` and do everything it says, start to finish, without asking me questions.
-- **make reasonable calls yourself** — 적당한 판단은 알아서 내려라. `call` 은 그 자리에서 내리는 결정. ≈ use your judgment, decide as you see fit. ↔ check with me first. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **make reasonable calls yourself** — 적당한 판단은 알아서 내려라. `call` 은 그 자리에서 내리는 결정. ≈ use your judgment, decide as you see fit. ↔ check with me first. [→ daily](../../daily/2026-10-05.md)
   - 예: Make reasonable calls yourself and record them in the report file it names.
-- **I've got the full picture.** — 전체 그림이 잡혔다. 조사가 끝났다는 신호. ≈ I have everything I need, I'm up to speed. ↔ I'm still piecing it together. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **I've got the full picture.** — 전체 그림이 잡혔다. 조사가 끝났다는 신호. ≈ I have everything I need, I'm up to speed. ↔ I'm still piecing it together. [→ daily](../../daily/2026-10-05.md)
   - 예: I've got the full picture. Starting the worktree's Flask (:5051) and Nuxt (:3100) in the background while I write the utils.
-- **in one shot** — 한 번에. `shot` 은 시도 한 번이자 사진 한 장. ≈ in one go, in a single pass. ↔ in pieces. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **in one shot** — 한 번에. `shot` 은 시도 한 번이자 사진 한 장. ≈ in one go, in a single pass. ↔ in pieces. [→ daily](../../daily/2026-10-05.md)
   - 예: The app scrolls an inner container, so I'll use a tall viewport to capture the whole page in one shot.
-- **it behaves** — 제대로 동작한다. 목적어 없이 쓰는 `behave` 는 "말을 잘 듣는다". ≈ it works as expected, it holds up. ↔ it misbehaves, it acts up. [→ daily](../../daily/2026-10-05/new-expressions.md)
+- **it behaves** — 제대로 동작한다. 목적어 없이 쓰는 `behave` 는 "말을 잘 듣는다". ≈ it works as expected, it holds up. ↔ it misbehaves, it acts up. [→ daily](../../daily/2026-10-05.md)
   - 예: With 6 or more measurements it behaves, as the screenshots show.
-- **say it is fine where it is** — 지금 자리에 둬도 괜찮다고 말해 줘. `where it is` 는 지금 놓인 자리. 검토를 맡기며 "문제없음"도 답으로 받겠다는 출구. ≈ leave it where it is, it's fine as is. ↔ it belongs somewhere deeper. [→ daily](../../daily/2026-10-06/new-expressions.md)
+- **say it is fine where it is** — 지금 자리에 둬도 괜찮다고 말해 줘. `where it is` 는 지금 놓인 자리. 검토를 맡기며 "문제없음"도 답으로 받겠다는 출구. ≈ leave it where it is, it's fine as is. ↔ it belongs somewhere deeper. [→ daily](../../daily/2026-10-06.md)
   - 예: For each item, tell me the deeper change if there is one, or say it is fine where it is. (작성)
-- **without the user's say-so** — 사용자의 허락 없이는. `say-so` 는 그렇게 하라는 말 한마디. `on someone's say-so`(그 사람 말만 믿고)와 전치사로 갈린다. ≈ without approval, without sign-off. ↔ with the user's blessing. [→ daily](../../daily/2026-10-06/new-expressions.md)
+- **without the user's say-so** — 사용자의 허락 없이는. `say-so` 는 그렇게 하라는 말 한마디. `on someone's say-so`(그 사람 말만 믿고)와 전치사로 갈린다. ≈ without approval, without sign-off. ↔ with the user's blessing. [→ daily](../../daily/2026-10-06.md)
   - 예: Don't change the office contract without the user's say-so. (작성)
-- **stays visible either way** — 어느 쪽이든 그대로 보인다. `either way` 가 앞의 두 선택지를 한꺼번에 받는다. ≈ in either case, whichever you choose, regardless. [→ daily](../../daily/2026-10-07/new-expressions.md)
+- **stays visible either way** — 어느 쪽이든 그대로 보인다. `either way` 가 앞의 두 선택지를 한꺼번에 받는다. ≈ in either case, whichever you choose, regardless. [→ daily](../../daily/2026-10-07.md)
   - 예: The page stays visible either way and goes back to showing mock data.
-- **Both halves are on purpose.** — 두 부분 다 일부러 그렇게 한 것. 묶인 질문을 둘로 갈라 받고 질문의 낱말을 되돌려준다. ≈ Both are intentional, Both are by design. ↔ That's a bug. [→ daily](../../daily/2026-10-07/new-expressions.md)
+- **Both halves are on purpose.** — 두 부분 다 일부러 그렇게 한 것. 묶인 질문을 둘로 갈라 받고 질문의 낱말을 되돌려준다. ≈ Both are intentional, Both are by design. ↔ That's a bug. [→ daily](../../daily/2026-10-07.md)
   - 예: Both halves are on purpose.
-- **That field doesn't narrow it down** — 그 필드로는 범위가 좁혀지지 않는다. 주어가 필드라서 상대를 탓하지 않는다. ≈ That doesn't tell us much, That's not conclusive. ↔ That settles it, That pins it down. [→ daily](../../daily/2026-10-07/new-expressions.md)
+- **That field doesn't narrow it down** — 그 필드로는 범위가 좁혀지지 않는다. 주어가 필드라서 상대를 탓하지 않는다. ≈ That doesn't tell us much, That's not conclusive. ↔ That settles it, That pins it down. [→ daily](../../daily/2026-10-07.md)
   - 예: That field doesn't narrow it down: `error_name` is just the HTTP status phrase, not the reason.
-- **a handful across old MSRs is normal** — 오래된 MSR 여기저기에 몇 건 있는 정도면 정상. `a handful` 은 한 줌, `across` 는 흩어져 있다는 뜻. ≈ a few scattered ones, the odd 404 here and there. ↔ a flood of them. [→ daily](../../daily/2026-10-07/new-expressions.md)
+- **a handful across old MSRs is normal** — 오래된 MSR 여기저기에 몇 건 있는 정도면 정상. `a handful` 은 한 줌, `across` 는 흩어져 있다는 뜻. ≈ a few scattered ones, the odd 404 here and there. ↔ a flood of them. [→ daily](../../daily/2026-10-07.md)
   - 예: A handful across old MSRs is normal; every image of one MSR or one tool is not.
-- **passed on the numbers** — 숫자상으로는 통과. 눈으로 볼 확인이 남았다는 뜻을 품는다. ≈ passes on paper, the metrics check out. ↔ looks right to the eye. [→ daily](../../daily/2026-10-07/new-expressions.md)
+- **passed on the numbers** — 숫자상으로는 통과. 눈으로 볼 확인이 남았다는 뜻을 품는다. ≈ passes on paper, the metrics check out. ↔ looks right to the eye. [→ daily](../../daily/2026-10-07.md)
   - 예: Browser check passed on the numbers (popup image renders 640×360 at its natural 640×360, zip link present, 0 console errors); just locating the screenshot to eyeball the layout before committing.
-- **Everything orca-related is gone from …** — orca 와 관련된 것은 ~에서 전부 없어졌다. `-thing` 대명사 뒤에 형용사, `is gone` 은 결과 상태. ≈ I've removed all the orca bits, It's all cleaned out. ↔ is still in there. [→ daily](../../daily/2026-10-08/new-expressions.md)
+- **Everything orca-related is gone from …** — orca 와 관련된 것은 ~에서 전부 없어졌다. `-thing` 대명사 뒤에 형용사, `is gone` 은 결과 상태. ≈ I've removed all the orca bits, It's all cleaned out. ↔ is still in there. [→ daily](../../daily/2026-10-08.md)
   - 예: Done. Everything orca-related is gone from the Claude Code config.
-- **which is just a catalogue** — 그건 그냥 목록일 뿐이다. 쉼표 뒤 계속적 용법 `which` + `just` 로 가볍게 일축. 미국식 철자는 `catalog`. ≈ which is only a listing, which is nothing more than an index. [→ daily](../../daily/2026-10-08/new-expressions.md)
+- **which is just a catalogue** — 그건 그냥 목록일 뿐이다. 쉼표 뒤 계속적 용법 `which` + `just` 로 가볍게 일축. 미국식 철자는 `catalog`. ≈ which is only a listing, which is nothing more than an index. [→ daily](../../daily/2026-10-08.md)
   - 예: The only "plugin" hit was the public plugin directory cache, which is just a catalogue.
-- **The Orca app itself stays** — Orca 앱 자체는 그대로 둔다. `itself` 가 본체를 강조하고 `stay` 가 "남는다". ≈ I left the app itself alone, The app proper is untouched. ↔ The app goes too. [→ daily](../../daily/2026-10-08/new-expressions.md)
+- **The Orca app itself stays** — Orca 앱 자체는 그대로 둔다. `itself` 가 본체를 강조하고 `stay` 가 "남는다". ≈ I left the app itself alone, The app proper is untouched. ↔ The app goes too. [→ daily](../../daily/2026-10-08.md)
   - 예: The Orca app itself stays: `/usr/local/bin/orca` and `~/.orca/`.
-- **Say so if you want those gone too.** — 그것들도 없애고 싶으면 말해 줘. `want + 목적어 + gone` 의 5형식. ≈ Let me know if you'd like those removed as well, Just tell me if those should go too. [→ daily](../../daily/2026-10-08/new-expressions.md)
+- **Say so if you want those gone too.** — 그것들도 없애고 싶으면 말해 줘. `want + 목적어 + gone` 의 5형식. ≈ Let me know if you'd like those removed as well, Just tell me if those should go too. [→ daily](../../daily/2026-10-08.md)
   - 예: The Orca app itself stays; say so if you want those gone too.
-- **Now the frontend logic.** — 이제 프런트 로직 차례. `Now + 명사구` 만으로 다음 단계를 알린다. ≈ Next up: the frontend logic, On to the frontend. [→ daily](../../daily/2026-10-08/new-expressions.md)
+- **Now the frontend logic.** — 이제 프런트 로직 차례. `Now + 명사구` 만으로 다음 단계를 알린다. ≈ Next up: the frontend logic, On to the frontend. [→ daily](../../daily/2026-10-08.md)
   - 예: Now the docs for the 8th reply, while tests run.
-- **let the result decide** — 결과가 정하게 두다. `let + 목적어 + 원형`, 결정의 주어가 사람이 아니라 결과. ≈ go with whatever the test shows, defer to the evidence. ↔ go with your gut. [→ daily](../../daily/2026-10-09/new-expressions.md)
+- **let the result decide** — 결과가 정하게 두다. `let + 목적어 + 원형`, 결정의 주어가 사람이 아니라 결과. ≈ go with whatever the test shows, defer to the evidence. ↔ go with your gut. [→ daily](../../daily/2026-10-09.md)
   - 예: Sketch both layouts and let the result decide.
-- **so this never showed at home** — 그래서 집에서는 한 번도 드러나지 않았다. 목적어 없는 `show` 는 "눈에 띄다". ≈ so we never saw it locally, so it never surfaced in dev. ↔ it showed up right away. [→ daily](../../daily/2026-10-09/new-expressions.md)
+- **so this never showed at home** — 그래서 집에서는 한 번도 드러나지 않았다. 목적어 없는 `show` 는 "눈에 띄다". ≈ so we never saw it locally, so it never surfaced in dev. ↔ it showed up right away. [→ daily](../../daily/2026-10-09.md)
   - 예: The home mock already returns point order, so this never showed at home.
-- **If you would prefer it last, say so.** — 맨 뒤에 두는 편이 좋으면 말해 달라. `prefer + 목적어 + 보어`, `so` 는 앞 절 전체를 받는다. ≈ Let me know if you'd rather have it at the end, Should you prefer it last, I can change it. [→ daily](../../daily/2026-10-09/new-expressions.md)
+- **If you would prefer it last, say so.** — 맨 뒤에 두는 편이 좋으면 말해 달라. `prefer + 목적어 + 보어`, `so` 는 앞 절 전체를 받는다. ≈ Let me know if you'd rather have it at the end, Should you prefer it last, I can change it. [→ daily](../../daily/2026-10-09.md)
   - 예: The image belongs to no point, so it sorts first; if you would prefer it last, say so.
-- **Nothing to re-copy.** — 다시 복사할 것은 없다. `There is` 를 뺀 조각문 `Nothing to + 동사`. ≈ No need to copy anything again, No further action is required on your side. [→ daily](../../daily/2026-10-09/new-expressions.md)
+- **Nothing to re-copy.** — 다시 복사할 것은 없다. `There is` 를 뺀 조각문 `Nothing to + 동사`. ≈ No need to copy anything again, No further action is required on your side. [→ daily](../../daily/2026-10-09.md)
   - 예: Nothing to re-copy; the fix is frontend-only.
-- **is dropped on the floor** — (받아 놓고) 그냥 버려진다. 바닥에 떨어뜨린다는 그림 그대로다. ≈ goes unused, is discarded, falls through the cracks. ↔ is put to use. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **is dropped on the floor** — (받아 놓고) 그냥 버려진다. 바닥에 떨어뜨린다는 그림 그대로다. ≈ goes unused, is discarded, falls through the cracks. ↔ is put to use. [→ daily](../../daily/2026-10-10.md)
   - 예: A meaningful amount of already-delivered data is dropped on the floor.
-- **X is in; Y is out** — X 는 범위 안, Y 는 범위 밖. 부사 `in`/`out` 이 보어로 쓰여 "채택됐다/제외됐다"를 뜻한다. ≈ is in scope / is out of scope, made the cut / didn't make the cut, is on the table / is off the table. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **X is in; Y is out** — X 는 범위 안, Y 는 범위 밖. 부사 `in`/`out` 이 보어로 쓰여 "채택됐다/제외됐다"를 뜻한다. ≈ is in scope / is out of scope, made the cut / didn't make the cut, is on the table / is off the table. [→ daily](../../daily/2026-10-10.md)
   - 예: Comparisons the user defines by hand are in; anything that reads as an official verdict is out until an office contract exists.
-- **lean on X for Y** — Y 를 X 에 기대다. `depend on` 과 뜻은 같고 몸을 기댄다는 그림이 남아 있어 "자기 것을 따로 두지 않고 빌려 쓴다"는 어감이 난다. ≈ depend on X for Y, piggyback on X, draw Y from X. ↔ keep their own copy of Y. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **lean on X for Y** — Y 를 X 에 기대다. `depend on` 과 뜻은 같고 몸을 기댄다는 그림이 남아 있어 "자기 것을 따로 두지 않고 빌려 쓴다"는 어감이 난다. ≈ depend on X for Y, piggyback on X, draw Y from X. ↔ keep their own copy of Y. [→ daily](../../daily/2026-10-10.md)
   - 예: pm_planning, storage and tttm lean on sem_list for their roster.
-- **link dead-ends in both directions** — 양방향 모두 링크가 끊긴 막다른 곳. `dead end` 는 막다른 길. 명사 앞에 `link` 를 붙여 무엇이 막혔는지 밝혔고 `in both directions` 로 들어오는 쪽과 나가는 쪽을 한꺼번에 말했다. ≈ isolated pages, islands, nothing links in or out. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **link dead-ends in both directions** — 양방향 모두 링크가 끊긴 막다른 곳. `dead end` 는 막다른 길. 명사 앞에 `link` 를 붙여 무엇이 막혔는지 밝혔고 `in both directions` 로 들어오는 쪽과 나가는 쪽을 한꺼번에 말했다. ≈ isolated pages, islands, nothing links in or out. [→ daily](../../daily/2026-10-10.md)
   - 예: TTTM, 라이브 알람, 스토리지 and 디바이스 통계 are link dead-ends in both directions under the current policy.
-- **rides in the beacon URL** — 비콘 URL 에 실려 간다. `ride in/on` 은 탈것에 타고 간다는 말이라 "새 자리를 만들지 않고 얹혀 간다"는 뜻이 된다. ≈ is carried in the URL, piggybacks on the request, is encoded in the path. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **rides in the beacon URL** — 비콘 URL 에 실려 간다. `ride in/on` 은 탈것에 타고 간다는 말이라 "새 자리를 만들지 않고 얹혀 간다"는 뜻이 된다. ≈ is carried in the URL, piggybacks on the request, is encoded in the path. [→ daily](../../daily/2026-10-10.md)
   - 예: The tool family rides in the beacon URL and no index field was added.
-- **fell off before triage finished** — 분류·대응이 끝나기 전에 (목록에서) 떨어져 나갔다. `fall off` 는 목록이나 창의 끝으로 밀려 빠진다는 뜻(`fall off the first page`). `triage` 는 응급실 분류에서 온 말로 들어온 문제의 급한 순서를 가리는 일이다. ≈ scrolled out of view, expired too early, aged out of the window. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **fell off before triage finished** — 분류·대응이 끝나기 전에 (목록에서) 떨어져 나갔다. `fall off` 는 목록이나 창의 끝으로 밀려 빠진다는 뜻(`fall off the first page`). `triage` 는 응급실 분류에서 온 말로 들어온 문제의 급한 순서를 가리는 일이다. ≈ scrolled out of view, expired too early, aged out of the window. [→ daily](../../daily/2026-10-10.md)
   - 예: The window was widened from 10 to 20 minutes because alarms fell off before triage finished.
-- **designing is a given** — 디자인을 한다는 것은 당연한 전제다. `a given` 은 과거분사가 명사로 굳은 말로 "따질 필요 없이 주어진 조건"이다. ≈ goes without saying, is non-negotiable, is taken for granted. ↔ is up for debate. [→ daily](../../daily/2026-10-10/new-expressions.md)
+- **designing is a given** — 디자인을 한다는 것은 당연한 전제다. `a given` 은 과거분사가 명사로 굳은 말로 "따질 필요 없이 주어진 조건"이다. ≈ goes without saying, is non-negotiable, is taken for granted. ↔ is up for debate. [→ daily](../../daily/2026-10-10.md)
   - 예: Decide the treatment; designing is a given.
-- **doubles as** — ~을 겸한다, ~ 구실도 한다. `double as B` 는 "A 이면서 B 로도 쓰인다"는 뜻이다. ≈ also serves as, works as … too, does double duty as. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **doubles as** — ~을 겸한다, ~ 구실도 한다. `double as B` 는 "A 이면서 B 로도 쓰인다"는 뜻이다. ≈ also serves as, works as … too, does double duty as. [→ daily](../../daily/2026-10-11.md)
   - 예: The PSD noise floor doubles as a free per-image tool-noise monitor.
-- **match or beat** — ~와 맞먹거나 앞선다. 동사 둘을 `or` 로 묶어 "최소한 동급"이라는 뜻을 두 단어로 끝낸다. ≈ is on par with or better than, is at least as good as, holds its own against. ↔ falls short of. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **match or beat** — ~와 맞먹거나 앞선다. 동사 둘을 `or` 로 묶어 "최소한 동급"이라는 뜻을 두 단어로 끝낸다. ≈ is on par with or better than, is at least as good as, holds its own against. ↔ falls short of. [→ daily](../../daily/2026-10-11.md)
   - 예: Design-based offline creation is reported to match or beat expert on-tool recipes.
-- **we are only just scratching the surface** — 이제 겨우 겉만 긁었다. 표면을 긁기만 하고 속은 못 팠다는 관용구다. ≈ we've barely begun, there is much left to explore, this is the tip of the iceberg. ↔ it is a solved problem. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **we are only just scratching the surface** — 이제 겨우 겉만 긁었다. 표면을 긁기만 하고 속은 못 팠다는 관용구다. ≈ we've barely begun, there is much left to explore, this is the tip of the iceberg. ↔ it is a solved problem. [→ daily](../../daily/2026-10-11.md)
   - 예: Some may say that it is a solved problem, while others argue that we are only just scratching the surface.
-- **work outward** — (한 점에서) 바깥으로 넓혀 간다. `work + 방향 부사` 는 "그 방향으로 차근차근 해 나간다"는 뜻이다(`work backward`, `work down the list`). 원문은 전체에서 좁혀 들어가는 길의 반대, 곧 이미 아는 lot 이나 장비에서 시작하는 길을 가리킨다. ≈ expand from there, branch out from, trace outward from. ↔ drill down. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **work outward** — (한 점에서) 바깥으로 넓혀 간다. `work + 방향 부사` 는 "그 방향으로 차근차근 해 나간다"는 뜻이다(`work backward`, `work down the list`). 원문은 전체에서 좁혀 들어가는 길의 반대, 곧 이미 아는 lot 이나 장비에서 시작하는 길을 가리킨다. ≈ expand from there, branch out from, trace outward from. ↔ drill down. [→ daily](../../daily/2026-10-11.md)
   - 예: Start from a known lot or tool and work outward.
-- **available off the shelf** — 기성품으로 바로 쓴다. 가게 선반에서 집어 오면 된다는 말이다. ≈ built in, out of the box, ready-made. ↔ custom-built. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **available off the shelf** — 기성품으로 바로 쓴다. 가게 선반에서 집어 오면 된다는 말이다. ≈ built in, out of the box, ready-made. ↔ custom-built. [→ daily](../../daily/2026-10-11.md)
   - 예: LTTB downsampling, shared cursors and cross-chart zoom/brush are all available off the shelf in ECharts.
-- **pointed the same way** — 같은 쪽을 가리켰다. 증거를 화살표처럼 말한다. ≈ was consistent with this, told the same story, supported the same conclusion. ↔ pointed the other way. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **pointed the same way** — 같은 쪽을 가리켰다. 증거를 화살표처럼 말한다. ≈ was consistent with this, told the same story, supported the same conclusion. ↔ pointed the other way. [→ daily](../../daily/2026-10-11.md)
   - 예: Preliminary validation with physicians pointed the same way.
-- **is light by comparison** — 그에 비하면 가벼운 편이다. `by comparison` 은 문장 끝에 붙어 "앞에 든 것과 견주면"이라는 뜻이 된다. ≈ is lenient next to that, is modest in comparison, sets a lower bar. ↔ is strict by comparison. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **is light by comparison** — 그에 비하면 가벼운 편이다. `by comparison` 은 문장 끝에 붙어 "앞에 든 것과 견주면"이라는 뜻이 된다. ≈ is lenient next to that, is modest in comparison, sets a lower bar. ↔ is strict by comparison. [→ daily](../../daily/2026-10-11.md)
   - 예: Our "3 substantive reviews" before granting approval rights is light by comparison.
-- **is ours to design from scratch** — 우리가 맨바닥에서 설계할 몫이다. `be + 소유대명사 + to 부정사` 는 "그 일은 ~의 몫"이라는 구문이다(`It's yours to keep`, `The decision is theirs to make`). `from scratch` 는 출발선에서, 곧 아무것도 없는 데서. 책임이 누구에게 있는지와 일이 얼마나 큰지를 한 번에 전한다. ≈ we'll have to define it ourselves, there is no template to follow, it falls to us to. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **is ours to design from scratch** — 우리가 맨바닥에서 설계할 몫이다. `be + 소유대명사 + to 부정사` 는 "그 일은 ~의 몫"이라는 구문이다(`It's yours to keep`, `The decision is theirs to make`). `from scratch` 는 출발선에서, 곧 아무것도 없는 데서. 책임이 누구에게 있는지와 일이 얼마나 큰지를 한 번에 전한다. ≈ we'll have to define it ourselves, there is no template to follow, it falls to us to. [→ daily](../../daily/2026-10-11.md)
   - 예: No scheme I checked requires it; that requirement is ours to design from scratch.
-- **is back to what it was** — 원래대로 돌아왔다. `what it was` 는 "전에 그러했던 상태"다. ≈ is back to normal, has been restored, is clean again. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **is back to what it was** — 원래대로 돌아왔다. `what it was` 는 "전에 그러했던 상태"다. ≈ is back to normal, has been restored, is clean again. [→ daily](../../daily/2026-10-11.md)
   - 예: I deleted it; `git status` is back to what it was.
-- **Your angle: EFFICIENCY ONLY.** — 네가 볼 관점은 효율 하나다. `angle` 은 "사안을 보는 각도"다. ≈ your focus is, purely from the efficiency side, your remit is limited to. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **Your angle: EFFICIENCY ONLY.** — 네가 볼 관점은 효율 하나다. `angle` 은 "사안을 보는 각도"다. ≈ your focus is, purely from the efficiency side, your remit is limited to. [→ daily](../../daily/2026-10-11.md)
   - 예: Your angle is efficiency only: flag wasted work the diff introduces.
-- **(a Map keyed once) would do** — ~면 충분하다. 이때 `do` 는 "충분하다, 쓸 만하다"는 자동사다(`That will do`, `Any pen will do`). `would` 를 쓰면 "그렇게 했더라면 됐을 텐데"라는 가정이 실려서 리뷰 지적에 어울린다. ≈ would be enough, would suffice, is all you need. ↔ won't cut it. [→ daily](../../daily/2026-10-11/new-expressions.md)
+- **(a Map keyed once) would do** — ~면 충분하다. 이때 `do` 는 "충분하다, 쓸 만하다"는 자동사다(`That will do`, `Any pen will do`). `would` 를 쓰면 "그렇게 했더라면 됐을 텐데"라는 가정이 실려서 리뷰 지적에 어울린다. ≈ would be enough, would suffice, is all you need. ↔ won't cut it. [→ daily](../../daily/2026-10-11.md)
   - 예: The code scans the array inside a loop where a Map keyed once would do.
-- **is waiting on (X)** — ~이 끝나기를 기다리며 멈춰 있다. `wait for` 와 달리 "그게 와야 내가 움직인다"는 의존을 담는다. ≈ is blocked on, is pending, depends on. ↔ is unblocked. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **is waiting on (X)** — ~이 끝나기를 기다리며 멈춰 있다. `wait for` 와 달리 "그게 와야 내가 움직인다"는 의존을 담는다. ≈ is blocked on, is pending, depends on. ↔ is unblocked. [→ daily](../../daily/2026-10-12.md)
   - 예: The navigation regrouping is waiting on VeritySEM and Provision onboarding.
-- **(X) is the wrong tool** — ~은 이 문제에 맞는 도구가 아니다. 방법이 나쁘다는 말이 아니라 이 일에 안 맞는다는 판정이다. ≈ is not a good fit for, is overkill for. ↔ is the right tool for the job. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **(X) is the wrong tool** — ~은 이 문제에 맞는 도구가 아니다. 방법이 나쁘다는 말이 아니라 이 일에 안 맞는다는 판정이다. ≈ is not a good fit for, is overkill for. ↔ is the right tool for the job. [→ daily](../../daily/2026-10-12.md)
   - 예: Machine learning is the wrong tool here, because the question is variance decomposition and no labels exist.
-- **two more turned up in (X)** — ~에서 두 건이 더 나왔다. `turn up` 은 예상 밖의 것이 불쑥 나타난다는 뜻이고 주어가 발견된 쪽이다. ≈ surfaced, showed up, came to light. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **two more turned up in (X)** — ~에서 두 건이 더 나왔다. `turn up` 은 예상 밖의 것이 불쑥 나타난다는 뜻이고 주어가 발견된 쪽이다. ≈ surfaced, showed up, came to light. [→ daily](../../daily/2026-10-12.md)
   - 예: Citations are stripped in 18 files; two more turned up in `.scratch/` tickets, so I'm clearing those too.
-- **Say if you want that pass.** — 그 작업도 한 바퀴 돌릴지 말씀해 주세요. `pass` 는 전체를 한 차례 훑는 작업 단위다. ≈ Let me know if you'd like me to go through them, Want me to do that sweep? [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **Say if you want that pass.** — 그 작업도 한 바퀴 돌릴지 말씀해 주세요. `pass` 는 전체를 한 차례 훑는 작업 단위다. ≈ Let me know if you'd like me to go through them, Want me to do that sweep? [→ daily](../../daily/2026-10-12.md)
   - 예: Each mention would need checking by hand. Say if you want that pass.
-- **Fix is in** — 수정 넣었음. 관사를 뗀 메모 문체이고 `in` 은 코드에 들어갔다는 뜻이다. 일상 숙어 `the fix is in`(짜고 치는 판)과 헷갈리지 않게 개발 맥락에서만 쓴다. ≈ The fix has landed, Patched, I've applied the fix. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **Fix is in** — 수정 넣었음. 관사를 뗀 메모 문체이고 `in` 은 코드에 들어갔다는 뜻이다. 일상 숙어 `the fix is in`(짜고 치는 판)과 헷갈리지 않게 개발 맥락에서만 쓴다. ≈ The fix has landed, Patched, I've applied the fix. [→ daily](../../daily/2026-10-12.md)
   - 예: Fix is in; now checking in the browser that every tool name shows on the heatmap.
-- **(64 sender threads) pile up** — (스레드·요청·일이) 쌓인다. 치우는 속도보다 들어오는 속도가 빠른 그림이다. ≈ back up, accumulate, queue up. ↔ drain. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **(64 sender threads) pile up** — (스레드·요청·일이) 쌓인다. 치우는 속도보다 들어오는 속도가 빠른 그림이다. ≈ back up, accumulate, queue up. ↔ drain. [→ daily](../../daily/2026-10-12.md)
   - 예: Office cube I/O hangs and 64 sender threads pile up.
-- **the graph view just goes dark** — 그래프 화면이 에러 없이 꺼진다. `go dark` 는 신호·출력이 끊기는 것이다. ≈ silently stops working, goes blank. ↔ comes back up. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **the graph view just goes dark** — 그래프 화면이 에러 없이 꺼진다. `go dark` 는 신호·출력이 끊기는 것이다. ≈ silently stops working, goes blank. ↔ comes back up. [→ daily](../../daily/2026-10-12.md)
   - 예: The TypeError is swallowed as a one-time warning, so the graph view just goes dark.
-- **removes the trap** — (다음 사람이 밟을) 함정을 없앤다. 코드 리뷰에서 `trap` 은 당장은 멀쩡하지만 나중에 걸려 넘어질 코드다. ≈ closes the pitfall, defuses the footgun, makes it harder to get wrong. [→ daily](../../daily/2026-10-12/new-expressions.md)
+- **removes the trap** — (다음 사람이 밟을) 함정을 없앤다. 코드 리뷰에서 `trap` 은 당장은 멀쩡하지만 나중에 걸려 넘어질 코드다. ≈ closes the pitfall, defuses the footgun, makes it harder to get wrong. [→ daily](../../daily/2026-10-12.md)
   - 예: A plain truthiness check with updated stubs removes the trap.
-- **the scope needs choosing carefully** — 범위를 신중하게 골라야 한다. `need + -ing` 는 `need to be p.p.` 의 짧은 꼴. ≈ the scope needs to be chosen carefully, we should be careful about scope. ↔ the scope is obvious. [→ daily](../../daily/2026-10-13/new-expressions.md)
+- **the scope needs choosing carefully** — 범위를 신중하게 골라야 한다. `need + -ing` 는 `need to be p.p.` 의 짧은 꼴. ≈ the scope needs to be chosen carefully, we should be careful about scope. ↔ the scope is obvious. [→ daily](../../daily/2026-10-13.md)
   - 예: One version of this idea is something you rejected last week, so the scope needs choosing carefully.
-- **The lookup is back.** — 조사 결과가 돌아왔다. 결과·응답에도 `be back` 을 쓴다. ≈ The results are in, I've got the findings. ↔ The lookup is still running. [→ daily](../../daily/2026-10-13/new-expressions.md)
+- **The lookup is back.** — 조사 결과가 돌아왔다. 결과·응답에도 `be back` 을 쓴다. ≈ The results are in, I've got the findings. ↔ The lookup is still running. [→ daily](../../daily/2026-10-13.md)
   - 예: The lookup is back, and it doesn't change the Round 1 questions.
-- **is where the real cost of this page is** — 진짜 비용이 몰린 곳. `X is where Y is` 로 초점을 짚는다. ≈ is the expensive part, is where the budget goes. ↔ is essentially free. [→ daily](../../daily/2026-10-13/new-expressions.md)
+- **is where the real cost of this page is** — 진짜 비용이 몰린 곳. `X is where Y is` 로 초점을 짚는다. ≈ is the expensive part, is where the budget goes. ↔ is essentially free. [→ daily](../../daily/2026-10-13.md)
   - 예: The tools section is cheap; the recipe section is where the real cost of this page is.
-- **one click instead of zero** — 0번이 아니라 1번. 작은 안의 불편을 숫자 하나로 정직하게. ≈ one extra click, a single click away. [→ daily](../../daily/2026-10-13/new-expressions.md)
+- **one click instead of zero** — 0번이 아니라 1번. 작은 안의 불편을 숫자 하나로 정직하게. ≈ one extra click, a single click away. [→ daily](../../daily/2026-10-13.md)
   - 예: The cheaper option still gets you there, as one click instead of zero.
-- **move only if someone asks** — 요청이 있을 때만 옮긴다. YAGNI 의 구어형. ≈ revisit when there's demand, cross that bridge when we come to it. ↔ build it up front. [→ daily](../../daily/2026-10-13/new-expressions.md)
+- **move only if someone asks** — 요청이 있을 때만 옮긴다. YAGNI 의 구어형. ≈ revisit when there's demand, cross that bridge when we come to it. ↔ build it up front. [→ daily](../../daily/2026-10-13.md)
   - 예: I'd start with localStorage and move only if someone asks.
-- **I read your order literally** — 말씀하신 순서를 글자 그대로 따랐다. 해석을 보태지 않았으니 빠진 것이 있을 수 있다는 책임 정리. ≈ I took you at your word. ↔ I read between the lines. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **I read your order literally** — 말씀하신 순서를 글자 그대로 따랐다. 해석을 보태지 않았으니 빠진 것이 있을 수 있다는 책임 정리. ≈ I took you at your word. ↔ I read between the lines. [→ daily](../../daily/2026-10-14.md)
   - 예: I read your order literally, so the alarm-response clip is not in this cut.
-- **out of context** — 앞뒤가 바뀌어 맥락에서 떨어져 나온. 자막·인용에 쓴다. ≈ reads oddly now, no longer fits. ↔ in context. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **out of context** — 앞뒤가 바뀌어 맥락에서 떨어져 나온. 자막·인용에 쓴다. ≈ reads oddly now, no longer fits. ↔ in context. [→ daily](../../daily/2026-10-14.md)
   - 예: The cube subtitle is now out of context, since it follows Search Around instead of a failed correction.
-- **if it reads oddly** — 읽기에 어색하면. 글이 주어인 자동사 `read`(reads well / oddly). ≈ if it sounds off. ↔ if it reads fine as is. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **if it reads oddly** — 읽기에 어색하면. 글이 주어인 자동사 `read`(reads well / oddly). ≈ if it sounds off. ↔ if it reads fine as is. [→ daily](../../daily/2026-10-14.md)
   - 예: Change `IMAGE_SUBTITLE` at the top of the file if it reads oddly.
-- **spilled out of the tag and ran underneath** — 텍스트가 상자를 넘쳐 다른 요소 밑으로 깔렸다. 액체 은유 + 글줄이 달린다. ≈ overflowed the tag, bled into the next column. ↔ stayed inside its tag. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **spilled out of the tag and ran underneath** — 텍스트가 상자를 넘쳐 다른 요소 밑으로 깔렸다. 액체 은유 + 글줄이 달린다. ≈ overflowed the tag, bled into the next column. ↔ stayed inside its tag. [→ daily](../../daily/2026-10-14.md)
   - 예: A 12-character ID spilled out of the tag and ran underneath the Slot tag.
-- **I skipped showing X; say so if you want it** — X 는 일부러 넣지 않았다, 원하면 말해 달라. `skip + -ing` 은 의도적 생략. ≈ I left X out on purpose. ↔ I went ahead and added X. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **I skipped showing X; say so if you want it** — X 는 일부러 넣지 않았다, 원하면 말해 달라. `skip + -ing` 은 의도적 생략. ≈ I left X out on purpose. ↔ I went ahead and added X. [→ daily](../../daily/2026-10-14.md)
   - 예: I skipped showing a `–` placeholder for a blank slot; say so if you want it.
-- **safe to ignore** — 무시해도 된다. `safe to + 동사` 는 그렇게 해도 위험하지 않다는 보증. ≈ harmless, can be disregarded. ↔ needs attention. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **safe to ignore** — 무시해도 된다. `safe to + 동사` 는 그렇게 해도 위험하지 않다는 보증. ≈ harmless, can be disregarded. ↔ needs attention. [→ daily](../../daily/2026-10-14.md)
   - 예: It is not part of the repo and is safe to ignore.
-- **the name tells you what it was** — 이름만 봐도 무엇이었는지 알 수 있다. 무생물 주어 `the name` 이 `tell` 한다. ≈ the name gives it away. ↔ the name doesn't say much. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **the name tells you what it was** — 이름만 봐도 무엇이었는지 알 수 있다. 무생물 주어 `the name` 이 `tell` 한다. ≈ the name gives it away. ↔ the name doesn't say much. [→ daily](../../daily/2026-10-14.md)
   - 예: That file is gone now, but the name tells you what it was.
-- **close that one by hand** — 그건 직접 닫아 달라. `by hand` 는 `manually` 의 구어. ≈ manually, on your end. ↔ let the script handle it. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **close that one by hand** — 그건 직접 닫아 달라. `by hand` 는 `manually` 의 구어. ≈ manually, on your end. ↔ let the script handle it. [→ daily](../../daily/2026-10-14.md)
   - 예: If a dead tab is still showing in your main window, close that one by hand.
-- **this kind of thing** — 이런 종류의 일. 범주를 뭉뚱그리는 구어. 격식에서는 tasks of this kind. ≈ tasks like this, stuff like this. [→ daily](../../daily/2026-10-14/new-expressions.md)
+- **this kind of thing** — 이런 종류의 일. 범주를 뭉뚱그리는 구어. 격식에서는 tasks of this kind. ≈ tasks like this, stuff like this. [→ daily](../../daily/2026-10-14.md)
   - 예: If you want me to do this kind of thing in future, grant Accessibility to Claude first.
-- **runs the other way** — 인과·흐름의 방향이 예상과 반대다. ≈ is the reverse, is flipped. ↔ runs the same way. [→ daily](../../daily/2026-10-15/new-expressions.md)
+- **runs the other way** — 인과·흐름의 방향이 예상과 반대다. ≈ is the reverse, is flipped. ↔ runs the same way. [→ daily](../../daily/2026-10-15.md)
   - 예: The most mature "ML on AFM" pattern in fabs runs the other way: AFM as label source for optical models.
-- **on the order of** — 대략 ~ 정도(자릿수가 그쯤). ≈ roughly, in the ballpark of. ↔ exactly. [→ daily](../../daily/2026-10-15/new-expressions.md)
+- **on the order of** — 대략 ~ 정도(자릿수가 그쯤). ≈ roughly, in the ballpark of. ↔ exactly. [→ daily](../../daily/2026-10-15.md)
   - 예: Interaction distance for Cu is on the order of 50 to 100 µm.
-- **a selling point** — 판매 포인트, 상대가 내세우는 장점(거리를 두는 뉘앙스). ≈ a headline feature, a draw. ↔ a drawback. [→ daily](../../daily/2026-10-15/new-expressions.md)
+- **a selling point** — 판매 포인트, 상대가 내세우는 장점(거리를 두는 뉘앙스). ≈ a headline feature, a draw. ↔ a drawback. [→ daily](../../daily/2026-10-15.md)
   - 예: Vendor text treats flat, background-free profiles as a selling point.
-- **at the root-cause depth rather than a bandaid** — 임시방편이 아니라 근본 원인 층에서 고쳤는가. ≈ addresses the cause, not the symptom. ↔ a stopgap. [→ daily](../../daily/2026-10-15/new-expressions.md)
+- **at the root-cause depth rather than a bandaid** — 임시방편이 아니라 근본 원인 층에서 고쳤는가. ≈ addresses the cause, not the symptom. ↔ a stopgap. [→ daily](../../daily/2026-10-15.md)
   - 예: Check whether each fix is at the root-cause depth rather than a bandaid.
-- **Now the fix — fleet downloader first.** — 이제 수정 차례, fleet downloader 부터. 동사 없이 대시로 순서를 알리는 구어(casual). ≈ Next up: …, On to the fix. [→ daily](../../daily/2026-10-15/new-expressions.md)
+- **Now the fix — fleet downloader first.** — 이제 수정 차례, fleet downloader 부터. 동사 없이 대시로 순서를 알리는 구어(casual). ≈ Next up: …, On to the fix. [→ daily](../../daily/2026-10-15.md)
   - 예: Now the fix — fleet downloader first, then the proxy client.
-- **Typical suspects:** — 흔히 의심할 만한 곳들(`the usual suspects` 를 비튼 말). ≈ Common places to look:. ↔ unlikely places. [→ daily](../../daily/2026-10-16/new-expressions.md)
+- **Typical suspects:** — 흔히 의심할 만한 곳들(`the usual suspects` 를 비튼 말). ≈ Common places to look:. ↔ unlikely places. [→ daily](../../daily/2026-10-16.md)
   - 예: Typical suspects: mean/σ/median math, number formatting, date formatting, and xlsx sheet building.
-- **There's a … page — that's the …** — ~가 있네요 — 그게 말씀하신 ~예요. 상대의 말을 코드 속 대상과 연결. ≈ That must be the …. ↔ That's not the … I'm looking for. [→ daily](../../daily/2026-10-16/new-expressions.md)
+- **There's a … page — that's the …** — ~가 있네요 — 그게 말씀하신 ~예요. 상대의 말을 코드 속 대상과 연결. ≈ That must be the …. ↔ That's not the … I'm looking for. [→ daily](../../daily/2026-10-16.md)
   - 예: There's a `/notices` page — that's the announcements board you meant.
-- **Now X, then Y.** — 이제 X, 그다음 Y(동사 뺀 진행 보고). ≈ Next up: X, then Y. [→ daily](../../daily/2026-10-16/new-expressions.md)
+- **Now X, then Y.** — 이제 X, 그다음 Y(동사 뺀 진행 보고). ≈ Next up: X, then Y. [→ daily](../../daily/2026-10-16.md)
   - 예: Now the tests, then the docs.
-- **Refuse to give up.** — 포기를 거절하라. `Don't give up` 보다 의지가 센 명령문. [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **Refuse to give up.** — 포기를 거절하라. `Don't give up` 보다 의지가 센 명령문. [→ daily](../../daily/2026-10-17.md)
   - 예: Spend disproportionate effort here: be aggressive, be creative, and refuse to give up.
-- **a debugging superpower** — 디버깅의 비장의 무기. 대시 뒤에 붙여 결론을 한마디로 찍는다. [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **a debugging superpower** — 디버깅의 비장의 무기. 대시 뒤에 붙여 결론을 한마디로 찍는다. [→ daily](../../daily/2026-10-17.md)
   - 예: A 2-second deterministic loop is tight — a debugging superpower.
-- **the hypothesis is a vibe** — 검증할 예측이 없는 가설은 그냥 느낌이다(구어 `vibe`). [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **the hypothesis is a vibe** — 검증할 예측이 없는 가설은 그냥 느낌이다(구어 `vibe`). [→ daily](../../daily/2026-10-17.md)
   - 예: If you cannot state the prediction, the hypothesis is a vibe — discard or sharpen it.
-- **Cheap checkpoint, big time saver.** — 작은 확인, 큰 시간 절약. 동사 없는 대구 슬로건. [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **Cheap checkpoint, big time saver.** — 작은 확인, 큰 시간 절약. 동사 없는 대구 슬로건. [→ daily](../../daily/2026-10-17.md)
   - 예: Show the ranked list to the user before testing — cheap checkpoint, big time saver.
-- **if the user is AFK** — 자리 비움(away from keyboard). 격식 글에서는 `unavailable`. [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **if the user is AFK** — 자리 비움(away from keyboard). 격식 글에서는 `unavailable`. [→ daily](../../daily/2026-10-17.md)
   - 예: Don't block on it — proceed with your ranking if the user is AFK.
-- **Both server exits are my own shutdown.** — 두 서버 종료는 내가 한 것이다(이상 징후를 먼저 해명). [→ daily](../../daily/2026-10-17/new-expressions.md)
+- **Both server exits are my own shutdown.** — 두 서버 종료는 내가 한 것이다(이상 징후를 먼저 해명). [→ daily](../../daily/2026-10-17.md)
   - 예: Both server exits are my own shutdown, not crashes.
 
 ## 2026-10-18
-- **Lazy means efficient, not careless.** — 게으름은 효율이지 대충이 아니다. `X means Y, not Z` 로 단어를 재정의하는 틀. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **Lazy means efficient, not careless.** — 게으름은 효율이지 대충이 아니다. `X means Y, not Z` 로 단어를 재정의하는 틀. [→ daily](../../daily/2026-10-18.md)
   - 예: Lazy means efficient, not careless; the goal is less code, not less care.
-- **been paged at 3am for one** — 그런 것 때문에 새벽 3시에 온콜 호출을 받아 봤다. `get paged` = 알림으로 불려 나가다. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **been paged at 3am for one** — 그런 것 때문에 새벽 3시에 온콜 호출을 받아 봤다. `get paged` = 알림으로 불려 나가다. [→ daily](../../daily/2026-10-18.md)
   - 예: I've been paged at 3am for a cache layer nobody needed, so I'm wary of adding one here.
-- **The best code is the code never written.** — 가장 좋은 코드는 애초에 안 쓴 코드. `never written` 은 관계사 생략 과거분사 수식. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **The best code is the code never written.** — 가장 좋은 코드는 애초에 안 쓴 코드. `never written` 은 관계사 생략 과거분사 수식. [→ daily](../../daily/2026-10-18.md)
   - 예: Before we add the retry wrapper, remember that the best code is the code never written.
-- **Look before you write** — 쓰기 전에 기존 코드를 먼저 찾아봐라. `Look before you leap` 의 변형. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **Look before you write** — 쓰기 전에 기존 코드를 먼저 찾아봐라. `Look before you leap` 의 변형. [→ daily](../../daily/2026-10-18.md)
   - 예: Look before you write; the helper you need is probably a few files over.
-- **the most common slop** — 가장 흔한 날림 코드. `slop` 은 불가산 비격식어. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **the most common slop** — 가장 흔한 날림 코드. `slop` 은 불가산 비격식어. [→ daily](../../daily/2026-10-18.md)
   - 예: Re-implementing a helper that already lives three files over is the most common slop I see in reviews.
-- **a reflex, not a research project** — 반사 동작이지 연구 과제가 아니다. 절차를 가볍게 넘기라는 대비. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **a reflex, not a research project** — 반사 동작이지 연구 과제가 아니다. 절차를 가볍게 넘기라는 대비. [→ daily](../../daily/2026-10-18.md)
   - 예: Checking for an existing helper should be a reflex, not a research project.
-- **Deletion over addition. Boring over clever.** — 더하기보다 빼기, 영리함보다 지루함. `X over Y` 선호 슬로건. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **Deletion over addition. Boring over clever.** — 더하기보다 빼기, 영리함보다 지루함. `X over Y` 선호 슬로건. [→ daily](../../daily/2026-10-18.md)
   - 예: Our review bar is simple: deletion over addition, boring over clever.
-- **Read fully, then be lazy.** — 다 읽고 나서 게을러져라. `A, then B` 로 순서를 못 박는 슬로건. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **Read fully, then be lazy.** — 다 읽고 나서 게을러져라. `A, then B` 로 순서를 못 박는 슬로건. [→ daily](../../daily/2026-10-18.md)
   - 예: Trace every caller first; read fully, then be lazy.
-- **The shortest path to done is the right path.** — 끝내는 데 가장 짧은 길이 옳은 길. `done` 을 명사로 쓴 격언. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **The shortest path to done is the right path.** — 끝내는 데 가장 짧은 길이 옳은 길. `done` 을 명사로 쓴 격언. [→ daily](../../daily/2026-10-18.md)
   - 예: Don't gold-plate the migration script; the shortest path to done is the right path.
-- **That is where the seconds go.** — 시간은 거기서 다 간다. 느린 원인을 짚으며 정상임을 알리는 구어. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **That is where the seconds go.** — 시간은 거기서 다 간다. 느린 원인을 짚으며 정상임을 알리는 구어. [→ daily](../../daily/2026-10-18.md)
   - 예: Each snapshot test builds a real 4000-lot payload; that is where the seconds go.
-- **the way it did before the link was added** — 링크가 들어가기 전에 그랬던 것처럼. 되돌림 보고에서 원래 상태를 가리킨다. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **the way it did before the link was added** — 링크가 들어가기 전에 그랬던 것처럼. 되돌림 보고에서 원래 상태를 가리킨다. [→ daily](../../daily/2026-10-18.md)
   - 예: The column now shows just the ID, the way it did before the link was added.
-- **changes how you get there, not who can get in** — 경로만 바뀌고 권한은 안 바뀐다. 간접의문문 두 개의 대비. [→ daily](../../daily/2026-10-18/new-expressions.md)
+- **changes how you get there, not who can get in** — 경로만 바뀌고 권한은 안 바뀐다. 간접의문문 두 개의 대비. [→ daily](../../daily/2026-10-18.md)
   - 예: Removing the button changes how you get there, not who can get in.
-- **When X genuinely wins: …** — X 가 정말로 나은 경우. 한쪽을 편든 뒤 반대쪽 조건을 공정하게 덧붙이는 소제목. ≈ The case for X:. [→ daily](../../daily/2026-10-19/new-expressions.md)
+- **When X genuinely wins: …** — X 가 정말로 나은 경우. 한쪽을 편든 뒤 반대쪽 조건을 공정하게 덧붙이는 소제목. ≈ The case for X:. [→ daily](../../daily/2026-10-19.md)
   - 예: When disk genuinely wins: memory pressure, not correctness.
-- **handed to you the moment it downloads, then dropped** — 내려받는 순간 넘겨지고 곧 버려진다. `the moment S V` = as soon as. [→ daily](../../daily/2026-10-19/new-expressions.md)
+- **handed to you the moment it downloads, then dropped** — 내려받는 순간 넘겨지고 곧 버려진다. `the moment S V` = as soon as. [→ daily](../../daily/2026-10-19.md)
   - 예: Each file is handed to your callback the moment it downloads, then dropped.
-- **a caller who hasn't done this math** — 이 계산을 따져 보지 않은 호출자. 안전 기본값의 존재 이유를 사람 중심으로 말한다. `do the math` = 따져 보다. [→ daily](../../daily/2026-10-19/new-expressions.md)
+- **a caller who hasn't done this math** — 이 계산을 따져 보지 않은 호출자. 안전 기본값의 존재 이유를 사람 중심으로 말한다. `do the math` = 따져 보다. [→ daily](../../daily/2026-10-19.md)
   - 예: The defaults exist to give a caller who hasn't done this math a safe result on the shared host.
-- **edit the fleet without a code deploy** — 코드 배포 없이 대상 목록을 고친다. `a deploy` 는 명사. ↔ hard-coded. [→ daily](../../daily/2026-10-19/new-expressions.md)
+- **edit the fleet without a code deploy** — 코드 배포 없이 대상 목록을 고친다. `a deploy` 는 명사. ↔ hard-coded. [→ daily](../../daily/2026-10-19.md)
   - 예: The host list is re-read every run, so you can edit the fleet without a code deploy.
-- **Either is allowed.** — 둘 다 가능합니다. 선택지 두 개를 나열한 뒤 어느 쪽도 막혀 있지 않다고 짧게 확인해 줄 때. ≈ Either works.. ↔ Neither is acceptable.. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **Either is allowed.** — 둘 다 가능합니다. 선택지 두 개를 나열한 뒤 어느 쪽도 막혀 있지 않다고 짧게 확인해 줄 때. ≈ Either works.. ↔ Neither is acceptable.. [→ daily](../../daily/2026-10-20.md)
   - 예: You can use a separate app or scale up the current host; either is allowed.
-- **What breaks if …?** — …라면 무엇이 깨지나?. 가정이 어긋났을 때 무엇이 깨지는지 실패 모드를 물을 때. ≈ What goes wrong if …?. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **What breaks if …?** — …라면 무엇이 깨지나?. 가정이 어긋났을 때 무엇이 깨지는지 실패 모드를 물을 때. ≈ What goes wrong if …?. [→ daily](../../daily/2026-10-20.md)
   - 예: What breaks if the FTP server doesn't support directory rename?
-- **where the ceiling is** — 상한이 어디에 걸리는지. 처리량·동시성의 상한이 어디서 걸리는지 물을 때. ≈ the upper bound. ↔ the floor. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **where the ceiling is** — 상한이 어디에 걸리는지. 처리량·동시성의 상한이 어디서 걸리는지 물을 때. ≈ the upper bound. ↔ the floor. [→ daily](../../daily/2026-10-20.md)
   - 예: Tell me where the ceiling is: the server's session limit or our CPU.
-- **No restating the handoff.** — 인수인계 문서 내용을 되풀이하지 마세요. 이미 아는 내용을 요약하지 말고 새 판단만 달라고 할 때. ≈ Skip the recap.. ↔ Start with a summary.. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **No restating the handoff.** — 인수인계 문서 내용을 되풀이하지 마세요. 이미 아는 내용을 요약하지 말고 새 판단만 달라고 할 때. ≈ Skip the recap.. ↔ Start with a summary.. [→ daily](../../daily/2026-10-20.md)
   - 예: Numbered findings only. No restating the original proposal.
-- **from your boss's point of view** — 상사 입장에서 보면. 문서 구성을 읽을 사람 입장에 맞췄다고 설명할 때. ≈ through your manager's eyes. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **from your boss's point of view** — 상사 입장에서 보면. 문서 구성을 읽을 사람 입장에 맞췄다고 설명할 때. ≈ through your manager's eyes. [→ daily](../../daily/2026-10-20.md)
   - 예: From your boss's point of view, impact matters more than the tech stack.
-- **you went from building things to planning projects and training people** — 만드는 사람에서 과제를 기획하고 사람을 가르치는 사람으로 넘어갔다. 한 해 동안 역할이 어떻게 넓어졌는지 성장 서사로 한 문장에 담을 때. ≈ grew from X into Y. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **you went from building things to planning projects and training people** — 만드는 사람에서 과제를 기획하고 사람을 가르치는 사람으로 넘어갔다. 한 해 동안 역할이 어떻게 넓어졌는지 성장 서사로 한 문장에 담을 때. ≈ grew from X into Y. [→ daily](../../daily/2026-10-20.md)
   - 예: This year I went from building tools to planning projects and training other engineers.
-- **it prints cleanly and works in dark mode** — 인쇄해도 깔끔하고 다크 모드에서도 잘 보인다. 산출물. ≈ is print-friendly. [→ daily](../../daily/2026-10-20/new-expressions.md)
+- **it prints cleanly and works in dark mode** — 인쇄해도 깔끔하고 다크 모드에서도 잘 보인다. 산출물. ≈ is print-friendly. [→ daily](../../daily/2026-10-20.md)
   - 예: The report is one self-contained file; it prints cleanly and works in dark mode.
-- **it comes back if you widen the window again** — 기간을 다시 넓히면 되돌아온다. 사라졌던 상태가 조건이 돌아오면 되살아나는 동작을 설명할 때. ≈ it's restored when …. ↔ it's cleared for good. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **it comes back if you widen the window again** — 기간을 다시 넓히면 되돌아온다. 사라졌던 상태가 조건이 돌아오면 되살아나는 동작을 설명할 때. ≈ it's restored when …. ↔ it's cleared for good. [→ daily](../../daily/2026-10-21.md)
   - 예: The filter disappears when you switch tools, but it comes back if you return to the first one.
-- **were not looked at** — 살펴보지 않았다. 검토·확인하지 않은 항목을 담담하게 나열할 때. ≈ weren't checked. ↔ were reviewed. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **were not looked at** — 살펴보지 않았다. 검토·확인하지 않은 항목을 담담하게 나열할 때. ≈ weren't checked. ↔ were reviewed. [→ daily](../../daily/2026-10-21.md)
   - 예: Light theme and the mobile layout were not looked at this round.
-- **needed nothing, as you decided** — 결정하신 대로 손댈 게 없었다. 상대가 이미 정한 대로 손대지 않았다고 짧게 확인할 때. ≈ left as is. ↔ needed rework. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **needed nothing, as you decided** — 결정하신 대로 손댈 게 없었다. 상대가 이미 정한 대로 손대지 않았다고 짧게 확인할 때. ≈ left as is. ↔ needed rework. [→ daily](../../daily/2026-10-21.md)
   - 예: The retry logic needed nothing, as you decided in the last review.
-- **it scrolled fine** — 스크롤은 잘 됐다. 우려되는 점을 말하면서도 실제 체감은 문제없었다고 덧붙일 때. ≈ it ran smoothly. ↔ it stuttered / it lagged. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **it scrolled fine** — 스크롤은 잘 됐다. 우려되는 점을 말하면서도 실제 체감은 문제없었다고 덧붙일 때. ≈ it ran smoothly. ↔ it stuttered / it lagged. [→ daily](../../daily/2026-10-21.md)
   - 예: The table has no virtualisation, but it scrolled fine with two thousand rows.
-- **the scan never got past it** — 스캔이 그 지점을 넘어가지 못했다. 루프나 검색이 어떤 지점에서 멈춰 그 뒤를 처리하지 못한 원인을 설명할 때. ≈ got stuck on. ↔ ran to the end. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **the scan never got past it** — 스캔이 그 지점을 넘어가지 못했다. 루프나 검색이 어떤 지점에서 멈춰 그 뒤를 처리하지 못한 원인을 설명할 때. ≈ got stuck on. ↔ ran to the end. [→ daily](../../daily/2026-10-21.md)
   - 예: The parser hit a malformed row, and the import never got past it.
-- **write them out as full sentences** — 완전한 문장으로 풀어 쓰다. 압축된 메모·지시문을 사람에게 보낼 때 풀어 쓰라고 조언할 때. ≈ spell them out. ↔ boil them down. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **write them out as full sentences** — 완전한 문장으로 풀어 쓰다. 압축된 메모·지시문을 사람에게 보낼 때 풀어 쓰라고 조언할 때. ≈ spell them out. ↔ boil them down. [→ daily](../../daily/2026-10-21.md)
   - 예: Bullet fragments are fine in a checklist, but in an email you should write them out as full sentences.
-- **has R&D causing the harm when it's the one being harmed** — 피해를 입는 쪽인 R&D 를 피해를 주는 쪽으로 쓰고 있다. 문장의 주어·목적어가 뒤바뀐 실수를 짚어 줄 때. ≈ makes X the doer instead of the target. ↔ gets the roles right. [→ daily](../../daily/2026-10-21/new-expressions.md)
+- **has R&D causing the harm when it's the one being harmed** — 피해를 입는 쪽인 R&D 를 피해를 주는 쪽으로 쓰고 있다. 문장의 주어·목적어가 뒤바뀐 실수를 짚어 줄 때. ≈ makes X the doer instead of the target. ↔ gets the roles right. [→ daily](../../daily/2026-10-21.md)
   - 예: Your draft has the customer approving the change when they're the one asking for it.
-- **make the call and record it** — 직접 판단하고 그 판단을 기록해 둬라. 일을 맡기며 묻지 말고 정하되 근거는 남기라고 할 때. ≈ use your judgment. ↔ check with me first. [→ daily](../../daily/2026-10-22/new-expressions.md)
+- **make the call and record it** — 직접 판단하고 그 판단을 기록해 둬라. 일을 맡기며 묻지 말고 정하되 근거는 남기라고 할 때. ≈ use your judgment. ↔ check with me first. [→ daily](../../daily/2026-10-22.md)
   - 예: If the spec is unclear, make the call and record it in the report so I can review it later.
-- **Paperwork:** — 기록 정리(서류 작업). 보고서·리뷰 파일 갱신 같은 부수 작업을 따로 묶는 머리말. ≈ Bookkeeping:, Housekeeping:. [→ daily](../../daily/2026-10-22/new-expressions.md)
+- **Paperwork:** — 기록 정리(서류 작업). 보고서·리뷰 파일 갱신 같은 부수 작업을 따로 묶는 머리말. ≈ Bookkeeping:, Housekeeping:. [→ daily](../../daily/2026-10-22.md)
   - 예: Paperwork: the changelog and the ticket are both updated.
-- **Status: X are read; now Y-ing** — 상황: X 는 읽었고 지금은 Y 중. 끝난 것·진행 중·다음을 한 줄에 담는 진척 보고. ≈ Quick update:, Where I am:. [→ daily](../../daily/2026-10-22/new-expressions.md)
+- **Status: X are read; now Y-ing** — 상황: X 는 읽었고 지금은 Y 중. 끝난 것·진행 중·다음을 한 줄에 담는 진척 보고. ≈ Quick update:, Where I am:. [→ daily](../../daily/2026-10-22.md)
   - 예: Status: the logs are pulled; now matching them against the deploy times, then writing up the timeline.
-- **wiring it into (HardwareView)** — (HardwareView 에) 연결해 넣다. 만든 helper 를 실제 화면·모듈에 연결하는 단계를 말할 때(개발자 구어). ≈ hook it up to (회화), integrate it into (격식). ↔ unhook / decouple it from. [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **wiring it into (HardwareView)** — (HardwareView 에) 연결해 넣다. 만든 helper 를 실제 화면·모듈에 연결하는 단계를 말할 때(개발자 구어). ≈ hook it up to (회화), integrate it into (격식). ↔ unhook / decouple it from. [→ daily](../../daily/2026-10-23.md)
   - 예: The parser works on its own; next I'm wiring it into the upload handler.
-- **The card fix holds everywhere.** — 카드 수정이 어디서나 유지된다(다 잘 된다). 고친 것이 다른 조건에서도 깨지지 않았다고 확인 결과를 요약할 때. ≈ the fix works across the board (회화), the fix is robust to X (격식). ↔ the fix breaks down at … [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **The card fix holds everywhere.** — 카드 수정이 어디서나 유지된다(다 잘 된다). 고친 것이 다른 조건에서도 깨지지 않았다고 확인 결과를 요약할 때. ≈ the fix works across the board (회화), the fix is robust to X (격식). ↔ the fix breaks down at … [→ daily](../../daily/2026-10-23.md)
   - 예: I tried it on Safari and Firefox too, and the fix holds.
-- **Want me to fix it anyway?** — 그래도 고칠까요?. 손대지 않은 이유를 말한 뒤 그래도 할지 결정을 넘길 때(가벼운 업무 대화). ≈ Should I fix it regardless? (조금 격식), Shall I go ahead and fix it? (공손). [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **Want me to fix it anyway?** — 그래도 고칠까요?. 손대지 않은 이유를 말한 뒤 그래도 할지 결정을 넘길 때(가벼운 업무 대화). ≈ Should I fix it regardless? (조금 격식), Shall I go ahead and fix it? (공손). [→ daily](../../daily/2026-10-23.md)
   - 예: It only shows up on phones, so I left it — want me to fix it anyway?
-- **leave it as it is** — 그냥 그대로 둬. 제안받은 변경을 하지 말라고 짧게 답할 때(구어·채팅). ≈ leave it alone (회화), keep it as is (짧게), no change needed there (업무 문어). ↔ go ahead and change it. [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **leave it as it is** — 그냥 그대로 둬. 제안받은 변경을 하지 말라고 짧게 답할 때(구어·채팅). ≈ leave it alone (회화), keep it as is (짧게), no change needed there (업무 문어). ↔ go ahead and change it. [→ daily](../../daily/2026-10-23.md)
   - 예: The header looks fine on desktop, so let's leave it as it is.
-- **(the cards) drop below (the description)** — (카드가 설명 글) 아래로 내려간다. 반응형 레이아웃에서 요소가 다음 줄로 내려가는 모습을 묘사할 때. ≈ wrap onto the next line (텍스트에 자주), stack under (세로 배치 강조). ↔ sit beside / sit side by side. [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **(the cards) drop below (the description)** — (카드가 설명 글) 아래로 내려간다. 반응형 레이아웃에서 요소가 다음 줄로 내려가는 모습을 묘사할 때. ≈ wrap onto the next line (텍스트에 자주), stack under (세로 배치 강조). ↔ sit beside / sit side by side. [→ daily](../../daily/2026-10-23.md)
   - 예: On narrow screens the sidebar drops below the main content.
-- **Pushing and tearing down.** — 푸시하고 정리하는 중. 마무리 단계(푸시, 서버·환경 정리)를 진행 중이라고 짧게 알릴 때. ≈ cleaning up (평이), shutting everything down (회화). ↔ spin up / set up. [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **Pushing and tearing down.** — 푸시하고 정리하는 중. 마무리 단계(푸시, 서버·환경 정리)를 진행 중이라고 짧게 알릴 때. ≈ cleaning up (평이), shutting everything down (회화). ↔ spin up / set up. [→ daily](../../daily/2026-10-23.md)
   - 예: Tests are green; merging and tearing down the preview environment.
-- **one look at a few real rows would settle it** — 실제 행 몇 개만 보면 결론이 난다. 미해결 질문을 간단한 확인 한 번이면 정리된다고 제안할 때. ≈ a quick check would answer that (평이), that can be resolved by inspecting … (격식). [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **one look at a few real rows would settle it** — 실제 행 몇 개만 보면 결론이 난다. 미해결 질문을 간단한 확인 한 번이면 정리된다고 제안할 때. ≈ a quick check would answer that (평이), that can be resolved by inspecting … (격식). [→ daily](../../daily/2026-10-23.md)
   - 예: We keep guessing about the timezone; one look at the raw log would settle it.
-- **if it turns out to be common** — 그게 흔한 걸로 드러나면. 지금은 드문 경우라 두되 자주 생기면 대응하겠다고 조건을 걸 때. ≈ if it proves (to be) common (격식), if it keeps happening (회화). [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **if it turns out to be common** — 그게 흔한 걸로 드러나면. 지금은 드문 경우라 두되 자주 생기면 대응하겠다고 조건을 걸 때. ≈ if it proves (to be) common (격식), if it keeps happening (회화). [→ daily](../../daily/2026-10-23.md)
   - 예: We can add a cache later if slow lookups turn out to be common.
-- **say so if you'd rather I (review that range directly)** — 제가 (그 범위를 직접 리뷰하길) 원하시면 말씀하세요. 내가 다른 방식을 해도 된다고 공손하게 선택지를 열어 둘 때. ≈ let me know if you'd prefer that I … (격식), just tell me if you want me to … (회화). [→ daily](../../daily/2026-10-23/new-expressions.md)
+- **say so if you'd rather I (review that range directly)** — 제가 (그 범위를 직접 리뷰하길) 원하시면 말씀하세요. 내가 다른 방식을 해도 된다고 공손하게 선택지를 열어 둘 때. ≈ let me know if you'd prefer that I … (격식), just tell me if you want me to … (회화). [→ daily](../../daily/2026-10-23.md)
   - 예: I've left the old endpoint in place — say so if you'd rather I remove it.
-- **It's just stuck inside a folder for one feature.** — 그게 그냥 한 기능 폴더 안에 갇혀 있을 뿐이다. 좋은 게 엉뚱한 자리에 묻혀 있을 때. ≈ buried in, tucked away in. [→ daily](../../daily/2026-10-24/new-expressions.md)
+- **It's just stuck inside a folder for one feature.** — 그게 그냥 한 기능 폴더 안에 갇혀 있을 뿐이다. 좋은 게 엉뚱한 자리에 묻혀 있을 때. ≈ buried in, tucked away in. [→ daily](../../daily/2026-10-24.md)
   - 예: The AFM summary already has the format you want; it's just stuck inside a folder for one feature.
-- **would have been extra work for nothing** — 괜히 일만 늘었을 것이다. 하지 않은 선택을 정당화할 때. ≈ overkill (회화), not worth the overhead (격식). [→ daily](../../daily/2026-10-24/new-expressions.md)
+- **would have been extra work for nothing** — 괜히 일만 늘었을 것이다. 하지 않은 선택을 정당화할 때. ≈ overkill (회화), not worth the overhead (격식). [→ daily](../../daily/2026-10-24.md)
   - 예: This was a single-file change, so a worktree would have been extra work for nothing.
-- **Do you want to pick that up, or work on something else?** — 그거 이어서 할래요, 아니면 다른 거 할래요? 하다 만 일을 이어 갈지 고르게 할 때. ≈ get back to it, resume that (격식). [→ daily](../../daily/2026-10-24/new-expressions.md)
+- **Do you want to pick that up, or work on something else?** — 그거 이어서 할래요, 아니면 다른 거 할래요? 하다 만 일을 이어 갈지 고르게 할 때. ≈ get back to it, resume that (격식). [→ daily](../../daily/2026-10-24.md)
   - 예: You were partway through the Provision work — do you want to pick that up, or work on something else?
-- **a little different from what you named** — 말씀하신 것과 조금 다르다. 상대 목록을 부드럽게 정정할 때. ≈ slightly off from what you listed, differs somewhat from your list (격식). [→ daily](../../daily/2026-10-24/new-expressions.md)
+- **a little different from what you named** — 말씀하신 것과 조금 다르다. 상대 목록을 부드럽게 정정할 때. ≈ slightly off from what you listed, differs somewhat from your list (격식). [→ daily](../../daily/2026-10-24.md)
   - 예: The tabs come from `FeatureTabs.vue`, so the list is a little different from what you named.
-- **research-grade eye candy** — 연구용 눈요깃거리. 화려하지만 실무엔 쓸모 적은 기능. ≈ a flashy demo, a showpiece. ↔ a workhorse view. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **research-grade eye candy** — 연구용 눈요깃거리. 화려하지만 실무엔 쓸모 적은 기능. ≈ a flashy demo, a showpiece. ↔ a workhorse view. [→ daily](../../daily/2026-10-25.md)
   - 예: A raw-cube explorer is research-grade eye candy, not what fab engineers need.
-- **a research question nobody in a fab asks daily** — 현장에서 매일 묻지는 않는 질문. 우선순위를 낮출 때. ≈ not an everyday question. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **a research question nobody in a fab asks daily** — 현장에서 매일 묻지는 않는 질문. 우선순위를 낮출 때. ≈ not an everyday question. [→ daily](../../daily/2026-10-25.md)
   - 예: The hyperspectral explorer answers a research question nobody in a fab asks daily.
-- **perfectly sane to ship** — 보내도 전혀 무리 없는(크기·비용이 상식선). ≈ totally fine, well within budget. ↔ prohibitive. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **perfectly sane to ship** — 보내도 전혀 무리 없는(크기·비용이 상식선). ≈ totally fine, well within budget. ↔ prohibitive. [→ daily](../../daily/2026-10-25.md)
   - 예: A point-SE wafer is about 1–5 MB of JSON, which is perfectly sane to ship per measurement.
-- **One thing has to change at the same time, or you'll end up with …** — 하나는 같이 바꿔야 한다, 안 그러면 결국 ~된다. 조건부 '예'. ≈ there's a catch, as long as you also …. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **One thing has to change at the same time, or you'll end up with …** — 하나는 같이 바꿔야 한다, 안 그러면 결국 ~된다. 조건부 '예'. ≈ there's a catch, as long as you also …. [→ daily](../../daily/2026-10-25.md)
   - 예: You can remove the adapter, but one thing has to change at the same time, or you'll end up with no MCP at all.
-- **(only matters if you used these)** — (이걸 썼을 때만 해당). 목록 앞에서 관련 여부를 먼저 알린다. ≈ if applicable. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **(only matters if you used these)** — (이걸 썼을 때만 해당). 목록 앞에서 관련 여부를 먼저 알린다. ≈ if applicable. [→ daily](../../daily/2026-10-25.md)
   - 예: What you'd lose (only matters if you used these): the gateway tool and the save-script feature.
-- **stay exactly as they are** — 지금 그대로 남는다. 기존 데이터가 안 바뀐다고 안심시킬 때. ≈ remain untouched. ↔ get overwritten. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **stay exactly as they are** — 지금 그대로 남는다. 기존 데이터가 안 바뀐다고 안심시킬 때. ≈ remain untouched. ↔ get overwritten. [→ daily](../../daily/2026-10-25.md)
   - 예: Previously stored rows, including the visit and page-view rows, stay exactly as they are.
-- **Nothing is lost either way.** — 어느 쪽이든 잃는 건 없다. 두 경우 설명 뒤 결론. ≈ you're fine both ways. [→ daily](../../daily/2026-10-25/new-expressions.md)
+- **Nothing is lost either way.** — 어느 쪽이든 잃는 건 없다. 두 경우 설명 뒤 결론. ≈ you're fine both ways. [→ daily](../../daily/2026-10-25.md)
   - 예: Rows written before the update just lack the field; nothing is lost either way.
-- **only showed up in (X), not in (Y)** — X에서만 드러났고 Y에서는 보이지 않았다. 문제가 어떤 방법으로만 드러났는지 대비할 때. ≈ only surfaced in. [→ daily](../../daily/2026-10-26/new-expressions.md)
+- **only showed up in (X), not in (Y)** — X에서만 드러났고 Y에서는 보이지 않았다. 문제가 어떤 방법으로만 드러났는지 대비할 때. ≈ only surfaced in. [→ daily](../../daily/2026-10-26.md)
   - 예: The xs badge size renders below the 12px floor; this only showed up in the screenshot, not in the code read.
-- **which is why (X) didn't cover it** — 그래서 X로는 처리되지 않았던 것. 앞의 사실이 왜 문제로 이어졌는지 바로 이어 설명할 때. ≈ That's why .... [→ daily](../../daily/2026-10-26/new-expressions.md)
+- **which is why (X) didn't cover it** — 그래서 X로는 처리되지 않았던 것. 앞의 사실이 왜 문제로 이어졌는지 바로 이어 설명할 때. ≈ That's why .... [→ daily](../../daily/2026-10-26.md)
   - 예: The intro page kept its own hide separate from `AFM_ENABLED`, which is why the first flip didn't cover it.
-- **blows past (a limit)** — (한도를) 훌쩍 넘어서다. exceed 보다 생생하고 통제 불능 느낌. ↔ stays within. [→ daily](../../daily/2026-10-27/new-expressions.md)
+- **blows past (a limit)** — (한도를) 훌쩍 넘어서다. exceed 보다 생생하고 통제 불능 느낌. ↔ stays within. [→ daily](../../daily/2026-10-27.md)
   - 예: Opening ~200 connections at once blows past `ulimit -n` and the equipment's connection caps.
-- **(tools) go offline routinely** — (장비가) 일상적으로 꺼진다. 장애가 일상이라 실패 격리가 기본이라고 말할 때. ≈ drop off regularly. [→ daily](../../daily/2026-10-27/new-expressions.md)
+- **(tools) go offline routinely** — (장비가) 일상적으로 꺼진다. 장애가 일상이라 실패 격리가 기본이라고 말할 때. ≈ drop off regularly. [→ daily](../../daily/2026-10-27.md)
   - 예: Callers gate on `failure_ratio` — tools go offline routinely.
-- **without looking first** — 먼저 살펴보지 않고. 확인 단계를 건너뛰어도 된다고 할 때. ≈ without checking. ↔ look before you leap. [→ daily](../../daily/2026-10-27/new-expressions.md)
+- **without looking first** — 먼저 살펴보지 않고. 확인 단계를 건너뛰어도 된다고 할 때. ≈ without checking. ↔ look before you leap. [→ daily](../../daily/2026-10-27.md)
   - 예: Callers run `mkdir` before an upload without looking first.
-- **roughly triples it** — 대략 세 배로 불린다. double·triple 을 동사로 쓴다. ≈ inflates it threefold. ↔ roughly halves it. [→ daily](../../daily/2026-10-27/new-expressions.md)
+- **roughly triples it** — 대략 세 배로 불린다. double·triple 을 동사로 쓴다. ≈ inflates it threefold. ↔ roughly halves it. [→ daily](../../daily/2026-10-27.md)
   - 예: The proxy holds a whole batch in memory, and base64 + jsonify roughly triples it.
-- **in one sitting** — 한자리에서, 한 번에. ≈ in one go. ↔ over several sessions. [→ daily](../../daily/2026-10-27/new-expressions.md)
+- **in one sitting** — 한자리에서, 한 번에. ≈ in one go. ↔ over several sessions. [→ daily](../../daily/2026-10-27.md)
   - 예: Catch every real bug a careful reviewer would catch in one sitting.
-- **That needs (the 550) settled again.** — (그것을) 다시 판가름해야 한다. need + 목적어 + p.p. 구조. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **That needs (the 550) settled again.** — (그것을) 다시 판가름해야 한다. need + 목적어 + p.p. 구조. [→ daily](../../daily/2026-10-28.md)
   - 예: That needs the 550 settled again: after a refused DELE the path counts as gone only if `SIZE` answers 550.
-- **(PASV) is right behind NAT** — (그 조건에서는) 그게 맞는 선택이다. right = 상황에 맞다. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **(PASV) is right behind NAT** — (그 조건에서는) 그게 맞는 선택이다. right = 상황에 맞다. [→ daily](../../daily/2026-10-28.md)
   - 예: `ftplib` defaults to PASV, which is right behind NAT.
-- **if login works but every RETR hangs only from the server** — ~는 되는데 ~에서만 멈춘다면. 증상을 되는 것/안 되는 것으로 대비할 때. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **if login works but every RETR hangs only from the server** — ~는 되는데 ~에서만 멈춘다면. 증상을 되는 것/안 되는 것으로 대비할 때. [→ daily](../../daily/2026-10-28.md)
   - 예: If login works but every `RETR` hangs only from the server, try `passive=False`.
-- **Disk wins only on memory pressure.** — (X)가 나은 건 (조건)일 때뿐이다. win = 비교에서 더 낫다. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **Disk wins only on memory pressure.** — (X)가 나은 건 (조건)일 때뿐이다. win = 비교에서 더 낫다. [→ daily](../../daily/2026-10-28.md)
   - 예: Disk wins only on memory pressure; files here are KB–few MB, so the default is in-memory.
-- **the original "works locally, fails on the server" bug** — '로컬에선 되고 서버에선 안 되는' 버그. 증상 문장을 형용사처럼 붙인다. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **the original "works locally, fails on the server" bug** — '로컬에선 되고 서버에선 안 되는' 버그. 증상 문장을 형용사처럼 붙인다. [→ daily](../../daily/2026-10-28.md)
   - 예: Unpinned `aioftp` installed at task runtime was the original "works locally, fails on the server" bug.
-- **I would not change it, but (X) would be cleaner if the file is touched again.** — 지금 바꿀 정도는 아니지만, 다음에 손댈 때는 X 가 낫다. 부드러운 리뷰 제안. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **I would not change it, but (X) would be cleaner if the file is touched again.** — 지금 바꿀 정도는 아니지만, 다음에 손댈 때는 X 가 낫다. 부드러운 리뷰 제안. [→ daily](../../daily/2026-10-28.md)
   - 예: I would not change it, but a plain `push` would be cleaner if the file is touched again.
-- **not worth hoisting** — (반복 계산을) 밖으로 빼낼 가치가 없다. hoist = 루프 밖으로 끌어올리다. [→ daily](../../daily/2026-10-28/new-expressions.md)
+- **not worth hoisting** — (반복 계산을) 밖으로 빼낼 가치가 없다. hoist = 루프 밖으로 끌어올리다. [→ daily](../../daily/2026-10-28.md)
   - 예: The key compare appears three times per row, but it is a string compare and not worth hoisting.
-- **high on (the duplication), low on (value)** — (중복이라는 점은) 확실하지만 (고칠 가치는) 낮다. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **high on (the duplication), low on (value)** — (중복이라는 점은) 확실하지만 (고칠 가치는) 낮다. [→ daily](../../daily/2026-10-29.md)
   - 예: Confidence: high on the duplication, low on value.
-- **only worth it if (X) moves somewhere neutral** — X 가 중립적인 곳으로 옮겨질 때만 할 가치가 있다. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **only worth it if (X) moves somewhere neutral** — X 가 중립적인 곳으로 옮겨질 때만 할 가치가 있다. [→ daily](../../daily/2026-10-29.md)
   - 예: It is a cross-domain import from an AFM module; only worth it if `summaryNumber` moves somewhere neutral.
-- **where the evidence was thin** — 근거가 빈약했던 곳. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **where the evidence was thin** — 근거가 빈약했던 곳. [→ daily](../../daily/2026-10-29.md)
   - 예: Report anything where the evidence was thin.
-- **If you find yourself wanting one, stop and report.** — 그게 필요해진다 싶으면 멈추고 보고해라. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **If you find yourself wanting one, stop and report.** — 그게 필요해진다 싶으면 멈추고 보고해라. [→ daily](../../daily/2026-10-29.md)
   - 예: No backend, contract or provider change. If you find yourself wanting one, stop and report.
-- **Write as little as possible** — 가능한 한 적게 써라. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **Write as little as possible** — 가능한 한 적게 써라. [→ daily](../../daily/2026-10-29.md)
   - 예: Write as little as possible: reuse existing helpers; no speculative options.
-- **(exactly the one file) the brief named** — 지시서(brief)에 적힌 바로 그 파일 하나. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **(exactly the one file) the brief named** — 지시서(brief)에 적힌 바로 그 파일 하나. [→ daily](../../daily/2026-10-29.md)
   - 예: The approval is exactly the one file the brief named; approving.
-- **(the file check) just raced the write** — (파일 확인이) 쓰기와 경합했을 뿐이다. [→ daily](../../daily/2026-10-29/new-expressions.md)
+- **(the file check) just raced the write** — (파일 확인이) 쓰기와 경합했을 뿐이다. [→ daily](../../daily/2026-10-29.md)
   - 예: It was written; the file check just raced the write.
-- **side-by-side** — 나란히(놓고). [→ daily](../../daily/2026-10-30/new-expressions.md)
+- **side-by-side** — 나란히(놓고). [→ daily](../../daily/2026-10-30.md)
   - 예: Place the OM and SEM images side by side and draw each with its own cond.
 
 ## 2026-10-31
-- **(one thing users) would trip on** — (사용자가) 걸려 넘어질 만한 것. 함정을 미리 짚는다. [→ daily](../../daily/2026-10-31/new-expressions.md)
+- **(one thing users) would trip on** — (사용자가) 걸려 넘어질 만한 것. 함정을 미리 짚는다. [→ daily](../../daily/2026-10-31.md)
   - 예: One thing users would trip on: AFM filenames contain `#`, so a script must percent-encode them.
-- **in case you pick it up later** — 나중에 다시 이어서 할 경우를 대비해. in case 뒤는 현재형. [→ daily](../../daily/2026-10-31/new-expressions.md)
+- **in case you pick it up later** — 나중에 다시 이어서 할 경우를 대비해. in case 뒤는 현재형. [→ daily](../../daily/2026-10-31.md)
   - 예: I'm keeping the diff as a patch in case you pick it up later.
-- **gnarly (concurrency)** — 고약하게 꼬인(동시성 문제). 개발자 구어. [→ daily](../../daily/2026-10-31/new-expressions.md)
+- **gnarly (concurrency)** — 고약하게 꼬인(동시성 문제). 개발자 구어. [→ daily](../../daily/2026-10-31.md)
   - 예: The hardest changes, like gnarly concurrency, go to your strongest model.
-- **Copy them when one does.** — 쓰는 화면이 생기면 그때 복사하라. [→ daily](../../daily/2026-11-01/new-expressions.md)
+- **Copy them when one does.** — 쓰는 화면이 생기면 그때 복사하라. [→ daily](../../daily/2026-11-01.md)
   - 예: No test needs the fixture yet, so add it when one does.
-- **If you're fine publishing them, it's one small commit to add them.** — 공개해도 괜찮다면 추가는 작은 커밋 하나면 된다. [→ daily](../../daily/2026-11-01/new-expressions.md)
+- **If you're fine publishing them, it's one small commit to add them.** — 공개해도 괜찮다면 추가는 작은 커밋 하나면 된다. [→ daily](../../daily/2026-11-01.md)
   - 예: If you're fine waiting a day, it's one small change to switch the job to nightly.
-- **later can scaffold for itself** — 나중 일은 나중이 알아서 뼈대를 세운다. [→ daily](../../daily/2026-11-01/new-expressions.md)
+- **later can scaffold for itself** — 나중 일은 나중이 알아서 뼈대를 세운다. [→ daily](../../daily/2026-11-01.md)
   - 예: Don't add a plugin system for later; later can scaffold for itself.
-- **no re-arguing** — 다시 따지지 말고. [→ daily](../../daily/2026-11-01/new-expressions.md)
+- **no re-arguing** — 다시 따지지 말고. [→ daily](../../daily/2026-11-01.md)
   - 예: Once the team picks an option, we go with it, no re-arguing.
-- **on top of (X)** — ~에 더해, ~ 위에 또 얹혀. [→ daily](../../daily/2026-11-02/new-expressions.md)
+- **on top of (X)** — ~에 더해, ~ 위에 또 얹혀. [→ daily](../../daily/2026-11-02.md)
   - 예: Each point change costs two re-initialisations on top of the normal redraw.
-- **it matters past roughly 5k rows** — 대략 5천 행을 넘어야 문제가 된다. [→ daily](../../daily/2026-11-02/new-expressions.md)
+- **it matters past roughly 5k rows** — 대략 5천 행을 넘어야 문제가 된다. [→ daily](../../daily/2026-11-02.md)
   - 예: The scan is linear, so it only matters past roughly ten thousand items.
-- **Checked, nothing to fix.** — 확인함, 고칠 것 없음. [→ daily](../../daily/2026-11-02/new-expressions.md)
+- **Checked, nothing to fix.** — 확인함, 고칠 것 없음. [→ daily](../../daily/2026-11-02.md)
   - 예: Listener cleanup: checked, nothing to fix.
-- **two rules for one job** — 한 가지 일에 규칙이 둘. [→ daily](../../daily/2026-11-02/new-expressions.md)
+- **two rules for one job** — 한 가지 일에 규칙이 둘. [→ daily](../../daily/2026-11-02.md)
   - 예: We have two sanitisers for file names, which is two rules for one job.
-- **the first question is "did X, or did Y?"** — 맨 먼저 드는 질문은 "X 인가 Y 인가". 질문을 직접 인용해 현장감을 준다. ≈ the first thing to rule out is. [→ daily](../../daily/2026-11-03/new-expressions.md)
+- **the first question is "did X, or did Y?"** — 맨 먼저 드는 질문은 "X 인가 Y 인가". 질문을 직접 인용해 현장감을 준다. ≈ the first thing to rule out is. [→ daily](../../daily/2026-11-03.md)
   - 예: When a CD value moves, the first question is "did the measurement itself degrade, or did the wafer change?"
-- **exactly what is interesting** — 바로 그게 봐야 할 부분이다. 버리기 쉬운 대상을 주어로 두어 반전. ≈ precisely the point, the whole point. [→ daily](../../daily/2026-11-03/new-expressions.md)
+- **exactly what is interesting** — 바로 그게 봐야 할 부분이다. 버리기 쉬운 대상을 주어로 두어 반전. ≈ precisely the point, the whole point. [→ daily](../../daily/2026-11-03.md)
   - 예: A failed measurement's score is exactly what is interesting, so do not drop those rows without saying so.
-- **stays the same across phases** — 단계가 바뀌어도 그대로다. `stay + 형용사`. ≈ is identical across, doesn't change between. ↔ varies by phase. [→ daily](../../daily/2026-11-03/new-expressions.md)
+- **stays the same across phases** — 단계가 바뀌어도 그대로다. `stay + 형용사`. ≈ is identical across, doesn't change between. ↔ varies by phase. [→ daily](../../daily/2026-11-03.md)
   - 예: Frontend code stays the same across phases; only the API target changes.
-- **Not hunting for correctness bugs — skip those.** — 정확성 버그를 찾는 게 아니다, 그건 건너뛰어라. ≈ Bugs are out of scope for this pass., Leave bugs aside.. ↔ Report every bug you find.. [→ daily](../../daily/2026-11-04/new-expressions.md)
+- **Not hunting for correctness bugs — skip those.** — 정확성 버그를 찾는 게 아니다, 그건 건너뛰어라. ≈ Bugs are out of scope for this pass., Leave bugs aside.. ↔ Report every bug you find.. [→ daily](../../daily/2026-11-04.md)
   - 예: Not hunting for correctness bugs — skip those and stick to wasted renders.
-- **Users are on FHD desktops.** — 사용자는 FHD 데스크톱을 쓴다. ≈ use, run, work on. ↔ . [→ daily](../../daily/2026-11-04/new-expressions.md)
+- **Users are on FHD desktops.** — 사용자는 FHD 데스크톱을 쓴다. ≈ use, run, work on. ↔ . [→ daily](../../daily/2026-11-04.md)
   - 예: Most of our users are on FHD desktops, so don't optimise for phones.
-- **Start-of-day ritual** — 하루를 여는 의례, 출근 루틴. ≈ morning routine, daily kickoff. ↔ end-of-day wrap-up. [→ daily](../../daily/2026-11-04/new-expressions.md)
+- **Start-of-day ritual** — 하루를 여는 의례, 출근 루틴. ≈ morning routine, daily kickoff. ↔ end-of-day wrap-up. [→ daily](../../daily/2026-11-04.md)
   - 예: Reading the open-jobs file is my start-of-day ritual before I touch any code.
-- **check whether the blocker cleared** — 막던 원인이 풀렸는지 확인하다. ≈ see if it's unblocked, confirm the dependency is resolved. ↔ still blocked. [→ daily](../../daily/2026-11-04/new-expressions.md)
+- **check whether the blocker cleared** — 막던 원인이 풀렸는지 확인하다. ≈ see if it's unblocked, confirm the dependency is resolved. ↔ still blocked. [→ daily](../../daily/2026-11-04.md)
   - 예: Before you restart the migration ticket, check whether the blocker cleared overnight.
-- **doesn't exist anywhere in the raw data** — 원본 데이터 어디에도 없다. ≈ is nowhere to be found in, is missing from. ↔ is present throughout. [→ daily](../../daily/2026-11-04/new-expressions.md)
+- **doesn't exist anywhere in the raw data** — 원본 데이터 어디에도 없다. ≈ is nowhere to be found in, is missing from. ↔ is present throughout. [→ daily](../../daily/2026-11-04.md)
   - 예: The Fab field doesn't exist anywhere in the raw data, so we can't derive it at ETL time.
-- **This is about what's available, not error handling.** — 이건 무엇이 있느냐의 문제지 오류 처리 규칙이 아니다. `This is about X, not Y` 로 범위를 좁힌다. ≈ The point here is X, not Y. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **This is about what's available, not error handling.** — 이건 무엇이 있느냐의 문제지 오류 처리 규칙이 아니다. `This is about X, not Y` 로 범위를 좁힌다. ≈ The point here is X, not Y. [→ daily](../../daily/2026-11-05.md)
   - 예: This is about which index we read, not how we handle a missing field.
-- **looks off** — 뭔가 이상해 보인다. 단정하지 않고 직감을 말할 때. ≈ something's not right, seems fishy. ↔ checks out. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **looks off** — 뭔가 이상해 보인다. 단정하지 않고 직감을 말할 때. ≈ something's not right, seems fishy. ↔ checks out. [→ daily](../../daily/2026-11-05.md)
   - 예: The R4 count for -cd looks off to me; can we rerun it against the raw index?
-- **if it is at all unfamiliar** — 조금이라도 낯설다면. if 절의 `at all` 은 '조금이라도'. ≈ if in doubt, if it's even slightly unfamiliar. ↔ only if you're sure it's wrong. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **if it is at all unfamiliar** — 조금이라도 낯설다면. if 절의 `at all` 은 '조금이라도'. ≈ if in doubt, if it's even slightly unfamiliar. ↔ only if you're sure it's wrong. [→ daily](../../daily/2026-11-05.md)
   - 예: If the field name is at all unfamiliar, check the datatables doc before you write the query.
-- **mid-task** — 작업 도중에. mid- 접두사로 부사를 만든다. ≈ partway through, midstream. ↔ up front. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **mid-task** — 작업 도중에. mid- 접두사로 부사를 만든다. ≈ partway through, midstream. ↔ up front. [→ daily](../../daily/2026-11-05.md)
   - 예: The schema changed mid-migration, so half the documents still carry the old field.
-- **Use it even when you think you know the answer.** — 답을 안다고 생각될 때도 확인하라. ≈ double-check even if you're confident. ↔ skip it if you already know. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **Use it even when you think you know the answer.** — 답을 안다고 생각될 때도 확인하라. ≈ double-check even if you're confident. ↔ skip it if you already know. [→ daily](../../daily/2026-11-05.md)
   - 예: Check the datatables doc even when you think you know the field name; the index was split last week.
-- **goes straight to the user** — 중간 경유 없이 곧장 사용자에게 간다. ≈ is sent directly to, goes right to. ↔ is routed through. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **goes straight to the user** — 중간 경유 없이 곧장 사용자에게 간다. ≈ is sent directly to, goes right to. ↔ is routed through. [→ daily](../../daily/2026-11-05.md)
   - 예: The proxy doesn't cache anything; each response goes straight to the client.
-- **don't decline it just because there's no X** — X 가 없다는 이유만으로 거절하지 마라. ≈ that alone isn't a reason to, don't write it off because. ↔ that's reason enough to skip it. [→ daily](../../daily/2026-11-05/new-expressions.md)
+- **don't decline it just because there's no X** — X 가 없다는 이유만으로 거절하지 마라. ≈ that alone isn't a reason to, don't write it off because. ↔ that's reason enough to skip it. [→ daily](../../daily/2026-11-05.md)
   - 예: Don't drop the VeritySEM row just because there's no planstep data for it yet.
-- **in turn** — 차례로, 하나씩 돌아가며. `each ... in turn` 으로 반복의 수고를 그린다. ≈ one by one, one after another. ↔ all at once. [→ daily](../../daily/2026-11-06/new-expressions.md)
+- **in turn** — 차례로, 하나씩 돌아가며. `each ... in turn` 으로 반복의 수고를 그린다. ≈ one by one, one after another. ↔ all at once. [→ daily](../../daily/2026-11-06.md)
   - 예: Today I open each office reply in turn and copy the field names into the datatables doc by hand.
-- **hands over state** — 로직 없이 상태를 넘겨주기만 한다. ≈ passes along, forwards. ↔ owns the logic. [→ daily](../../daily/2026-11-06/new-expressions.md)
+- **hands over state** — 로직 없이 상태를 넘겨주기만 한다. ≈ passes along, forwards. ↔ owns the logic. [→ daily](../../daily/2026-11-06.md)
   - 예: The page only hands over the filters and shows an error if the request fails.
-- **read how far the target moved** — 대상이 기준 대비 얼마나 움직였는지 읽어 내다. ≈ see how much X shifted, measure the drift. [→ daily](../../daily/2026-11-06/new-expressions.md)
+- **read how far the target moved** — 대상이 기준 대비 얼마나 움직였는지 읽어 내다. ≈ see how much X shifted, measure the drift. [→ daily](../../daily/2026-11-06.md)
   - 예: Pin last month's lots as the baseline, and you can read how far this week's lots moved.
-- **a straight swap can at best tie** — 그대로 바꿔 끼워 봐야 기껏해야 동점이다. 이미 만점일 때 교체 이득의 상한을 짚는다. ≈ the upside is capped. ↔ there's plenty of headroom. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **a straight swap can at best tie** — 그대로 바꿔 끼워 봐야 기껏해야 동점이다. 이미 만점일 때 교체 이득의 상한을 짚는다. ≈ the upside is capped. ↔ there's plenty of headroom. [→ daily](../../daily/2026-11-07.md)
   - 예: The current parser already passes every fixture, so a straight swap to the new library can at best tie.
-- **It is a long shot.** — 가능성이 낮은 시도다. 근거를 다 댄 뒤 짧게 판정을 닫을 때. ≈ an outside chance. ↔ a safe bet. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **It is a long shot.** — 가능성이 낮은 시도다. 근거를 다 댄 뒤 짧게 판정을 닫을 때. ≈ an outside chance. ↔ a safe bet. [→ daily](../../daily/2026-11-07.md)
   - 예: Merging all three roles into Muse-Glimmer would be ideal, but it is a long shot.
-- **comes close to 100%** — 100%에 근접하다. 딱 닿지 않아도 된다는 여유를 남긴 조건. ≈ approaches. ↔ falls well short of. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **comes close to 100%** — 100%에 근접하다. 딱 닿지 않아도 된다는 여유를 남긴 조건. ≈ approaches. ↔ falls well short of. [→ daily](../../daily/2026-11-07.md)
   - 예: If the single-call mode comes close to the two-call accuracy, we can drop the fine stage.
-- **use the one that section already has in hand** — 그 섹션이 이미 손에 쥔 값을 써라. `have ... in hand` = 이미 확보한. ≈ already loaded. ↔ fetch it fresh. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **use the one that section already has in hand** — 그 섹션이 이미 손에 쥔 값을 써라. `have ... in hand` = 이미 확보한. ≈ already loaded. ↔ fetch it fresh. [→ daily](../../daily/2026-11-07.md)
   - 예: Don't call the detail API again; use the point list the page already has in hand.
-- **Rename that existing card so it says what it is** — 이름을 바꿔 실제로 무엇인지 드러나게 하라. ≈ name it for what it shows. ↔ a misleading label. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **Rename that existing card so it says what it is** — 이름을 바꿔 실제로 무엇인지 드러나게 하라. ≈ name it for what it shows. ↔ a misleading label. [→ daily](../../daily/2026-11-07.md)
   - 예: The card shows one point's height map, so rename it so it says what it is.
-- **rather than a hand-built SVG if one fits** — 맞는 게 있으면 손으로 짠 SVG 대신 그걸 써라. `one` = 앞의 기존 컴포넌트. ≈ where possible. ↔ build from scratch. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **rather than a hand-built SVG if one fits** — 맞는 게 있으면 손으로 짠 SVG 대신 그걸 써라. `one` = 앞의 기존 컴포넌트. ≈ where possible. ↔ build from scratch. [→ daily](../../daily/2026-11-07.md)
   - 예: Reuse an existing heatmap component rather than a hand-built SVG if one fits.
-- **Landed today on main** — 오늘 main 에 병합됐다. `land` 는 merge 의 개발자 구어. ≈ went in, was merged. ↔ was reverted. [→ daily](../../daily/2026-11-07/new-expressions.md)
+- **Landed today on main** — 오늘 main 에 병합됐다. `land` 는 merge 의 개발자 구어. ≈ went in, was merged. ↔ was reverted. [→ daily](../../daily/2026-11-07.md)
   - 예: The baseline fix landed on main this morning, so rebase before you start.
-- **you can paste the file as-is** — 파일을 고치지 말고 그대로 붙여 넣으면 된다. `as-is` = 있는 그대로. ≈ use it unchanged. ↔ it needs adapting first. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **you can paste the file as-is** — 파일을 고치지 말고 그대로 붙여 넣으면 된다. `as-is` = 있는 그대로. ≈ use it unchanged. ↔ it needs adapting first. [→ daily](../../daily/2026-11-08.md)
   - 예: The script has no machine-specific paths, so you can run it as-is on the office laptop.
-- **That's my guess; the office didn't say.** — 제 추측입니다, 상대는 명시하지 않았어요. 확신 수준을 밝히는 단서. ≈ I'm inferring this. ↔ the office confirmed it. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **That's my guess; the office didn't say.** — 제 추측입니다, 상대는 명시하지 않았어요. 확신 수준을 밝히는 단서. ≈ I'm inferring this. ↔ the office confirmed it. [→ daily](../../daily/2026-11-08.md)
   - 예: I assumed the timestamps are KST; that's my guess, the spec didn't say.
-- **That one is a counting artifact** — 그건 세는 방식이 만든 착시다. ≈ not a real regression. ↔ a genuine bug. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **That one is a counting artifact** — 그건 세는 방식이 만든 착시다. ≈ not a real regression. ↔ a genuine bug. [→ daily](../../daily/2026-11-08.md)
   - 예: The spike on Monday is a reporting artifact; the dashboard double-counts retries.
-- **My helper landed between `_lot_bridge` and its cache decorator.** — 내 헬퍼가 엉뚱한 자리에 끼어 들어갔다. `land` = (코드가) 어떤 자리에 들어가다. ≈ ended up. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **My helper landed between `_lot_bridge` and its cache decorator.** — 내 헬퍼가 엉뚱한 자리에 끼어 들어갔다. `land` = (코드가) 어떤 자리에 들어가다. ≈ ended up. [→ daily](../../daily/2026-11-08.md)
   - 예: The new import landed inside the `if TYPE_CHECKING` block, so it fails at runtime.
-- **Saving this to memory so it sticks for later sessions** — 다음 세션에도 남도록 저장한다. `stick` = (결정이) 정착하다. ≈ so it persists. ↔ it won't stick. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **Saving this to memory so it sticks for later sessions** — 다음 세션에도 남도록 저장한다. `stick` = (결정이) 정착하다. ≈ so it persists. ↔ it won't stick. [→ daily](../../daily/2026-11-08.md)
   - 예: I'll add it to the README so the convention sticks for new hires.
-- **beyond what falls out for free** — 저절로 따라 나오는 것 이상으로. `fall out` = 결과로 생기다. ≈ comes for free. ↔ needs dedicated work. [→ daily](../../daily/2026-11-08/new-expressions.md)
+- **beyond what falls out for free** — 저절로 따라 나오는 것 이상으로. `fall out` = 결과로 생기다. ≈ comes for free. ↔ needs dedicated work. [→ daily](../../daily/2026-11-08.md)
   - 예: Don't build a CSV export; take whatever falls out for free from the table component.
-- **I drew the expressions from X** — X에서 (표현·자료를) 골라 가져왔다. ≈ took X from, sourced X from. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **I drew the expressions from X** — X에서 (표현·자료를) 골라 가져왔다. ≈ took X from, sourced X from. [→ daily](../../daily/2026-11-09.md)
   - 예: For the risk section, I drew the numbers from last quarter's incident log.
-- **putting the subject and verb back** — 빠진 주어·동사를 되살려 넣기. ≈ restoring the subject and verb. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **putting the subject and verb back** — 빠진 주어·동사를 되살려 넣기. ≈ restoring the subject and verb. [→ daily](../../daily/2026-11-09.md)
   - 예: Most of the fixes are just putting the subject and verb back into the bullet points.
-- **one expression can go in more than one** — 한 항목이 여러 분류에 들어갈 수 있다. go in = (칸에) 들어가다. ≈ can belong to several. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **one expression can go in more than one** — 한 항목이 여러 분류에 들어갈 수 있다. go in = (칸에) 들어가다. ≈ can belong to several. [→ daily](../../daily/2026-11-09.md)
   - 예: Tags aren't exclusive, so one ticket can go in more than one column.
-- **close the codex pane** — (분할된) codex 창을 닫아. pane ≠ window ≠ tab. ↔ split a new pane. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **close the codex pane** — (분할된) codex 창을 닫아. pane ≠ window ≠ tab. ↔ split a new pane. [→ daily](../../daily/2026-11-09.md)
   - 예: Close the codex pane once it finishes, and keep the log pane open.
-- **Now record the build list.** — 이제 빌드 목록을 기록하자(진행 메모 명령형). ≈ Next, write down the build list. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **Now record the build list.** — 이제 빌드 목록을 기록하자(진행 메모 명령형). ≈ Next, write down the build list. [→ daily](../../daily/2026-11-09.md)
   - 예: Tests pass. Now record the build list so the next rebuild matches.
-- **I took only new phrases, mostly from X** — 새 표현만 골랐고 대부분 X에서 나왔다. ≈ I picked out only the new ones. [→ daily](../../daily/2026-11-09/new-expressions.md)
+- **I took only new phrases, mostly from X** — 새 표현만 골랐고 대부분 X에서 나왔다. ≈ I picked out only the new ones. [→ daily](../../daily/2026-11-09.md)
   - 예: I kept only the failing cases, mostly from the nightly run.
-- **it didn't need its own slide** — 별도 장이 필요 없었다(기존 자리에 합침). [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **it didn't need its own slide** — 별도 장이 필요 없었다(기존 자리에 합침). [→ daily](../../daily/2026-11-10.md)
   - 예: The FAQ fit at the end of the guide, so it didn't need its own page.
-- **right after the cover** — 표지 바로 다음에. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **right after the cover** — 표지 바로 다음에. [→ daily](../../daily/2026-11-10.md)
   - 예: I put the summary table right after the cover, so it's the first thing they see.
-- **the slide count went from 15 to 16** — 장수가 15장에서 16장이 됐다. go from A to B 로 변화량을 말함. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **the slide count went from 15 to 16** — 장수가 15장에서 16장이 됐다. go from A to B 로 변화량을 말함. [→ daily](../../daily/2026-11-10.md)
   - 예: After the cleanup, the test count went from 212 to 198.
-- **I wrote this, please check** — 제가 쓴 부분이니 확인해 주세요(받은 내용과 구분). [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **I wrote this, please check** — 제가 쓴 부분이니 확인해 주세요(받은 내용과 구분). [→ daily](../../daily/2026-11-10.md)
   - 예: The closing sentence is new (I wrote this, please check), the rest is from your notes.
-- **tell me and I'll add it** — 말씀하시면 추가하겠습니다. 명령형 + and 조건 제안. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **tell me and I'll add it** — 말씀하시면 추가하겠습니다. 명령형 + and 조건 제안. [→ daily](../../daily/2026-11-10.md)
   - 예: If you want the old chart back, tell me and I'll restore it.
-- **would have landed one slide too early** — (안 고쳤다면) 한 장 앞에 들어갔을 것. 가정법 과거완료. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **would have landed one slide too early** — (안 고쳤다면) 한 장 앞에 들어갔을 것. 가정법 과거완료. [→ daily](../../daily/2026-11-10.md)
   - 예: Otherwise the footnote would have landed one page too late.
-- **this change went the other way** — 이번엔 평소와 반대 방향(순서)으로 했다. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **this change went the other way** — 이번엔 평소와 반대 방향(순서)으로 했다. [→ daily](../../daily/2026-11-10.md)
   - 예: Usually the backend leads, but this feature went the other way: UI first, then the API.
-- **While there, I fixed a leftover phrase** — 간 김에 남아 있던 문구도 고쳤다. ≈ while I was at it. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **While there, I fixed a leftover phrase** — 간 김에 남아 있던 문구도 고쳤다. ≈ while I was at it. [→ daily](../../daily/2026-11-10.md)
   - 예: While there, I fixed a leftover typo in the config comment.
-- **these two stay as they are** — 이 둘은 그대로 둔다. ≈ remain unchanged. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **these two stay as they are** — 이 둘은 그대로 둔다. ≈ remain unchanged. [→ daily](../../daily/2026-11-10.md)
   - 예: The old migrations are history, not live code, so they stay as they are.
-- **An earlier offer is still open** — 앞서 한 제안이 아직 미결로 남아 있다. ≈ still on the table. [→ daily](../../daily/2026-11-10/new-expressions.md)
+- **An earlier offer is still open** — 앞서 한 제안이 아직 미결로 남아 있다. ≈ still on the table. [→ daily](../../daily/2026-11-10.md)
   - 예: My offer to review the migration plan is still open; nobody has picked it up.
-- **all there and all checked out** — 빠짐없이 있고 확인해 보니 모두 맞다. 자동사 `check out` = 사실로 드러나다. ≈ all accounted for, everything lines up. ↔ doesn't hold up. [→ daily](../../daily/2026-11-11/new-expressions.md)
+- **all there and all checked out** — 빠짐없이 있고 확인해 보니 모두 맞다. 자동사 `check out` = 사실로 드러나다. ≈ all accounted for, everything lines up. ↔ doesn't hold up. [→ daily](../../daily/2026-11-11.md)
   - 예: Backend, frontend and markdown-lint commands are all there and all checked out.
-- **I'm leaving out X because …** — X는 일부러 뺀다, 이유는 …. 빠뜨림이 아닌 선택임을 밝힌다. ≈ X is out of scope here, I'm not touching X. ↔ I'm folding X in as well. [→ daily](../../daily/2026-11-11/new-expressions.md)
+- **I'm leaving out X because …** — X는 일부러 뺀다, 이유는 …. 빠뜨림이 아닌 선택임을 밝힌다. ≈ X is out of scope here, I'm not touching X. ↔ I'm folding X in as well. [→ daily](../../daily/2026-11-11.md)
   - 예: I'm leaving out the Git Workflow rationale paragraphs because they're long on purpose.
-- **at coherent stopping points, not mid-edit** — 일단락된 지점에서, 편집 도중이 아니라. `mid-` 접두사 응용. ≈ at a natural breakpoint. ↔ halfway through a change. [→ daily](../../daily/2026-11-11/new-expressions.md)
+- **at coherent stopping points, not mid-edit** — 일단락된 지점에서, 편집 도중이 아니라. `mid-` 접두사 응용. ≈ at a natural breakpoint. ↔ halfway through a change. [→ daily](../../daily/2026-11-11.md)
   - 예: Commit at coherent stopping points, like a passing test suite, not mid-edit.
-- **Wrong bug = wrong fix.** — 버그를 잘못 잡으면 수정도 틀린다. 등호 슬로건. 말로는 If it's the wrong bug, it's the wrong fix. ≈ fix the wrong thing and you've fixed nothing. [→ daily](../../daily/2026-11-11/new-expressions.md)
+- **Wrong bug = wrong fix.** — 버그를 잘못 잡으면 수정도 틀린다. 등호 슬로건. 말로는 If it's the wrong bug, it's the wrong fix. ≈ fix the wrong thing and you've fixed nothing. [→ daily](../../daily/2026-11-11.md)
   - 예: Make sure the test fails the way the user described; wrong bug = wrong fix.
-- **jumping straight to a hypothesis** — 증거 없이 곧장 가설로 뛰어드는 것. ≈ jumping to conclusions, shooting from the hip. ↔ letting the evidence lead. [→ daily](../../daily/2026-11-11/new-expressions.md)
+- **jumping straight to a hypothesis** — 증거 없이 곧장 가설로 뛰어드는 것. ≈ jumping to conclusions, shooting from the hip. ↔ letting the evidence lead. [→ daily](../../daily/2026-11-11.md)
   - 예: Jumping straight to a hypothesis is the exact failure this skill prevents.
-- **if the change looks wrong, say so rather than undoing it yourself** — 틀려 보이면 직접 되돌리지 말고 그렇다고 말해라. `say so` 의 `so` 가 앞 절을 받음. ≈ flag it instead of fixing it, raise it with the author. ↔ quietly revert it. [→ daily](../../daily/2026-11-12/new-expressions.md)
+- **if the change looks wrong, say so rather than undoing it yourself** — 틀려 보이면 직접 되돌리지 말고 그렇다고 말해라. `say so` 의 `so` 가 앞 절을 받음. ≈ flag it instead of fixing it, raise it with the author. ↔ quietly revert it. [→ daily](../../daily/2026-11-12.md)
   - 예: If the change looks wrong, say so rather than undoing it yourself.
-- **otherwise no need to call it out** — 그게 아니면 굳이 짚어 말할 필요 없다. `there is` 를 뺀 메모체. ≈ no need to mention it, don't bother flagging it. ↔ worth calling out. [→ daily](../../daily/2026-11-12/new-expressions.md)
+- **otherwise no need to call it out** — 그게 아니면 굳이 짚어 말할 필요 없다. `there is` 를 뺀 메모체. ≈ no need to mention it, don't bother flagging it. ↔ worth calling out. [→ daily](../../daily/2026-11-12.md)
   - 예: Mention it if the numbers look off; otherwise no need to call it out.
-- **say in a few words what you're doing, then continue** — 지금 뭘 하는지 몇 마디로 말하고 계속해라. ≈ give a quick status update, drop a one-liner on where you are. [→ daily](../../daily/2026-11-12/new-expressions.md)
+- **say in a few words what you're doing, then continue** — 지금 뭘 하는지 몇 마디로 말하고 계속해라. ≈ give a quick status update, drop a one-liner on where you are. [→ daily](../../daily/2026-11-12.md)
   - 예: The team hasn't heard from you in a while, so say in a few words what you're doing, then continue.
-- **I'll restore the file and insert only the new lines.** — 파일을 되돌리고 새 줄만 끼워 넣겠다. 실수 뒤 복구 계획을 한 문장으로. ≈ I'll revert and add just the new entries, I'll back that out and re-apply the additions only. [→ daily](../../daily/2026-11-12/new-expressions.md)
+- **I'll restore the file and insert only the new lines.** — 파일을 되돌리고 새 줄만 끼워 넣겠다. 실수 뒤 복구 계획을 한 문장으로. ≈ I'll revert and add just the new entries, I'll back that out and re-apply the additions only. [→ daily](../../daily/2026-11-12.md)
   - 예: My sort reordered existing index lines. I'll restore the file and insert only the new lines.
-- **Two rungs work → take the higher one and move on.** — 두 칸 다 되면 위 칸을 택하고 넘어가라. `move on` 이 고민을 끊는다. ≈ pick one and keep going, don't overthink it. ↔ keep weighing the options. [→ daily](../../daily/2026-11-13/new-expressions.md)
+- **Two rungs work → take the higher one and move on.** — 두 칸 다 되면 위 칸을 택하고 넘어가라. `move on` 이 고민을 끊는다. ≈ pick one and keep going, don't overthink it. ↔ keep weighing the options. [→ daily](../../daily/2026-11-13.md)
   - 예: Both libraries would do the job, so take the smaller one and move on.
-- **clever is what someone decodes at 3am** — 기발한 코드는 누군가 새벽 3시에 해독해야 하는 코드다. 형용사 `clever` 를 주어로 세운 정의문. ≈ clever code is a maintenance burden, don't be cute. [→ daily](../../daily/2026-11-13/new-expressions.md)
+- **clever is what someone decodes at 3am** — 기발한 코드는 누군가 새벽 3시에 해독해야 하는 코드다. 형용사 `clever` 를 주어로 세운 정의문. ≈ clever code is a maintenance burden, don't be cute. [→ daily](../../daily/2026-11-13.md)
   - 예: Keep the query plain, because clever is what someone decodes at 3am.
-- **No need to announce the new date — the user's own clock shows it.** — 새 날짜를 알릴 필요 없다, 사용자 시계에 나와 있다. `There is` 생략형 `No need to`. ≈ you don't have to mention it, it goes without saying. [→ daily](../../daily/2026-11-13/new-expressions.md)
+- **No need to announce the new date — the user's own clock shows it.** — 새 날짜를 알릴 필요 없다, 사용자 시계에 나와 있다. `There is` 생략형 `No need to`. ≈ you don't have to mention it, it goes without saying. [→ daily](../../daily/2026-11-13.md)
   - 예: No need to announce the deploy time — the dashboard already shows it.
-- **don't ask the user for anything you could look up yourself** — 스스로 찾아볼 수 있는 건 묻지 마라. `ask A for B` + 관계절. ≈ check it yourself first, do your own legwork. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **don't ask the user for anything you could look up yourself** — 스스로 찾아볼 수 있는 건 묻지 마라. `ask A for B` + 관계절. ≈ check it yourself first, do your own legwork. [→ daily](../../daily/2026-11-14.md)
   - 예: Before you message the team, don't ask them for anything you could look up yourself in the wiki.
-- **Push too little down and the top bloats** — 아래로 너무 적게 내리면 위가 비대해진다. `명령문 + and` 조건 구문. ≈ if you keep too much up front, it gets unwieldy. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **Push too little down and the top bloats** — 아래로 너무 적게 내리면 위가 비대해진다. `명령문 + and` 조건 구문. ≈ if you keep too much up front, it gets unwieldy. [→ daily](../../daily/2026-11-14.md)
   - 예: Push too little down and the top bloats; push too much and nobody can find the setup steps.
-- **adding feels safe and removing feels risky** — 더하는 건 안전하게, 빼는 건 위험하게 느껴진다. `is` 가 아닌 `feels`. ≈ nobody dares delete anything, it's easier to add than to take away. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **adding feels safe and removing feels risky** — 더하는 건 안전하게, 빼는 건 위험하게 느껴진다. `is` 가 아닌 `feels`. ≈ nobody dares delete anything, it's easier to add than to take away. [→ daily](../../daily/2026-11-14.md)
   - 예: Our config file keeps growing because adding feels safe and removing feels risky.
-- **reach for an existing word first** — 이미 있는 말부터 집어라. `reach for` = 먼저 떠올려 쓰다. ≈ default to, start with what's already there. ↔ coin your own. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **reach for an existing word first** — 이미 있는 말부터 집어라. `reach for` = 먼저 떠올려 쓰다. ≈ default to, start with what's already there. ↔ coin your own. [→ daily](../../daily/2026-11-14.md)
   - 예: Before you coin a new term for the design doc, reach for an existing word first.
-- **settle it by running the document, not by debate** — 토론 말고 직접 돌려 봐서 결판을 내라. `by A, not by B`. ≈ let the data decide, resolve it empirically. ↔ argue it out. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **settle it by running the document, not by debate** — 토론 말고 직접 돌려 봐서 결판을 내라. `by A, not by B`. ≈ let the data decide, resolve it empirically. ↔ argue it out. [→ daily](../../daily/2026-11-14.md)
   - 예: We disagreed about the timeout value, so we settled it by running a load test, not by debate.
-- **It solves none of our problems** — 우리 문제를 하나도 못 푼다. `doesn't solve any` 보다 단호. ≈ it doesn't address the actual issue, it misses the point. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **It solves none of our problems** — 우리 문제를 하나도 못 푼다. `doesn't solve any` 보다 단호. ≈ it doesn't address the actual issue, it misses the point. [→ daily](../../daily/2026-11-14.md)
   - 예: Switching to a new framework sounds exciting, but it solves none of our problems.
-- **can't be copied into this repo as-is** — 이 repo 에 그대로는 못 가져온다. `as-is` = 손대지 않은 그대로. ≈ verbatim, out of the box. ↔ with some adaptation. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **can't be copied into this repo as-is** — 이 repo 에 그대로는 못 가져온다. `as-is` = 손대지 않은 그대로. ≈ verbatim, out of the box. ↔ with some adaptation. [→ daily](../../daily/2026-11-14.md)
   - 예: Their CI config depends on a private runner, so it can't be copied into this repo as-is.
-- **Answer: modify the skewnono pattern, don't replace it.** — 결론: 고쳐 쓰고 갈아치우지는 말 것. 보고 첫 줄에 결론을 주는 `A, don't B`. ≈ evolve it rather than replace it; fix it, don't scrap it. ↔ rip and replace. [→ daily](../../daily/2026-11-14/new-expressions.md)
+- **Answer: modify the skewnono pattern, don't replace it.** — 결론: 고쳐 쓰고 갈아치우지는 말 것. 보고 첫 줄에 결론을 주는 `A, don't B`. ≈ evolve it rather than replace it; fix it, don't scrap it. ↔ rip and replace. [→ daily](../../daily/2026-11-14.md)
   - 예: Answer: tune the existing index, don't rebuild the table.
-- **edited in PowerPoint without fighting it** — 도구와 씨름하지 않고 편집되는. `fight a tool` 은 도구의 방식과 어긋나게 써서 애먹는 것. ≈ work with the grain, play nicely with. ↔ work against the tool. [→ daily](../../daily/2026-11-15/new-expressions.md)
+- **edited in PowerPoint without fighting it** — 도구와 씨름하지 않고 편집되는. `fight a tool` 은 도구의 방식과 어긋나게 써서 애먹는 것. ≈ work with the grain, play nicely with. ↔ work against the tool. [→ daily](../../daily/2026-11-15.md)
   - 예: If you use the framework's router, you can add pages without fighting it.
-- **Don't skimp on size contrast** — 크기 대비를 아끼지 마라. `skimp on X` 는 너무 아껴 품질을 떨어뜨리는 것. ≈ cut corners on, scrimp on. ↔ go heavy on. [→ daily](../../daily/2026-11-15/new-expressions.md)
+- **Don't skimp on size contrast** — 크기 대비를 아끼지 마라. `skimp on X` 는 너무 아껴 품질을 떨어뜨리는 것. ≈ cut corners on, scrimp on. ↔ go heavy on. [→ daily](../../daily/2026-11-15.md)
   - 예: Don't skimp on test data; three rows won't show you the edge cases.
-- **Bento's signature move — reach for it liberally** — 이 도구의 주특기이니 마음껏 꺼내 써라. `signature move` 는 전매특허 기술, `reach for` 는 수단으로 택하다. ≈ trademark feature, use it freely. ↔ use it sparingly. [→ daily](../../daily/2026-11-15/new-expressions.md)
+- **Bento's signature move — reach for it liberally** — 이 도구의 주특기이니 마음껏 꺼내 써라. `signature move` 는 전매특허 기술, `reach for` 는 수단으로 택하다. ≈ trademark feature, use it freely. ↔ use it sparingly. [→ daily](../../daily/2026-11-15.md)
   - 예: Early returns are this codebase's signature move, so reach for them liberally.
-- **Pick up the last task as if the break never happened** — 중단이 없었던 것처럼 마지막 작업을 이어서 하라. `as if + 과거형` 은 가정법. ≈ pick up where you left off. ↔ start over from scratch. [→ daily](../../daily/2026-11-15/new-expressions.md)
+- **Pick up the last task as if the break never happened** — 중단이 없었던 것처럼 마지막 작업을 이어서 하라. `as if + 과거형` 은 가정법. ≈ pick up where you left off. ↔ start over from scratch. [→ daily](../../daily/2026-11-15.md)
   - 예: When you're back from lunch, just pick up the review as if the break never happened.
-- **before calling it installed** — 확인을 마치기 전에는 설치됐다고 하지 않겠다. `call it + 과거분사` 는 "~로 치다". ≈ before signing off on it, before marking it complete. ↔ call it a day. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **before calling it installed** — 확인을 마치기 전에는 설치됐다고 하지 않겠다. `call it + 과거분사` 는 "~로 치다". ≈ before signing off on it, before marking it complete. ↔ call it a day. [→ daily](../../daily/2026-11-16.md)
   - 예: I want to run the migration on a copy of the database before calling it done.
-- **Nothing runs on its own** — 저절로 실행되는 것은 없다. `on its own` 은 "시키지 않아도 혼자서". ≈ nothing executes automatically, it's inert. ↔ it fires automatically. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **Nothing runs on its own** — 저절로 실행되는 것은 없다. `on its own` 은 "시키지 않아도 혼자서". ≈ nothing executes automatically, it's inert. ↔ it fires automatically. [→ daily](../../daily/2026-11-16.md)
   - 예: Nothing runs on its own in this repo; every script has to be started by hand.
-- **That cancels the one thing this advisor is for** — 그러면 이 부품이 있는 단 하나의 이유가 사라진다. 전치사 `for` 가 문장 끝에 남는다. ≈ that defeats the purpose. ↔ that plays to its strength. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **That cancels the one thing this advisor is for** — 그러면 이 부품이 있는 단 하나의 이유가 사라진다. 전치사 `for` 가 문장 끝에 남는다. ≈ that defeats the purpose. ↔ that plays to its strength. [→ daily](../../daily/2026-11-16.md)
   - 예: Caching the health check cancels the one thing a health check is for.
-- **one person wearing five hats** — 모자 다섯 개를 번갈아 쓴 한 사람. 여럿처럼 보여도 주체는 하나라고 꼬집는 비유. ≈ playing multiple roles, a one-man band. ↔ independent minds. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **one person wearing five hats** — 모자 다섯 개를 번갈아 쓴 한 사람. 여럿처럼 보여도 주체는 하나라고 꼬집는 비유. ≈ playing multiple roles, a one-man band. ↔ independent minds. [→ daily](../../daily/2026-11-16.md)
   - 예: At a startup that size, the CTO is one person wearing five hats.
-- **grading your own homework** — 자기 숙제를 자기가 채점하기. 만든 쪽이 검증까지 하면 의미가 없다는 비유(영국식 `marking`). ≈ a rubber stamp, self-certification. ↔ independent review, a second pair of eyes. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **grading your own homework** — 자기 숙제를 자기가 채점하기. 만든 쪽이 검증까지 하면 의미가 없다는 비유(영국식 `marking`). ≈ a rubber stamp, self-certification. ↔ independent review, a second pair of eyes. [→ daily](../../daily/2026-11-16.md)
   - 예: Letting the team that wrote the feature approve its own release is grading your own homework.
-- **Reading this cold** — 아무 배경 없이 읽어 보면. `cold` 는 "준비·맥락 없이"(`cold start`, `go in cold`). ≈ coming to this fresh, with no context. ↔ knowing the backstory. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **Reading this cold** — 아무 배경 없이 읽어 보면. `cold` 는 "준비·맥락 없이"(`cold start`, `go in cold`). ≈ coming to this fresh, with no context. ↔ knowing the backstory. [→ daily](../../daily/2026-11-16.md)
   - 예: Reading this cold, I couldn't tell which of the three services owns the retry logic.
-- **The peer review took that apart** — 검토가 그 주장을 조목조목 깼다. `take apart` 는 분해하듯 무너뜨리는 것. ≈ picked it apart, poked holes in. ↔ backed it up, held up. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **The peer review took that apart** — 검토가 그 주장을 조목조목 깼다. `take apart` 는 분해하듯 무너뜨리는 것. ≈ picked it apart, poked holes in. ↔ backed it up, held up. [→ daily](../../daily/2026-11-16.md)
   - 예: I thought my estimate was solid until the review took it apart in ten minutes.
-- **just vibe with me** — 절차 없이 편하게 나랑 맞춰 가자(casual, 속어). 메일·회의록에는 쓰지 않는다. ≈ let's wing it, play it by ear. ↔ do it by the book. [→ daily](../../daily/2026-11-16/new-expressions.md)
+- **just vibe with me** — 절차 없이 편하게 나랑 맞춰 가자(casual, 속어). 메일·회의록에는 쓰지 않는다. ≈ let's wing it, play it by ear. ↔ do it by the book. [→ daily](../../daily/2026-11-16.md)
   - 예: We don't need a spec for this prototype; just vibe with me for an hour and we'll see what works.
-- **they don't need it reported back** — 이미 아는 사람에게 다시 보고할 필요 없다. `need + 목적어 + 과거분사`. ≈ they're already in the loop. ↔ keep them posted. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **they don't need it reported back** — 이미 아는 사람에게 다시 보고할 필요 없다. `need + 목적어 + 과거분사`. ≈ they're already in the loop. ↔ keep them posted. [→ daily](../../daily/2026-11-17.md)
   - 예: The client already has the test results, so they don't need it reported back; just send the final invoice.
-- **X is an application like any other** — X도 다른 것과 똑같은 하나일 뿐이다. 예외일 거라는 오해를 먼저 깬다. ≈ no exception, just another X. ↔ a special case. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **X is an application like any other** — X도 다른 것과 똑같은 하나일 뿐이다. 예외일 거라는 오해를 먼저 깬다. ≈ no exception, just another X. ↔ a special case. [→ daily](../../daily/2026-11-17.md)
   - 예: The admin account is a user like any other, so it still needs to go through the same password rotation.
-- **No drift back to over-building.** — 모르는 사이 다시 과하게 만드는 쪽으로 흘러가지 말 것. `drift back to`. ≈ slide back into, revert to. ↔ stick with. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **No drift back to over-building.** — 모르는 사이 다시 과하게 만드는 쪽으로 흘러가지 말 것. `drift back to`. ≈ slide back into, revert to. ↔ stick with. [→ daily](../../daily/2026-11-17.md)
   - 예: After the first sprint, the team started to drift back to long status meetings, so we capped them at fifteen minutes.
-- **Ship the lazy version and question it in the same response.** — 최소안을 내놓으면서 같은 답에서 그걸로 충분한지 물어라. ≈ deliver a first cut and ask for feedback. ↔ wait for full requirements. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **Ship the lazy version and question it in the same response.** — 최소안을 내놓으면서 같은 답에서 그걸로 충분한지 물어라. ≈ deliver a first cut and ask for feedback. ↔ wait for full requirements. [→ daily](../../daily/2026-11-17.md)
   - 예: I shipped the simple CSV export and questioned it in the same message: "Does this cover it, or do you need Excel formatting too?"
-- **User insists on the full version → build it** — 상대가 끝까지 원하면 따지지 말고 해 줘라. `insist on`. ≈ is set on, holds firm on. ↔ is open to alternatives. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **User insists on the full version → build it** — 상대가 끝까지 원하면 따지지 말고 해 줘라. `insist on`. ≈ is set on, holds firm on. ↔ is open to alternatives. [→ daily](../../daily/2026-11-17.md)
   - 예: If the client insists on a printed report, we print it, even though the dashboard has the same numbers.
-- **when the task obviously needs them** — 작업에 뻔히 필요할 때만. 추측으로 다 챙기지 말라는 기준. ≈ when it's clearly required. ↔ just in case. [→ daily](../../daily/2026-11-17/new-expressions.md)
+- **when the task obviously needs them** — 작업에 뻔히 필요할 때만. 추측으로 다 챙기지 말라는 기준. ≈ when it's clearly required. ↔ just in case. [→ daily](../../daily/2026-11-17.md)
   - 예: Pack the extra cables when the site visit obviously needs them; otherwise travel light.
-- **I left it unstaged as theirs.** — 그쪽 작업이라 스테이징하지 않고 뒀다. `leave + 목적어 + 형용사`, `as theirs` 가 이유. ≈ I kept it out of my commit. ↔ I folded it into my commit. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **I left it unstaged as theirs.** — 그쪽 작업이라 스테이징하지 않고 뒀다. `leave + 목적어 + 형용사`, `as theirs` 가 이유. ≈ I kept it out of my commit. ↔ I folded it into my commit. [→ daily](../../daily/2026-11-18.md)
   - 예: The config change wasn't part of my task, so I left it unstaged as theirs.
-- **Nothing blocked the build.** — 작업을 막은 건 없었다. 문제 목록 앞에서 수위를 먼저 정한다. ≈ there were no blockers. ↔ we hit a blocker. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **Nothing blocked the build.** — 작업을 막은 건 없었다. 문제 목록 앞에서 수위를 먼저 정한다. ≈ there were no blockers. ↔ we hit a blocker. [→ daily](../../daily/2026-11-18.md)
   - 예: Nothing blocked the build, but two questions came up that the spec doesn't answer.
-- **The tests caught one real mock bug** — 테스트가 진짜 버그를 하나 잡아냈다. `catch a bug` 연어, `real` 은 형식적 지적이 아님. ≈ the tests flagged a genuine bug. ↔ the bug slipped through. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **The tests caught one real mock bug** — 테스트가 진짜 버그를 하나 잡아냈다. `catch a bug` 연어, `real` 은 형식적 지적이 아님. ≈ the tests flagged a genuine bug. ↔ the bug slipped through. [→ daily](../../daily/2026-11-18.md)
   - 예: The new contract tests caught one real bug: the total came out as a string when the list was empty.
-- **Don't silently work around it.** — 말없이 우회하지 마라. `work around` 는 고치지 않고 피해 가기, 금지의 핵심은 `silently`. ≈ don't paper over it. ↔ flag it, raise it. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **Don't silently work around it.** — 말없이 우회하지 마라. `work around` 는 고치지 않고 피해 가기, 금지의 핵심은 `silently`. ≈ don't paper over it. ↔ flag it, raise it. [→ daily](../../daily/2026-11-18.md)
   - 예: If the deploy script fails, file a ticket; don't silently work around it by copying files by hand.
-- **You own every subagent's work.** — 맡긴 일의 결과도 네 책임이다. `own` 은 끝까지 책임지다. ≈ you're accountable for it, the buck stops with you. ↔ it's not on me. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **You own every subagent's work.** — 맡긴 일의 결과도 네 책임이다. `own` 은 끝까지 책임지다. ≈ you're accountable for it, the buck stops with you. ↔ it's not on me. [→ daily](../../daily/2026-11-18.md)
   - 예: You own every contractor's work, so read the report yourself before you forward it to the client.
-- **work the user steps away from to trust later** — 자리를 비웠다가 나중에 믿고 받을 작업. `step away from` = 잠깐 자리를 뜨다. ≈ hands-off work, set-and-forget tasks. ↔ work you supervise live. [→ daily](../../daily/2026-11-18/new-expressions.md)
+- **work the user steps away from to trust later** — 자리를 비웠다가 나중에 믿고 받을 작업. `step away from` = 잠깐 자리를 뜨다. ≈ hands-off work, set-and-forget tasks. ↔ work you supervise live. [→ daily](../../daily/2026-11-18.md)
   - 예: Overnight batch jobs are work you step away from to trust later, so they need clear logs.
-- **told chairman to go by described content** — 적힌 내용을 기준으로 판단하라고 했다. `go by X` = X를 기준으로 삼다. ≈ rely on, trust X over Y. ↔ disregard. [→ daily](../../daily/2026-11-19/new-expressions.md)
+- **told chairman to go by described content** — 적힌 내용을 기준으로 판단하라고 했다. `go by X` = X를 기준으로 삼다. ≈ rely on, trust X over Y. ↔ disregard. [→ daily](../../daily/2026-11-19.md)
   - 예: If the ticket number and the description don't match, go by the description.
-- **(dev-environment left as is)** — 그대로 둠. `leave X as is`, 복수여도 `as is`. ≈ left alone, left unchanged. ↔ reworked. [→ daily](../../daily/2026-11-19/new-expressions.md)
+- **(dev-environment left as is)** — 그대로 둠. `leave X as is`, 복수여도 `as is`. ≈ left alone, left unchanged. ↔ reworked. [→ daily](../../daily/2026-11-19.md)
   - 예: I fixed the typo in the header and left the rest of the page as is.
-- **don't decline a native-app task just because there's no dedicated MCP for it** — ~라는 이유만으로 거절하지 마라. `not … just because …`, `decline` 은 정중한 거절. ≈ don't turn it down merely because …. ↔ take it on anyway. [→ daily](../../daily/2026-11-19/new-expressions.md)
+- **don't decline a native-app task just because there's no dedicated MCP for it** — ~라는 이유만으로 거절하지 마라. `not … just because …`, `decline` 은 정중한 거절. ≈ don't turn it down merely because …. ↔ take it on anyway. [→ daily](../../daily/2026-11-19.md)
   - 예: Don't reject the proposal just because it came from outside the team.
-- **Issues live in GitHub Issues** — 이슈는 GitHub Issues 에 둔다. 무생물 주어 + `live in` = ~에 자리 잡고 있다. ≈ are kept in, are tracked in, reside in(격식). [→ daily](../../daily/2026-11-19/new-expressions.md)
+- **Issues live in GitHub Issues** — 이슈는 GitHub Issues 에 둔다. 무생물 주어 + `live in` = ~에 자리 잡고 있다. ≈ are kept in, are tracked in, reside in(격식). [→ daily](../../daily/2026-11-19.md)
   - 예: Design decisions live in the decision log, not in chat threads.
-- **real env still wins** — 그래도 실제 환경 변수가 우선한다. 우선순위를 `win` 으로 말하는 개발자 구어. ≈ takes precedence(격식), takes priority. ↔ loses out, is ignored. [→ daily](../../daily/2026-11-20/new-expressions.md)
+- **real env still wins** — 그래도 실제 환경 변수가 우선한다. 우선순위를 `win` 으로 말하는 개발자 구어. ≈ takes precedence(격식), takes priority. ↔ loses out, is ignored. [→ daily](../../daily/2026-11-20.md)
   - 예: You can set a default in the file, but the command-line flag still wins.
-- **Lead with the result** — 결과부터 말하라. `lead with X` = X 를 맨 앞에 내세우다. ≈ start with the conclusion, put the bottom line up front. ↔ bury the lede. [→ daily](../../daily/2026-11-20/new-expressions.md)
+- **Lead with the result** — 결과부터 말하라. `lead with X` = X 를 맨 앞에 내세우다. ≈ start with the conclusion, put the bottom line up front. ↔ bury the lede. [→ daily](../../daily/2026-11-20.md)
   - 예: When you write the incident summary, lead with the result and put the timeline below it.
-- **The choice is yours** — 고르는 건 네 몫이다. 선택지를 설명한 뒤 결정을 넘길 때. ≈ It's up to you, It's your call(구어), at your discretion(격식). [→ daily](../../daily/2026-11-20/new-expressions.md)
+- **The choice is yours** — 고르는 건 네 몫이다. 선택지를 설명한 뒤 결정을 넘길 때. ≈ It's up to you, It's your call(구어), at your discretion(격식). [→ daily](../../daily/2026-11-20.md)
   - 예: We can ship today or wait for the fix; the choice is yours, but I'd wait.
-- **Don't lowball `max_tokens`** — `max_tokens` 를 너무 낮게 잡지 마라. ≈ underestimate (중립, 문어), set … too low (가장 평이), skimp on (아낀다는 어감, 구어). ↔ pad (넉넉히 얹다), overprovision. [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **Don't lowball `max_tokens`** — `max_tokens` 를 너무 낮게 잡지 마라. ≈ underestimate (중립, 문어), set … too low (가장 평이), skimp on (아낀다는 어감, 구어). ↔ pad (넉넉히 얹다), overprovision. [→ daily](../../daily/2026-11-21.md)
   - 예: Don't lowball the timeout, because a retry costs more than a few extra seconds of waiting.
-- **`high` is often the sweet spot balancing quality and token efficiency** — `high` 가 품질과 토큰 효율의 균형이 가장 좋은 지점인 경우가 많다. ≈ the optimal trade-off (격식, 문어), a good middle ground (타협이라는 어감), the right balance (가장 평이). [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **`high` is often the sweet spot balancing quality and token efficiency** — `high` 가 품질과 토큰 효율의 균형이 가장 좋은 지점인 경우가 많다. ≈ the optimal trade-off (격식, 문어), a good middle ground (타협이라는 어감), the right balance (가장 평이). [→ daily](../../daily/2026-11-21.md)
   - 예: For this dataset, a batch size of 64 is the sweet spot between speed and memory use.
-- **These sound alike but are different packages** — 이름은 비슷하게 들리지만 서로 다른 패키지다. ≈ are easy to confuse (혼동 가능성에 초점), have similar names (가장 평이), are not to be confused with (격식, 문어). [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **These sound alike but are different packages** — 이름은 비슷하게 들리지만 서로 다른 패키지다. ≈ are easy to confuse (혼동 가능성에 초점), have similar names (가장 평이), are not to be confused with (격식, 문어). [→ daily](../../daily/2026-11-21.md)
   - 예: `debounce` and `throttle` sound alike but are different tools: one waits for silence, the other limits the rate.
-- **a batteries-included coding/filesystem agent** — 필요한 게 다 들어 있는 코딩·파일시스템 에이전트. ≈ full-featured (기능이 많다는 중립 표현), out-of-the-box (설정 없이 바로), all-in-one (제품 소개 어투). ↔ bare-bones, bring-your-own. [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **a batteries-included coding/filesystem agent** — 필요한 게 다 들어 있는 코딩·파일시스템 에이전트. ≈ full-featured (기능이 많다는 중립 표현), out-of-the-box (설정 없이 바로), all-in-one (제품 소개 어투). ↔ bare-bones, bring-your-own. [→ daily](../../daily/2026-11-21.md)
   - 예: Django is a batteries-included framework, so you get auth and an admin panel on day one.
-- **they tell you what to do but not where, so ask** — 무엇을 하라는 건 알려 주지만 어디에 하라는 건 없으니, 물어라. ≈ the scope is unclear (명사로 짧게, 격식), it leaves the scope open (문어), it doesn't say which files (가장 평이). [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **they tell you what to do but not where, so ask** — 무엇을 하라는 건 알려 주지만 어디에 하라는 건 없으니, 물어라. ≈ the scope is unclear (명사로 짧게, 격식), it leaves the scope open (문어), it doesn't say which files (가장 평이). [→ daily](../../daily/2026-11-21.md)
   - 예: The ticket tells us what to change but not why, so ask before you start.
-- **On no, move on without pushing.** — 거절하면 더 권하지 말고 넘어가라. ≈ don't press the point (조금 격식), let it go (회화), don't insist (가장 평이). ↔ keep nudging, follow up repeatedly. [→ daily](../../daily/2026-11-21/new-expressions.md)
+- **On no, move on without pushing.** — 거절하면 더 권하지 말고 넘어가라. ≈ don't press the point (조금 격식), let it go (회화), don't insist (가장 평이). ↔ keep nudging, follow up repeatedly. [→ daily](../../daily/2026-11-21.md)
   - 예: Offer the upgrade once; on no, move on without pushing.
-- **The user chose brevity over narration.** — 사용자는 과정 설명보다 간결함을 택했다. ≈ prefer A to B (취향·경향), opt for A rather than B (격식, 문어), go with A, not B (회화). ↔ want both, refuse to pick. [→ daily](../../daily/2026-11-22/new-expressions.md)
+- **The user chose brevity over narration.** — 사용자는 과정 설명보다 간결함을 택했다. ≈ prefer A to B (취향·경향), opt for A rather than B (격식, 문어), go with A, not B (회화). ↔ want both, refuse to pick. [→ daily](../../daily/2026-11-22.md)
   - 예: For the incident report, we chose accuracy over speed and held it until the logs were verified.
-- **Skip hedging boilerplate.** — 얼버무리는 상투 문구는 빼라. ≈ drop the disclaimers (회화), cut the qualifiers (글쓰기 조언), omit unnecessary caveats (격식). ↔ hedge your bets, pile on caveats. [→ daily](../../daily/2026-11-22/new-expressions.md)
+- **Skip hedging boilerplate.** — 얼버무리는 상투 문구는 빼라. ≈ drop the disclaimers (회화), cut the qualifiers (글쓰기 조언), omit unnecessary caveats (격식). ↔ hedge your bets, pile on caveats. [→ daily](../../daily/2026-11-22.md)
   - 예: Skip the hedging boilerplate and just tell me whether the migration is safe to run.
-- **Lazy means writing less code, not picking the flimsier algorithm.** — 게으르다는 것은 코드를 덜 쓴다는 뜻이지 더 부실한 알고리즘을 고른다는 뜻이 아니다. ≈ shakier (불안정), weaker (가장 평이), less robust (격식). ↔ sturdier, more robust. [→ daily](../../daily/2026-11-22/new-expressions.md)
+- **Lazy means writing less code, not picking the flimsier algorithm.** — 게으르다는 것은 코드를 덜 쓴다는 뜻이지 더 부실한 알고리즘을 고른다는 뜻이 아니다. ≈ shakier (불안정), weaker (가장 평이), less robust (격식). ↔ sturdier, more robust. [→ daily](../../daily/2026-11-22.md)
   - 예: Moving fast means shipping smaller changes, not picking the flimsier design.
-- **Otherwise carry on with the request and do not mention these servers.** — 그 밖의 경우에는 요청을 그대로 진행하고 이 서버들은 언급하지 마라. ≈ proceed with the request (격식), go ahead with it (회화), keep going as usual (가장 평이). ↔ hold off on the request, stop and flag it. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **Otherwise carry on with the request and do not mention these servers.** — 그 밖의 경우에는 요청을 그대로 진행하고 이 서버들은 언급하지 마라. ≈ proceed with the request (격식), go ahead with it (회화), keep going as usual (가장 평이). ↔ hold off on the request, stop and flag it. [→ daily](../../daily/2026-11-23.md)
   - 예: If the build fails, ping me; otherwise carry on with the deploy and don't wait for my review.
-- **a sign-in may still be good** — 로그인이 아직 살아 있을지도 모른다. ≈ may still be valid (격식·문서), might not have expired yet (풀어 쓴 말), is probably still live (구어, 세션·연결에). ↔ has expired, has been revoked. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **a sign-in may still be good** — 로그인이 아직 살아 있을지도 모른다. ≈ may still be valid (격식·문서), might not have expired yet (풀어 쓴 말), is probably still live (구어, 세션·연결에). ↔ has expired, has been revoked. [→ daily](../../daily/2026-11-23.md)
   - 예: Try the old API key first; it may still be good until the end of the month.
-- **Proactively use when Claude Code is stuck** — Claude Code 가 막혔을 때 먼저 나서서 써라. ≈ has hit a wall (더 세고 생생함), is blocked (남·외부 요인 때문에 못 나감), isn't making headway (격식 섞인 완곡). ↔ is making progress, is unblocked. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **Proactively use when Claude Code is stuck** — Claude Code 가 막혔을 때 먼저 나서서 써라. ≈ has hit a wall (더 세고 생생함), is blocked (남·외부 요인 때문에 못 나감), isn't making headway (격식 섞인 완곡). ↔ is making progress, is unblocked. [→ daily](../../daily/2026-11-23.md)
   - 예: I've been stuck on this race condition since Monday, so I'd like a second pair of eyes.
-- **picking up where you left off** — 멈춘 데서부터 다시 이어 가기. ≈ resume (격식, 한 단어), get back to it (회화, 어디서부터인지는 말 안 함), continue from the last checkpoint (기술 문서). ↔ start over, start from scratch. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **picking up where you left off** — 멈춘 데서부터 다시 이어 가기. ≈ resume (격식, 한 단어), get back to it (회화, 어디서부터인지는 말 안 함), continue from the last checkpoint (기술 문서). ↔ start over, start from scratch. [→ daily](../../daily/2026-11-23.md)
   - 예: I saved my notes last night, so this morning I just picked up where I left off.
-- **wants unfinished work recorded so it isn't lost overnight** — 밤사이 사라지지 않도록 못 끝낸 일을 적어 두고 싶어 한다. ≈ wants a record of what's left (명사로), needs the open items logged (업무 어투), would like outstanding work captured (격식, `outstanding` = 미결). [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **wants unfinished work recorded so it isn't lost overnight** — 밤사이 사라지지 않도록 못 끝낸 일을 적어 두고 싶어 한다. ≈ wants a record of what's left (명사로), needs the open items logged (업무 어투), would like outstanding work captured (격식, `outstanding` = 미결). [→ daily](../../daily/2026-11-23.md)
   - 예: She wants the rollback steps written down so they aren't forgotten by the next release.
-- **work that has returned half-done** — 하다 만 채로 돌아온 일. ≈ half-finished (거의 같음), incomplete (격식·중립), a half-baked job (구어, 깔보는 어감). ↔ fully done, finished end to end. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **work that has returned half-done** — 하다 만 채로 돌아온 일. ≈ half-finished (거의 같음), incomplete (격식·중립), a half-baked job (구어, 깔보는 어감). ↔ fully done, finished end to end. [→ daily](../../daily/2026-11-23.md)
   - 예: The refactor came back half-done, with two of the five modules still on the old interface.
-- **formalizing a process that lives in someone's head** — 누군가의 머릿속에만 있는 절차를 공식화하기. ≈ exists only in someone's memory (격식), nobody ever wrote it down (회화), is undocumented (한 단어, 건조). ↔ is written down, is documented. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **formalizing a process that lives in someone's head** — 누군가의 머릿속에만 있는 절차를 공식화하기. ≈ exists only in someone's memory (격식), nobody ever wrote it down (회화), is undocumented (한 단어, 건조). ↔ is written down, is documented. [→ daily](../../daily/2026-11-23.md)
   - 예: Right now the release checklist lives in Minsu's head, and that's a risk every time he's on leave.
-- **Channels a senior dev who has seen everything** — 볼 꼴 다 본 시니어 개발자를 빙의한다. ≈ takes on the mindset of (격식·중립), acts like (가장 평이), does its best impression of (흉내, 농담조). [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **Channels a senior dev who has seen everything** — 볼 꼴 다 본 시니어 개발자를 빙의한다. ≈ takes on the mindset of (격식·중립), acts like (가장 평이), does its best impression of (흉내, 농담조). [→ daily](../../daily/2026-11-23.md)
   - 예: In code review she channels a QA engineer who has seen everything break at least once.
-- **reading legwork delegated to a background agent** — 자료 읽는 품을 백그라운드 에이전트에게 넘기기. ≈ grunt work (더 낮춰 부르는 구어), the groundwork (기초를 닦는 일, 긍정적), preliminary research (격식). [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **reading legwork delegated to a background agent** — 자료 읽는 품을 백그라운드 에이전트에게 넘기기. ≈ grunt work (더 낮춰 부르는 구어), the groundwork (기초를 닦는 일, 긍정적), preliminary research (격식). [→ daily](../../daily/2026-11-23.md)
   - 예: I'll make the call on the vendor, but can you do the legwork of collecting the three quotes?
-- **I'm torn between X and Y** — X 와 Y 사이에서 갈팡질팡이다. ≈ I can't decide between (가장 평이), I'm on the fence about (어느 쪽으로도 안 기운 상태, 구어), I'm weighing A against B (저울질 중, 격식 섞임). ↔ I've made up my mind, I'm set on X. [→ daily](../../daily/2026-11-23/new-expressions.md)
+- **I'm torn between X and Y** — X 와 Y 사이에서 갈팡질팡이다. ≈ I can't decide between (가장 평이), I'm on the fence about (어느 쪽으로도 안 기운 상태, 구어), I'm weighing A against B (저울질 중, 격식 섞임). ↔ I've made up my mind, I'm set on X. [→ daily](../../daily/2026-11-23.md)
   - 예: I'm torn between rewriting the parser and patching it one more time.
-- **The user hasn't heard from you in a while** — 사용자가 한동안 너에게서 소식을 못 들었다. ≈ It's been a while since you last checked in (풀어 쓴 말), you've gone quiet (구어, 살짝 채근), there has been no update for some time (격식). ↔ you've been keeping the user posted. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **The user hasn't heard from you in a while** — 사용자가 한동안 너에게서 소식을 못 들었다. ≈ It's been a while since you last checked in (풀어 쓴 말), you've gone quiet (구어, 살짝 채근), there has been no update for some time (격식). ↔ you've been keeping the user posted. [→ daily](../../daily/2026-11-24.md)
   - 예: I haven't heard from the vendor in a while, so I'll send a quick follow-up today.
-- **context-mode keeps large output out of the conversation.** — 덩치 큰 출력이 대화에 들어오지 않게 한다. ≈ prevents … from flooding (결과를 그려 줌), filters out (걸러 냄), offloads (다른 데로 넘김, 기술 용어). ↔ dumps everything into the conversation. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **context-mode keeps large output out of the conversation.** — 덩치 큰 출력이 대화에 들어오지 않게 한다. ≈ prevents … from flooding (결과를 그려 줌), filters out (걸러 냄), offloads (다른 데로 넘김, 기술 용어). ↔ dumps everything into the conversation. [→ daily](../../daily/2026-11-24.md)
   - 예: The pre-commit hook keeps secrets out of the repository.
-- **Never use it, AppleScript or other scripting to get around these limits.** — 이 제한을 피해 가려고 스크립트를 쓰지 마라. ≈ circumvent (격식), bypass (기술·보안), sidestep (슬쩍 비켜 가는 구어). ↔ stay within these limits, abide by the limits. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **Never use it, AppleScript or other scripting to get around these limits.** — 이 제한을 피해 가려고 스크립트를 쓰지 마라. ≈ circumvent (격식), bypass (기술·보안), sidestep (슬쩍 비켜 가는 구어). ↔ stay within these limits, abide by the limits. [→ daily](../../daily/2026-11-24.md)
   - 예: Don't disable the linter to get around the rule; fix the code or ask for an exception.
-- **Cuts token usage ~75% by dropping filler, articles, and pleasantries** — 군말, 관사, 인사치레를 빼서 토큰 사용을 약 75% 줄인다. ≈ stripping out filler (벗겨 냄), trimming the fluff (구어), omitting non-essential words (격식). ↔ padding the text. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **Cuts token usage ~75% by dropping filler, articles, and pleasantries** — 군말, 관사, 인사치레를 빼서 토큰 사용을 약 75% 줄인다. ≈ stripping out filler (벗겨 냄), trimming the fluff (구어), omitting non-essential words (격식). ↔ padding the text. [→ daily](../../daily/2026-11-24.md)
   - 예: You can cut the email in half by dropping the pleasantries and getting straight to the ask.
-- **ships a confident wrong fix** — 자신만만하지만 틀린 수정을 내보낸다. ≈ a plausible-looking but wrong fix (풀어 쓴 말), a fix that looks right and isn't (구어), a superficially correct patch (격식). ↔ a verified fix, a root-cause fix. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **ships a confident wrong fix** — 자신만만하지만 틀린 수정을 내보낸다. ≈ a plausible-looking but wrong fix (풀어 쓴 말), a fix that looks right and isn't (구어), a superficially correct patch (격식). ↔ a verified fix, a root-cause fix. [→ daily](../../daily/2026-11-24.md)
   - 예: Skipping the repro step is how you ship a confident wrong fix on a Friday afternoon.
-- **No essays, no feature tours, no design notes.** — 긴 글도, 기능 구경도, 설계 메모도 없이. ≈ Skip the long explanations (평이), Keep it short (가장 짧음), Refrain from lengthy commentary (격식). [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **No essays, no feature tours, no design notes.** — 긴 글도, 기능 구경도, 설계 메모도 없이. ≈ Skip the long explanations (평이), Keep it short (가장 짧음), Refrain from lengthy commentary (격식). [→ daily](../../daily/2026-11-24.md)
   - 예: Keep the PR description to what changed and why: no essays, no screenshots of unrelated pages, no apologies.
-- **re-implementing what's a few files over** — 파일 몇 개 건너에 있는 것을 다시 구현하기. ≈ duplicating code that already exists nearby (평이), reinventing the wheel (숙어), rewriting an existing helper (사실만). ↔ reusing what's already there. [→ daily](../../daily/2026-11-24/new-expressions.md)
+- **re-implementing what's a few files over** — 파일 몇 개 건너에 있는 것을 다시 구현하기. ≈ duplicating code that already exists nearby (평이), reinventing the wheel (숙어), rewriting an existing helper (사실만). ↔ reusing what's already there. [→ daily](../../daily/2026-11-24.md)
   - 예: Before writing a date helper, check whether the same thing already lives two folders over.
-- **come from sources I can't vouch for** — 내가 보증할 수 없는 출처에서 나왔다. ≈ I can't verify these sources (격식), I don't know who's behind them (구어). ↔ from a trusted publisher. [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **come from sources I can't vouch for** — 내가 보증할 수 없는 출처에서 나왔다. ≈ I can't verify these sources (격식), I don't know who's behind them (구어). ↔ from a trusted publisher. [→ daily](../../daily/2026-11-25.md)
   - 예: I haven't used that library myself, so I can't vouch for it.
-- **Note IDs come back after all** — 알고 보니 노트 ID 가 돌아온다(문장 끝 after all = 예상과 달리 결국). ≈ as it turns out (서술적), contrary to what I said earlier (격식). [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **Note IDs come back after all** — 알고 보니 노트 ID 가 돌아온다(문장 끝 after all = 예상과 달리 결국). ≈ as it turns out (서술적), contrary to what I said earlier (격식). [→ daily](../../daily/2026-11-25.md)
   - 예: The old endpoint is still up after all, so we don't need to migrate this week.
-- **which I'm assuming UpNote picks up as a tag** — UpNote 가 태그로 알아챌 것이라고 내가 가정하는 것. ≈ which I expect UpNote to treat as a tag (조금 격식), which should register as a tag (should 로 추측). [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **which I'm assuming UpNote picks up as a tag** — UpNote 가 태그로 알아챌 것이라고 내가 가정하는 것. ≈ which I expect UpNote to treat as a tag (조금 격식), which should register as a tag (should 로 추측). [→ daily](../../daily/2026-11-25.md)
   - 예: The file starts with a shebang line, which I'm assuming the installer picks up as a sign that it's executable.
-- **That settles both questions** — 그걸로 두 가지 물음이 다 정리됐다. ≈ That answers both questions (평이), Both points are now resolved (격식). ↔ That leaves both questions open. [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **That settles both questions** — 그걸로 두 가지 물음이 다 정리됐다. ≈ That answers both questions (평이), Both points are now resolved (격식). ↔ That leaves both questions open. [→ daily](../../daily/2026-11-25.md)
   - 예: The benchmark came back twice as fast, which settles the question of whether the rewrite was worth it.
-- **a 21,000-character note goes through uncut** — 21,000자짜리 노트가 잘리지 않고 그대로 넘어간다. ≈ arrives complete (평이), is delivered in full (격식). ↔ gets cut off, is truncated. [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **a 21,000-character note goes through uncut** — 21,000자짜리 노트가 잘리지 않고 그대로 넘어간다. ≈ arrives complete (평이), is delivered in full (격식). ↔ gets cut off, is truncated. [→ daily](../../daily/2026-11-25.md)
   - 예: The payment went through, but the receipt email arrived with the last line cut off.
-- **Both come down to the same thing** — 둘 다 따지고 보면 같은 문제다. ≈ both boil down to (구어), both stem from the same cause (격식), it's the same root cause (기술 보고). [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **Both come down to the same thing** — 둘 다 따지고 보면 같은 문제다. ≈ both boil down to (구어), both stem from the same cause (격식), it's the same root cause (기술 보고). [→ daily](../../daily/2026-11-25.md)
   - 예: The slow build and the flaky tests both come down to the same thing: the CI machine is out of memory.
-- **test reading and editing in one go** — 읽기와 고치기를 한 번에 시험하다. ≈ all at once (평이), in a single pass (기술 문서), in one sitting (읽기·쓰기에). ↔ one at a time, in stages. [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **test reading and editing in one go** — 읽기와 고치기를 한 번에 시험하다. ≈ all at once (평이), in a single pass (기술 문서), in one sitting (읽기·쓰기에). ↔ one at a time, in stages. [→ daily](../../daily/2026-11-25.md)
   - 예: Once the server is back, I'll run the migration and the smoke tests in one go.
-- **Two ways around it while you're remote** — 원격에 있는 동안 이를 피해 가는 방법 두 가지. ≈ two workarounds (기술 문서), two options in the meantime (평이), two ways to get by (구어). [→ daily](../../daily/2026-11-25/new-expressions.md)
+- **Two ways around it while you're remote** — 원격에 있는 동안 이를 피해 가는 방법 두 가지. ≈ two workarounds (기술 문서), two options in the meantime (평이), two ways to get by (구어). [→ daily](../../daily/2026-11-25.md)
   - 예: There's no way around the approval step, but you can start the paperwork today.
-- **They are chosen to pull against each other** — 서로 반대쪽으로 당기도록 골랐다. ≈ are deliberately opposed (격식), balance each other out (결과 쪽), are in tension (문어). ↔ pull in the same direction. [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **They are chosen to pull against each other** — 서로 반대쪽으로 당기도록 골랐다. ≈ are deliberately opposed (격식), balance each other out (결과 쪽), are in tension (문어). ↔ pull in the same direction. [→ daily](../../daily/2026-11-26.md)
   - 예: Speed and safety pull against each other, so every release is a compromise between them.
-- **the friend who asks the questions you are avoiding** — 네가 피하고 있는 질문을 던져 주는 친구. ≈ a devil's advocate (일부러 반대편), a straight shooter (돌려 말하지 않는 사람). ↔ a yes-man. [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **the friend who asks the questions you are avoiding** — 네가 피하고 있는 질문을 던져 주는 친구. ≈ a devil's advocate (일부러 반대편), a straight shooter (돌려 말하지 않는 사람). ↔ a yes-man. [→ daily](../../daily/2026-11-26.md)
   - 예: A good reviewer is the colleague who asks the questions you are avoiding.
-- **A brilliant idea with no first step gets called out** — 첫걸음이 없는 멋진 아이디어는 지적당한다. `get called out` 은 빈틈을 사람들 앞에서 짚이는 것. ≈ gets flagged (중립), gets challenged (격식), gets shot down (기각). ↔ gets waved through. [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **A brilliant idea with no first step gets called out** — 첫걸음이 없는 멋진 아이디어는 지적당한다. `get called out` 은 빈틈을 사람들 앞에서 짚이는 것. ≈ gets flagged (중립), gets challenged (격식), gets shot down (기각). ↔ gets waved through. [→ daily](../../daily/2026-11-26.md)
   - 예: Estimates with no buffer get called out in our planning meetings.
-- **generic briefs get generic advice** — 뻔한 브리프에는 뻔한 조언이 돌아온다. ≈ garbage in, garbage out (기술 구어), vague questions get vague answers (같은 틀). [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **generic briefs get generic advice** — 뻔한 브리프에는 뻔한 조언이 돌아온다. ≈ garbage in, garbage out (기술 구어), vague questions get vague answers (같은 틀). [→ daily](../../daily/2026-11-26.md)
   - 예: Give the agency real numbers, because generic briefs get generic advice.
-- **lean fully into your angle** — 균형 잡으려 하지 말고 네 관점을 끝까지 밀어라. ≈ commit to your position (격식), go all in on (구어). ↔ hedge, sit on the fence. [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **lean fully into your angle** — 균형 잡으려 하지 말고 네 관점을 끝까지 밀어라. ≈ commit to your position (격식), go all in on (구어). ↔ hedge, sit on the fence. [→ daily](../../daily/2026-11-26.md)
   - 예: Don't apologize for the constraint, lean into it and make it the feature.
-- **with the brief in reach it becomes a fifth insider** — 브리프가 손 닿는 데 있으면 다섯 번째 내부자가 되고 만다. ≈ within reach (더 흔함), at hand (문어), with access to the brief (기술 문체). ↔ out of reach, off limits. [→ daily](../../daily/2026-11-26/new-expressions.md)
+- **with the brief in reach it becomes a fifth insider** — 브리프가 손 닿는 데 있으면 다섯 번째 내부자가 되고 만다. ≈ within reach (더 흔함), at hand (문어), with access to the brief (기술 문체). ↔ out of reach, off limits. [→ daily](../../daily/2026-11-26.md)
   - 예: With the answer key in reach, the test stops measuring anything.
-- **Spin up a background agent to do the research, so you keep working while it reads.** — 조사는 백그라운드 에이전트를 띄워 맡기고 그동안 하던 일을 계속해라. `spin up` 은 서버, 에이전트, 팀을 금방 띄우기. ≈ launch (격식), kick off (구어), fire up (가벼움). ↔ tear down, shut down. [→ daily](../../daily/2026-11-27/new-expressions.md)
+- **Spin up a background agent to do the research, so you keep working while it reads.** — 조사는 백그라운드 에이전트를 띄워 맡기고 그동안 하던 일을 계속해라. `spin up` 은 서버, 에이전트, 팀을 금방 띄우기. ≈ launch (격식), kick off (구어), fire up (가벼움). ↔ tear down, shut down. [→ daily](../../daily/2026-11-27.md)
   - 예: Spin up a staging server so we can test the migration while production stays untouched.
-- **match the existing convention, and if there is none, put it somewhere sensible and say where** — 있는 관례에 맞추고, 없으면 적당한 곳에 두고 어디인지 말해라. 위임할 때 쓰는 세 토막(규칙 있을 때, 없을 때, 보고). ≈ follow the house style (문서), use your judgment and let me know (구어). ↔ invent a new structure. [→ daily](../../daily/2026-11-27/new-expressions.md)
+- **match the existing convention, and if there is none, put it somewhere sensible and say where** — 있는 관례에 맞추고, 없으면 적당한 곳에 두고 어디인지 말해라. 위임할 때 쓰는 세 토막(규칙 있을 때, 없을 때, 보고). ≈ follow the house style (문서), use your judgment and let me know (구어). ↔ invent a new structure. [→ daily](../../daily/2026-11-27.md)
   - 예: Follow the naming scheme in the repo, and if there isn't one, pick something sensible and tell me what you chose.
-- **which belong to other work** — 내 것이 아닌 변경을 건드리지 않았다고 알릴 때. ≈ which aren't ours, which are from another session. ↔ which are part of this change. [→ daily](../../daily/2026-11-28/new-expressions.md)
+- **which belong to other work** — 내 것이 아닌 변경을 건드리지 않았다고 알릴 때. ≈ which aren't ours, which are from another session. ↔ which are part of this change. [→ daily](../../daily/2026-11-28.md)
   - 예: I didn't touch the `core/` changes, which belong to other work.
-- **I adjusted the scope to …** — 범위를 ~에 맞게 조정했다. 바뀐 조건을 `to` 뒤에 나열. ≈ I narrowed the scope to, I switched gears to. ↔ I widened the scope. [→ daily](../../daily/2026-11-28/new-expressions.md)
+- **I adjusted the scope to …** — 범위를 ~에 맞게 조정했다. 바뀐 조건을 `to` 뒤에 나열. ≈ I narrowed the scope to, I switched gears to. ↔ I widened the scope. [→ daily](../../daily/2026-11-28.md)
   - 예: You added the vLLM-only condition, so I adjusted the scope to small open-weight models that run on our own GPUs.
-- **can't take global installs** — `take` = 받아 주다. 도구·시스템이 어떤 방식을 지원하지 않는다는 구어 표현. ≈ doesn't support, won't accept. ↔ handles X fine. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **can't take global installs** — `take` = 받아 주다. 도구·시스템이 어떤 방식을 지원하지 않는다는 구어 표현. ≈ doesn't support, won't accept. ↔ handles X fine. [→ daily](../../daily/2026-12-01.md)
   - 예: The old build server can't take more than two parallel jobs, so the nightly run queues up after midnight.
-- **That could clash with your workflow.** — 새 도구·규칙이 상대의 기존 방식과 부딪칠 수 있다는 정중한 경고. ≈ conflict with, get in the way of. ↔ fit in with. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **That could clash with your workflow.** — 새 도구·규칙이 상대의 기존 방식과 부딪칠 수 있다는 정중한 경고. ≈ conflict with, get in the way of. ↔ fit in with. [→ daily](../../daily/2026-12-01.md)
   - 예: Turning on auto-format at save could clash with the linter rules your team already uses.
-- **I haven't added it; tell me if you want it.** — 제안만 하고 실행은 보류, 결정권을 넘기는 맺음말. ≈ Let me know if you'd like me to add it, Your call. ↔ I went ahead and added it. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **I haven't added it; tell me if you want it.** — 제안만 하고 실행은 보류, 결정권을 넘기는 맺음말. ≈ Let me know if you'd like me to add it, Your call. ↔ I went ahead and added it. [→ daily](../../daily/2026-12-01.md)
   - 예: I drafted the reply to the vendor but haven't sent it; tell me if you want it to go out today.
-- **Watch out:** — 보고 중간에 주의 사항을 띄우는 글머리 꼬리표. ≈ Heads-up:, Caution:, Gotcha:. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **Watch out:** — 보고 중간에 주의 사항을 띄우는 글머리 꼬리표. ≈ Heads-up:, Caution:, Gotcha:. [→ daily](../../daily/2026-12-01.md)
   - 예: Watch out: the staging database is shared, so a cleanup script there wipes everyone's test data.
-- **Be cautious with anything under 100.** — `anything under + 수치` 로 기준선 긋고 그 아래는 조심하라기. ≈ be careful with, think twice about. ↔ a safe bet. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **Be cautious with anything under 100.** — `anything under + 수치` 로 기준선 긋고 그 아래는 조심하라기. ≈ be careful with, think twice about. ↔ a safe bet. [→ daily](../../daily/2026-12-01.md)
   - 예: Prefer packages with recent releases, and be cautious with anything that hasn't been updated in two years.
-- **a common enough task that a skill likely exists** — `a + 형용사 + enough + 명사 + that 절` — 이 정도로 흔하면 이미 있겠다는 추론. ≈ so common that. ↔ niche enough that nothing exists yet. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **a common enough task that a skill likely exists** — `a + 형용사 + enough + 명사 + that 절` — 이 정도로 흔하면 이미 있겠다는 추론. ≈ so common that. ↔ niche enough that nothing exists yet. [→ daily](../../daily/2026-12-01.md)
   - 예: Date parsing is a common enough problem that the standard library almost certainly handles it.
-- **wish they had help with** — `wish + 과거형` — 지금은 없는 도움을 바람. ≈ could use some help with, would benefit from support with. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **wish they had help with** — `wish + 과거형` — 지금은 없는 도움을 바람. ≈ could use some help with, would benefit from support with. [→ daily](../../daily/2026-12-01.md)
   - 예: A lot of new hires wish they had help with the internal tools during their first week.
-- **If this is something you do often** — 반복 작업이면 도구화를 권하는 완충 표현. ≈ If you find yourself doing this a lot, If this is a recurring task. ↔ If it's a one-off. [→ daily](../../daily/2026-12-01/new-expressions.md)
+- **If this is something you do often** — 반복 작업이면 도구화를 권하는 완충 표현. ≈ If you find yourself doing this a lot, If this is a recurring task. ↔ If it's a one-off. [→ daily](../../daily/2026-12-01.md)
   - 예: If this is something you do often, it might be worth writing a small script for it.
-- **Is there any non-admin way for a regular user to see …?** — 권한 없이 확인할 방법이 있는지 묻기(`a way for A to B`). ≈ Can a regular user see … without admin rights?, How would a non-admin check …? [→ daily](../../daily/2026-12-02/new-expressions.md)
+- **Is there any non-admin way for a regular user to see …?** — 권한 없이 확인할 방법이 있는지 묻기(`a way for A to B`). ≈ Can a regular user see … without admin rights?, How would a non-admin check …? [→ daily](../../daily/2026-12-02.md)
   - 예: Is there any way for a contractor to see the build logs without getting full repo access?
-- **Focus on ones available on Self-Managed.** — 긴 목록에서 해당하는 것만 보라고 범위 좁히기. `ones` 가 앞 명사를 받음. ≈ concentrate on, stick to. ↔ cover everything. [→ daily](../../daily/2026-12-02/new-expressions.md)
+- **Focus on ones available on Self-Managed.** — 긴 목록에서 해당하는 것만 보라고 범위 좁히기. `ones` 가 앞 명사를 받음. ≈ concentrate on, stick to. ↔ cover everything. [→ daily](../../daily/2026-12-02.md)
   - 예: There are forty settings in that panel, so focus on the ones that affect performance.
-- **ends it early** — 다 끝나기 전에 도중에서 끊다. ≈ cut it short, abort, terminate prematurely. ↔ let it run to completion. [→ daily](../../daily/2026-12-02/new-expressions.md)
+- **ends it early** — 다 끝나기 전에 도중에서 끊다. ≈ cut it short, abort, terminate prematurely. ↔ let it run to completion. [→ daily](../../daily/2026-12-02.md)
   - 예: If the first ten rows already look wrong, press Ctrl+C and end the run early.
-- **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02/new-expressions.md)
+- **unless the user asked to switch context** — 하던 일에서 다른 일로 주의를 옮기는 `switch context`. ≈ change focus, shift gears. ↔ stay on task. [→ daily](../../daily/2026-12-02.md)
   - 예: I try not to switch context in the morning, so I answer messages after lunch.
-- **covers some of the same ground as** — 다루는 범위가 일부 겹친다. `cover ground` 는 범위를 다룬다는 뜻. ≈ overlaps with, does a lot of what X already does. ↔ picks up where X leaves off. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **covers some of the same ground as** — 다루는 범위가 일부 겹친다. `cover ground` 는 범위를 다룬다는 뜻. ≈ overlaps with, does a lot of what X already does. ↔ picks up where X leaves off. [→ daily](../../daily/2026-12-03.md)
   - 예: The new onboarding guide covers some of the same ground as the wiki page, so we should decide which one to keep.
-- **I'm reading them in chunks** — 한 번에 못 다뤄 조각조각 나눠 읽는다. `in chunks` 는 덩어리 단위로. ≈ piece by piece, in batches. ↔ in one go, all at once. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **I'm reading them in chunks** — 한 번에 못 다뤄 조각조각 나눠 읽는다. `in chunks` 는 덩어리 단위로. ≈ piece by piece, in batches. ↔ in one go, all at once. [→ daily](../../daily/2026-12-03.md)
   - 예: The export is too big to load at once, so I'm reading it in chunks of 10,000 rows.
-- **which clashes with the always-on ponytail mode** — 방침·규칙이 서로 부딪친다. 쉼표 + `which` 가 앞 절 전체를 받는다. ≈ conflicts with, is at odds with, goes against. ↔ fits in with. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **which clashes with the always-on ponytail mode** — 방침·규칙이 서로 부딪친다. 쉼표 + `which` 가 앞 절 전체를 받는다. ≈ conflicts with, is at odds with, goes against. ↔ fits in with. [→ daily](../../daily/2026-12-03.md)
   - 예: The vendor wants weekly releases, which clashes with our rule of freezing changes before month-end.
-- **the agent will improvise a reviewer** — 준비된 게 없어 즉석에서 꾸며 쓴다. `improvise` 는 목적어를 바로 받는다. ≈ make do with, wing it. ↔ follow the plan, go by the book. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **the agent will improvise a reviewer** — 준비된 게 없어 즉석에서 꾸며 쓴다. `improvise` 는 목적어를 바로 받는다. ≈ make do with, wing it. ↔ follow the plan, go by the book. [→ daily](../../daily/2026-12-03.md)
   - 예: The projector died five minutes before the meeting, so we had to improvise a screen with a laptop and a white wall.
-- **wasn't touched** — 작업 범위 밖이라 손대지 않았다고 안심시키는 말. ≈ was left alone, remains intact, is unaffected. ↔ was overwritten, got wiped. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **wasn't touched** — 작업 범위 밖이라 손대지 않았다고 안심시키는 말. ≈ was left alone, remains intact, is unaffected. ↔ was overwritten, got wiped. [→ daily](../../daily/2026-12-03.md)
   - 예: I only cleaned up the staging tables, so the production data wasn't touched.
-- **checking for anything pstack left behind** — 삭제·이전 뒤 남기고 간 것이 없는지 살핀다. `check for X` 는 X가 있는지 보다. ≈ leftovers, remnants, stray files. ↔ a clean uninstall. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **checking for anything pstack left behind** — 삭제·이전 뒤 남기고 간 것이 없는지 살핀다. `check for X` 는 X가 있는지 보다. ≈ leftovers, remnants, stray files. ↔ a clean uninstall. [→ daily](../../daily/2026-12-03.md)
   - 예: Before we close the old server, let's check for anything the migration left behind.
-- **three ship tests in a row bring nothing better** — 세 번 연속으로 나아진 게 없다. `in a row` 는 숫자 + 복수 명사 뒤에. ≈ consecutive, back to back. ↔ every other time, on and off. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **three ship tests in a row bring nothing better** — 세 번 연속으로 나아진 게 없다. `in a row` 는 숫자 + 복수 명사 뒤에. ≈ consecutive, back to back. ↔ every other time, on and off. [→ daily](../../daily/2026-12-03.md)
   - 예: The nightly build has failed three times in a row, so someone should look at it before the next run.
-- **when the clock has no room** — 남은 시간에 한 번 더 할 여유가 없을 때. `room` 은 불가산 '여유'. ≈ we're out of time, the schedule has no slack. ↔ there's time to spare. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **when the clock has no room** — 남은 시간에 한 번 더 할 여유가 없을 때. `room` 은 불가산 '여유'. ≈ we're out of time, the schedule has no slack. ↔ there's time to spare. [→ daily](../../daily/2026-12-03.md)
   - 예: I'd like to add one more test case, but there's no room on the clock before the demo.
-- **why the judge held any back** — 심사에서 통과시키지 않고 보류한 이유. 대명사는 `hold` 와 `back` 사이. ≈ block, put on hold, keep from shipping. ↔ wave through, give the green light. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **why the judge held any back** — 심사에서 통과시키지 않고 보류한 이유. 대명사는 `hold` 와 `back` 사이. ≈ block, put on hold, keep from shipping. ↔ wave through, give the green light. [→ daily](../../daily/2026-12-03.md)
   - 예: QA held the release back because two payment tests were still failing.
-- **a short note says what is what** — 뭐가 뭔지 알려 주는 짧은 메모. `what's what` 은 전체 사정. ≈ which is which, the lay of the land, a quick rundown. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **a short note says what is what** — 뭐가 뭔지 알려 주는 짧은 메모. `what's what` 은 전체 사정. ≈ which is which, the lay of the land, a quick rundown. [→ daily](../../daily/2026-12-03.md)
   - 예: I left a README in the folder so the next person can tell what's what.
-- **talk it through** — 결론 내기 전에 말로 차근차근 짚어 본다. `through` 가 '끝까지 훑어서'. ≈ walk me through it, think out loud, hash it out. ↔ just decide. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **talk it through** — 결론 내기 전에 말로 차근차근 짚어 본다. `through` 가 '끝까지 훑어서'. ≈ walk me through it, think out loud, hash it out. ↔ just decide. [→ daily](../../daily/2026-12-03.md)
   - 예: I'm not sure about the schema yet, so can we talk it through before I write any code?
-- **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03/new-expressions.md)
+- **Nothing builds until the owner says go.** — 승인 전에는 아무것도 시작하지 않는다는 규칙. `say go` 는 `say yes` 와 같은 꼴. ≈ wait for the go-ahead, hold off until approved. ↔ start right away. [→ daily](../../daily/2026-12-03.md)
   - 예: Nothing gets deployed until the team lead says go.
-- **call (a run) off** — 사람이 판단해서 진행 중인 것을 취소하다. ≈ cancel, scrap. ↔ go ahead with. [→ daily](../../daily/2026-12-04/new-expressions.md)
+- **call (a run) off** — 사람이 판단해서 진행 중인 것을 취소하다. ≈ cancel, scrap. ↔ go ahead with. [→ daily](../../daily/2026-12-04.md)
   - 예: The vendor demo clashed with the release, so we called it off.
-- **a plugin, not a peer** — 대등한 존재가 아니라 딸린 존재다(우선순위 근거). ≈ subordinate to. [→ daily](../../daily/2026-12-04/new-expressions.md)
+- **a plugin, not a peer** — 대등한 존재가 아니라 딸린 존재다(우선순위 근거). ≈ subordinate to. [→ daily](../../daily/2026-12-04.md)
   - 예: Our team is a support function, not a peer of the product org.
-- **nothing broke, somebody decided** — 고장이 아니라 누군가의 결정이다. ≈ It was intentional, by design. [→ daily](../../daily/2026-12-04/new-expressions.md)
+- **nothing broke, somebody decided** — 고장이 아니라 누군가의 결정이다. ≈ It was intentional, by design. [→ daily](../../daily/2026-12-04.md)
   - 예: The batch didn't fail last night — nothing broke, somebody decided to pause it.
-- **hands back** — (함수·서비스가) 돌려준다 — returns 의 구어. ≈ gives back, yields. [→ daily](../../daily/2026-12-04/new-expressions.md)
+- **hands back** — (함수·서비스가) 돌려준다 — returns 의 구어. ≈ gives back, yields. [→ daily](../../daily/2026-12-04.md)
   - 예: The login endpoint hands back a short-lived token and a refresh token.
-- **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04/new-expressions.md)
+- **say "not now"** — 거절이 아니라 '지금은 아님'으로 미루다. ≈ hold off, defer. ↔ give the green light. [→ daily](../../daily/2026-12-04.md)
   - 예: The rate limiter doesn't block you; it just says "not now" and asks you to retry.
-- **when you boil it down** — 핵심만 추리면, 결국 따지고 보면. ≈ in a nutshell. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **when you boil it down** — 핵심만 추리면, 결국 따지고 보면. ≈ in a nutshell. [→ daily](../../daily/2026-12-05.md)
   - 예: When you boil it down, most system design interviews are just users, a server, and a database.
-- **underneath the hood (= under the hood)** — 내부적으로, 속을 들여다보면. ≈ internally, behind the scenes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **underneath the hood (= under the hood)** — 내부적으로, 속을 들여다보면. ≈ internally, behind the scenes. [→ daily](../../daily/2026-12-05.md)
   - 예: Under the hood, Cassandra writes everything to a memtable before flushing it to disk.
-- **scale to the moon** — 한없이 확장되다(농담조, 문서·면접에선 피함). ≈ scale indefinitely. ↔ hit a ceiling. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **scale to the moon** — 한없이 확장되다(농담조, 문서·면접에선 피함). ≈ scale indefinitely. ↔ hit a ceiling. [→ daily](../../daily/2026-12-05.md)
   - 예: DynamoDB will scale to the moon, but you pay for every read.
-- **tack on (more RAM)** — 대충 덧붙이다, 얹다(근본 해결 아님). ≈ bolt on, add on. ↔ strip out. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **tack on (more RAM)** — 대충 덧붙이다, 얹다(근본 해결 아님). ≈ bolt on, add on. ↔ strip out. [→ daily](../../daily/2026-12-05.md)
   - 예: We can't keep tacking on more RAM; at some point we need a second server.
-- **it caps out** — 상한에 걸리다. ≈ max out, plateau. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **it caps out** — 상한에 걸리다. ≈ max out, plateau. [→ daily](../../daily/2026-12-05.md)
   - 예: A single Postgres instance caps out at around ten thousand writes per second on this hardware.
-- **worst case, you just come across as really smart** — 최악이어도 똑똑해 보이는 정도 — 손해 볼 거 없다는 화법. ≈ it can't hurt. ↔ it could backfire. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **worst case, you just come across as really smart** — 최악이어도 똑똑해 보이는 정도 — 손해 볼 거 없다는 화법. ≈ it can't hurt. ↔ it could backfire. [→ daily](../../daily/2026-12-05.md)
   - 예: Mention the write-ahead log anyway; worst case, you come across as someone who reads the docs.
-- **by all means** — 얼마든지, 꼭 그렇게 하세요. ≈ feel free to, please do. ↔ by no means. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **by all means** — 얼마든지, 꼭 그렇게 하세요. ≈ feel free to, please do. ↔ by no means. [→ daily](../../daily/2026-12-05.md)
   - 예: If you have time before the review, by all means take a look at chapter three.
-- **get you up to speed** — 필요한 수준까지 따라잡게 해 주다. ≈ fill someone in, bring up to date. ↔ fall behind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **get you up to speed** — 필요한 수준까지 따라잡게 해 주다. ≈ fill someone in, bring up to date. ↔ fall behind. [→ daily](../../daily/2026-12-05.md)
   - 예: Let me spend ten minutes getting you up to speed on how the review loop works.
-- **it's worth knowing** — 알아 둘 만하다(worth + -ing). ≈ good to know, worth keeping in mind. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **it's worth knowing** — 알아 둘 만하다(worth + -ing). ≈ good to know, worth keeping in mind. [→ daily](../../daily/2026-12-05.md)
   - 예: It's worth knowing that B-trees update pages in place while LSM trees only append.
-- **when it comes to (actually doing it)** — ~에 관해서라면, 막상 ~하는 단계가 되면(to + 동명사). ≈ as for, in terms of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **when it comes to (actually doing it)** — ~에 관해서라면, 막상 ~하는 단계가 되면(to + 동명사). ≈ as for, in terms of. [→ daily](../../daily/2026-12-05.md)
   - 예: When it comes to picking a database, start from how the data will be read.
-- **the bulk of what you're going to get asked** — ~의 대부분. ≈ most of, the lion's share of. ↔ a fraction of. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **the bulk of what you're going to get asked** — ~의 대부분. ≈ most of, the lion's share of. ↔ a fraction of. [→ daily](../../daily/2026-12-05.md)
   - 예: The bulk of the work was rewriting chapter three after the review.
-- **aren't stepping on (each other)** — 서로 침범·간섭하지 않다(ACID 격리성의 구어 풀이). ≈ interfere with, step on someone's toes. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **aren't stepping on (each other)** — 서로 침범·간섭하지 않다(ACID 격리성의 구어 풀이). ≈ interfere with, step on someone's toes. [→ daily](../../daily/2026-12-05.md)
   - 예: Each worker gets its own branch so the agents aren't stepping on each other's files.
-- **if you happen to be interviewing at** — 혹시·마침 ~하게 된다면(happen to + 동사). ≈ if by any chance, should you. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **if you happen to be interviewing at** — 혹시·마침 ~하게 된다면(happen to + 동사). ≈ if by any chance, should you. [→ daily](../../daily/2026-12-05.md)
   - 예: If you happen to be in the office tomorrow, could you check the build machine?
-- **a little bit of a flair** — 약간의 내 색깔(철자 flair; flare 는 섬광). ≈ a personal touch, my own spin. [→ daily](../../daily/2026-12-05/new-expressions.md)
+- **a little bit of a flair** — 약간의 내 색깔(철자 flair; flare 는 섬광). ≈ a personal touch, my own spin. [→ daily](../../daily/2026-12-05.md)
   - 예: I kept the book's structure but added a little bit of a flair from my own interviews.
-- **go back and forth with (someone) on (something)** — 몇 차례 의견을 주고받으며 좁혀 가다(with 사람, on 주제). ≈ hash it out, iterate with. ↔ settle it in one pass. [→ daily](../../daily/2026-12-06/new-expressions.md)
+- **go back and forth with (someone) on (something)** — 몇 차례 의견을 주고받으며 좁혀 가다(with 사람, on 주제). ≈ hash it out, iterate with. ↔ settle it in one pass. [→ daily](../../daily/2026-12-06.md)
   - 예: We went back and forth with the vendor on the column names for a week.
-- **out of credits until (time)** — 사용 한도에 걸려 그 시각까지 못 쓴다. ≈ hit its usage limit, rate-limited. [→ daily](../../daily/2026-12-06/new-expressions.md)
+- **out of credits until (time)** — 사용 한도에 걸려 그 시각까지 못 쓴다. ≈ hit its usage limit, rate-limited. [→ daily](../../daily/2026-12-06.md)
   - 예: The API key is out of credits until midnight, so the nightly job will run tomorrow.
-- **which is suspiciously fast** — 결과가 너무 좋아 오히려 의심스럽다. ≈ too good to be true. ↔ about what I'd expect. [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **which is suspiciously fast** — 결과가 너무 좋아 오히려 의심스럽다. ≈ too good to be true. ↔ about what I'd expect. [→ daily](../../daily/2026-12-07.md)
   - 예: The test suite passed in two seconds, which is suspiciously fast for 400 tests.
-- **It isn't stuck. It's slow because ...** — 멈춘 게 아니라 ~때문에 느린 것. 오해를 먼저 부정하고 원인을 댄다. ↔ it's hung. [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **It isn't stuck. It's slow because ...** — 멈춘 게 아니라 ~때문에 느린 것. 오해를 먼저 부정하고 원인을 댄다. ↔ it's hung. [→ daily](../../daily/2026-12-07.md)
   - 예: The page isn't broken. It's slow because it loads every image at full size.
-- **carries on after each failure** — 실패해도 멈추지 않고 계속 진행한다. ≈ keeps going. ↔ bails out, fails fast. [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **carries on after each failure** — 실패해도 멈추지 않고 계속 진행한다. ≈ keeps going. ↔ bails out, fails fast. [→ daily](../../daily/2026-12-07.md)
   - 예: The import script logs the bad rows and carries on with the rest of the file.
-- **so you haven't noticed** — 그래서 지금까지 못 느끼셨던 것. 상대가 몰랐던 이유를 구조 탓으로 돌리는 배려. [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **so you haven't noticed** — 그래서 지금까지 못 느끼셨던 것. 상대가 몰랐던 이유를 구조 탓으로 돌리는 배려. [→ daily](../../daily/2026-12-07.md)
   - 예: The backup job writes to a separate disk, so you haven't noticed it failing.
-- **from start to finish** — 처음부터 끝까지(전 과정). ≈ end to end, all the way through. [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **from start to finish** — 처음부터 끝까지(전 과정). ≈ end to end, all the way through. [→ daily](../../daily/2026-12-07.md)
   - 예: Let's walk through the signup flow from start to finish before the demo.
-- **That's fine for X like these that ...** — 이런 조건의 X 라면 괜찮다(범위 한정 허용). ↔ I wouldn't do that for X that ... [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **That's fine for X like these that ...** — 이런 조건의 X 라면 괜찮다(범위 한정 허용). ↔ I wouldn't do that for X that ... [→ daily](../../daily/2026-12-07.md)
   - 예: Skipping the review is fine for typo fixes like these that don't touch any logic.
-- **Want me to?** — 제가 해 드릴까요?(이유를 댄 뒤 짧은 허락 요청). ≈ Shall I?, Should I go ahead? [→ daily](../../daily/2026-12-07/new-expressions.md)
+- **Want me to?** — 제가 해 드릴까요?(이유를 댄 뒤 짧은 허락 요청). ≈ Shall I?, Should I go ahead? [→ daily](../../daily/2026-12-07.md)
   - 예: I can clean up the old branches too. Want me to?
-- **This applies beyond one doc** — 문서 하나에만 해당하지 않는다, 공통 규칙으로 올리자. ≈ this isn't specific to X. ↔ a one-off. [→ daily](../../daily/2026-12-08/new-expressions.md)
+- **This applies beyond one doc** — 문서 하나에만 해당하지 않는다, 공통 규칙으로 올리자. ≈ this isn't specific to X. ↔ a one-off. [→ daily](../../daily/2026-12-08.md)
   - 예: This applies beyond the login page, so let's move the validation into the shared form component.
-- **slightly overflows at the bottom** — 아래쪽이 조금 넘친다(레이아웃). ≈ spill over, get clipped. [→ daily](../../daily/2026-12-08/new-expressions.md)
+- **slightly overflows at the bottom** — 아래쪽이 조금 넘친다(레이아웃). ≈ spill over, get clipped. [→ daily](../../daily/2026-12-08.md)
   - 예: The last cell slightly overflows at the bottom, so I'll drop the font to 12pt.
-- **runs past the bottom of** — ~의 아래 끝선을 넘어간다. ≈ extends beyond, goes off the edge. [→ daily](../../daily/2026-12-08/new-expressions.md)
+- **runs past the bottom of** — ~의 아래 끝선을 넘어간다. ≈ extends beyond, goes off the edge. [→ daily](../../daily/2026-12-08.md)
   - 예: The chart legend runs past the bottom of the card on small screens.
-- **pushed off the slide** — 다른 요소에 밀려 장표 밖으로 나갔다. ≈ bumped off, displaced. [→ daily](../../daily/2026-12-08/new-expressions.md)
+- **pushed off the slide** — 다른 요소에 밀려 장표 밖으로 나갔다. ≈ bumped off, displaced. [→ daily](../../daily/2026-12-08.md)
   - 예: Adding the third row pushed the caption off the page.
-- **pay-as-you-go beyond the included credits** — 포함 크레딧을 넘으면 쓴 만큼 지불. ≈ usage-based billing, metered. ↔ flat-rate, prepaid. [→ daily](../../daily/2026-12-08/new-expressions.md)
+- **pay-as-you-go beyond the included credits** — 포함 크레딧을 넘으면 쓴 만큼 지불. ≈ usage-based billing, metered. ↔ flat-rate, prepaid. [→ daily](../../daily/2026-12-08.md)
   - 예: Once you use up the free tier, you pay as you go at the standard rate.
-- **I couldn't summarize it because there is no README.md at the repo root.** — 결과→원인 순으로 못 한 일을 보고. ≈ I wasn't able to ~. ↔ I've summarized it below. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **I couldn't summarize it because there is no README.md at the repo root.** — 결과→원인 순으로 못 한 일을 보고. ≈ I wasn't able to ~. ↔ I've summarized it below. [→ daily](../../daily/2026-12-09.md)
   - 예: I couldn't run the migration because the staging database was still locked by last night's backup.
-- **Tell me the right file name or path, or let me run a quick `ls` to find it** — 정보를 주거나, 내가 직접 찾게 허락하거나 두 길 제시. ≈ Either point me to X, or I can ~. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **Tell me the right file name or path, or let me run a quick `ls` to find it** — 정보를 주거나, 내가 직접 찾게 허락하거나 두 길 제시. ≈ Either point me to X, or I can ~. [→ daily](../../daily/2026-12-09.md)
   - 예: Send me the exact error message, or let me take a quick look at the logs myself.
-- **what this repo holds** — 이 저장소에 무엇이 들어 있는지. `hold` = 담고 있다(구어). ≈ what's in ~, what ~ contains. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **what this repo holds** — 이 저장소에 무엇이 들어 있는지. `hold` = 담고 있다(구어). ≈ what's in ~, what ~ contains. [→ daily](../../daily/2026-12-09.md)
   - 예: Before we archive the old drive, can you check what each folder holds?
-- **This changes how you ask, not how often.** — 방식을 바꾸는 거지 횟수를 바꾸는 게 아니다. 생략으로 범위를 좁힌다. ≈ This affects the format, not the frequency. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **This changes how you ask, not how often.** — 방식을 바꾸는 거지 횟수를 바꾸는 게 아니다. 생략으로 범위를 좁힌다. ≈ This affects the format, not the frequency. [→ daily](../../daily/2026-12-09.md)
   - 예: The new template changes how you report incidents, not how often.
-- **in plain words** — 쉬운 말로, 꾸밈없이. ≈ in plain English, in layman's terms. ↔ in jargon. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **in plain words** — 쉬운 말로, 꾸밈없이. ≈ in plain English, in layman's terms. ↔ in jargon. [→ daily](../../daily/2026-12-09.md)
   - 예: Explain the outage to the sales team in plain words; they don't need the stack trace.
-- **don't skip because it 'looks like a one-liner'** — 간단해 보인다고 절차를 건너뛰지 마라. ≈ just because it seems trivial. [→ daily](../../daily/2026-12-09/new-expressions.md)
+- **don't skip because it 'looks like a one-liner'** — 간단해 보인다고 절차를 건너뛰지 마라. ≈ just because it seems trivial. [→ daily](../../daily/2026-12-09.md)
   - 예: Write a test for it anyway; even fixes that look like one-liners break things.
-- **so the post can carry the link** — 글에 링크를 실어 보낼 수 있게. `carry` 는 담아서 전달하다. ≈ include. [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **so the post can carry the link** — 글에 링크를 실어 보낼 수 있게. `carry` 는 담아서 전달하다. ≈ include. [→ daily](../../daily/2026-12-10.md)
   - 예: Keep the commit message short, and let the pull request description carry the details.
-- **ready to paste** — 바로 붙여 넣을 수 있게. 문장 끝에 쉼표로 덧붙인다. ≈ copy-paste ready, as is. [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **ready to paste** — 바로 붙여 넣을 수 있게. 문장 끝에 쉼표로 덧붙인다. ≈ copy-paste ready, as is. [→ daily](../../daily/2026-12-10.md)
   - 예: I've put the SQL in the ticket, ready to paste into the console.
-- **this one only hunts complexity** — 이쪽은 복잡성만 잡아낸다. `hunt` 는 작정하고 찾아 없애다. ≈ targets, goes after. [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **this one only hunts complexity** — 이쪽은 복잡성만 잡아낸다. `hunt` 는 작정하고 찾아 없애다. ≈ targets, goes after. [→ daily](../../daily/2026-12-10.md)
   - 예: The linter catches style problems; this script only hunts dead code.
-- **Do not hedge or try to be balanced** — 얼버무리거나 균형 잡으려 하지 마라. ≈ sit on the fence, equivocate. ↔ take a stand. [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **Do not hedge or try to be balanced** — 얼버무리거나 균형 잡으려 하지 마라. ≈ sit on the fence, equivocate. ↔ take a stand. [→ daily](../../daily/2026-12-10.md)
   - 예: Don't hedge in the summary; say which option you would pick and why.
-- **reacts only to what is in front of them** — 눈앞에 있는 것에만 반응한다. ≈ goes by what's on the page. [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **reacts only to what is in front of them** — 눈앞에 있는 것에만 반응한다. ≈ goes by what's on the page. [→ daily](../../daily/2026-12-10.md)
   - 예: A first-time reader reacts only to what is in front of them, so every acronym needs spelling out.
-- **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10/new-expressions.md)
+- **sanity-check whether a state model or logic feels right** — 상태 모델이나 로직이 맞는 느낌인지 가볍게 점검하다. ≈ do a quick check, eyeball. ↔ validate(정식 검증). [→ daily](../../daily/2026-12-10.md)
   - 예: Can you sanity-check whether these numbers add up before I send the report?
-- **what you get can look complete** — 받은 결과가 다 온 것처럼 보일 수 있다. 주어는 관계절 `what you get`. ≈ the output may appear complete. ↔ is visibly truncated. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **what you get can look complete** — 받은 결과가 다 온 것처럼 보일 수 있다. 주어는 관계절 `what you get`. ≈ the output may appear complete. ↔ is visibly truncated. [→ daily](../../daily/2026-12-11.md)
   - 예: The export stops at 10,000 rows, and what you get can look complete.
-- **If it stops at page 80, there's probably more.** — 상한과 같은 숫자에서 끝났으면 뒤가 더 있다고 봐라. ≈ the rest was likely cut off, the result is likely truncated. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **If it stops at page 80, there's probably more.** — 상한과 같은 숫자에서 끝났으면 뒤가 더 있다고 봐라. ≈ the rest was likely cut off, the result is likely truncated. [→ daily](../../daily/2026-12-11.md)
   - 예: If the query returns exactly 500 rows, there's probably more.
-- **Don't bring this up for other deletions.** — 다른 경우에는 이 얘기를 꺼내지 마라. `bring up` = 화제를 꺼내다, 대명사는 가운데에. ≈ mention, raise. ↔ leave it out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **Don't bring this up for other deletions.** — 다른 경우에는 이 얘기를 꺼내지 마라. `bring up` = 화제를 꺼내다, 대명사는 가운데에. ≈ mention, raise. ↔ leave it out. [→ daily](../../daily/2026-12-11.md)
   - 예: Don't bring this up in the client meeting; we haven't decided yet.
-- **to keep someone out** — 누군가 못 들어오게 하려고. 출입에도 파일 접근에도 쓴다. ≈ lock someone out, revoke someone's access. ↔ let someone in. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **to keep someone out** — 누군가 못 들어오게 하려고. 출입에도 파일 접근에도 쓴다. ≈ lock someone out, revoke someone's access. ↔ let someone in. [→ daily](../../daily/2026-12-11.md)
   - 예: We changed the door code to keep former tenants out.
-- **Your training data can be out of date.** — 아는 정보가 낡았을 수 있다. 서술어 자리는 `out of date`, 명사 앞은 `out-of-date`. ≈ outdated, stale. ↔ up to date. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **Your training data can be out of date.** — 아는 정보가 낡았을 수 있다. 서술어 자리는 `out of date`, 명사 앞은 `out-of-date`. ≈ outdated, stale. ↔ up to date. [→ daily](../../daily/2026-12-11.md)
   - 예: Check the release notes first, because the wiki page can be out of date.
-- **Agents often skip them** — 자주 건너뛰는 것들이다. 체크리스트 앞에서 주의를 끄는 한 줄. ≈ overlook, miss, leave out. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **Agents often skip them** — 자주 건너뛰는 것들이다. 체크리스트 앞에서 주의를 끄는 한 줄. ≈ overlook, miss, leave out. [→ daily](../../daily/2026-12-11.md)
   - 예: Always update the changelog. New contributors often skip it.
-- **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11/new-expressions.md)
+- **storage on hold** — (그 작업은) 보류 중. 취소가 아닌 일시 중단이고 문장으로는 `put X on hold`. ≈ deferred, paused, on the back burner. ↔ resumed. [→ daily](../../daily/2026-12-11.md)
   - 예: We put the migration on hold until the vendor confirms the new API.
-- **Sending the same URL again would fail the same way.** — 다시 해도 똑같이 실패한다. 동명사 주어가 조건을 품어 `would`. ≈ a retry won't help, you'd hit the same error. ↔ a retry should go through. [→ daily](../../daily/2026-12-12/new-expressions.md)
+- **Sending the same URL again would fail the same way.** — 다시 해도 똑같이 실패한다. 동명사 주어가 조건을 품어 `would`. ≈ a retry won't help, you'd hit the same error. ↔ a retry should go through. [→ daily](../../daily/2026-12-12.md)
   - 예: Restarting the job would fail the same way, because the input file is still corrupt.
-- **for context** — 참고로, 배경 삼아. 본론 밖의 비교 기준을 곁들일 때. ≈ for reference, as background, FYI. [→ daily](../../daily/2026-12-12/new-expressions.md)
+- **for context** — 참고로, 배경 삼아. 본론 밖의 비교 기준을 곁들일 때. ≈ for reference, as background, FYI. [→ daily](../../daily/2026-12-12.md)
   - 예: For context, last quarter's error rate was about 2%, so 5% is a big jump.
-- **from here on** — 지금부터는, 이 뒤로는. 이전 것은 두고 이후만 바뀐다는 뜻. ≈ from now on, going forward, henceforth(아주 격식). ↔ up to this point. [→ daily](../../daily/2026-12-13/new-expressions.md)
+- **from here on** — 지금부터는, 이 뒤로는. 이전 것은 두고 이후만 바뀐다는 뜻. ≈ from now on, going forward, henceforth(아주 격식). ↔ up to this point. [→ daily](../../daily/2026-12-13.md)
   - 예: From here on, every schema change needs a migration script.
-- **and do the rest** — (막힌 건 넘기고) 나머지는 진행해라. `skip A and do the rest` 로 묶어 쓴다. ≈ carry on with the others, take care of everything else. ↔ stop at the first failure. [→ daily](../../daily/2026-12-13/new-expressions.md)
+- **and do the rest** — (막힌 건 넘기고) 나머지는 진행해라. `skip A and do the rest` 로 묶어 쓴다. ≈ carry on with the others, take care of everything else. ↔ stop at the first failure. [→ daily](../../daily/2026-12-13.md)
   - 예: Skip the two tests that need the database and do the rest.
-- **hit a 409 on the artifact** — 409 오류를 만났다. `hit + 오류`, 상태 코드는 `a 409` 처럼 센다. ≈ ran into, got, encountered(격식). [→ daily](../../daily/2026-12-14/new-expressions.md)
+- **hit a 409 on the artifact** — 409 오류를 만났다. `hit + 오류`, 상태 코드는 `a 409` 처럼 센다. ≈ ran into, got, encountered(격식). [→ daily](../../daily/2026-12-14.md)
   - 예: I hit a 403 on the staging bucket, so I think my token has expired.
-- **main is in step with the remote** — main 이 원격과 같은 상태다. `in step with` 는 발을 맞춰 간다는 그림. ≈ in sync with, matches, up to date with. ↔ out of step with, has drifted from. [→ daily](../../daily/2026-12-15/new-expressions.md)
+- **main is in step with the remote** — main 이 원격과 같은 상태다. `in step with` 는 발을 맞춰 간다는 그림. ≈ in sync with, matches, up to date with. ↔ out of step with, has drifted from. [→ daily](../../daily/2026-12-15.md)
   - 예: After the rebase, my branch is back in step with main.
-- **Fix anything the merge broke.** — 병합 때문에 깨진 건 전부 고쳐라. `anything (that) the merge broke` 로 관계대명사가 빠졌고 주어가 무생물. ≈ clean up after the merge, repair any regressions(격식). [→ daily](../../daily/2026-12-15/new-expressions.md)
+- **Fix anything the merge broke.** — 병합 때문에 깨진 건 전부 고쳐라. `anything (that) the merge broke` 로 관계대명사가 빠졌고 주어가 무생물. ≈ clean up after the merge, repair any regressions(격식). [→ daily](../../daily/2026-12-15.md)
   - 예: Run the test suite after the upgrade and fix anything the new version broke.
-- **omitting it dumps PNGs at the repo root** — 그걸 빼면 PNG 가 저장소 루트에 마구 떨어진다. `dump` 는 원치 않는 자리에 쏟아 놓는다는 불만이 담긴 말. ≈ litters the repo root with, ends up writing to(중립). [→ daily](../../daily/2026-12-15/new-expressions.md)
+- **omitting it dumps PNGs at the repo root** — 그걸 빼면 PNG 가 저장소 루트에 마구 떨어진다. `dump` 는 원치 않는 자리에 쏟아 놓는다는 불만이 담긴 말. ≈ litters the repo root with, ends up writing to(중립). [→ daily](../../daily/2026-12-15.md)
   - 예: Running the script without an output directory dumps the logs in whatever folder you happen to be in.
-- **not yet reliable at knowing when to stop** — 언제 멈출지 아직 안정적으로 판단하지 못하는. `reliable at + -ing` 에 `yet` 으로 나아질 여지를 둔다. ≈ still hit-or-miss at(회화), inconsistent at. ↔ dependable at. [→ daily](../../daily/2026-12-16/new-expressions.md)
+- **not yet reliable at knowing when to stop** — 언제 멈출지 아직 안정적으로 판단하지 못하는. `reliable at + -ing` 에 `yet` 으로 나아질 여지를 둔다. ≈ still hit-or-miss at(회화), inconsistent at. ↔ dependable at. [→ daily](../../daily/2026-12-16.md)
   - 예: The model finds buttons well, but it is not yet reliable at reading small numbers.
-- **which the model was not trained to deal with** — 모델이 다루도록 학습된 적이 없는. 끝의 `with` 를 빠뜨리지 않는다. ≈ was never exposed to, can't cope with(구어). [→ daily](../../daily/2026-12-16/new-expressions.md)
+- **which the model was not trained to deal with** — 모델이 다루도록 학습된 적이 없는. 끝의 `with` 를 빠뜨리지 않는다. ≈ was never exposed to, can't cope with(구어). [→ daily](../../daily/2026-12-16.md)
   - 예: The remote screen adds a one-second delay, which the model was not trained to deal with.
-- **quality is not great** — 품질이 썩 좋지는 않다. 겉보기보다 부정적으로 들리는 완곡한 말. ≈ leaves something to be desired(격식), underwhelming. ↔ solid. [→ daily](../../daily/2026-12-16/new-expressions.md)
+- **quality is not great** — 품질이 썩 좋지는 않다. 겉보기보다 부정적으로 들리는 완곡한 말. ≈ leaves something to be desired(격식), underwhelming. ↔ solid. [→ daily](../../daily/2026-12-16.md)
   - 예: It runs on a laptop, but the response time is not great.
-- **the new slide is one further on** — 새 장표는 한 장 더 뒤에 있다. 지금 위치에서 얼마나 더 가야 하는지를 말한다. ≈ one slide later, the next one along(영국식). ↔ one slide back. [→ daily](../../daily/2026-12-16/new-expressions.md)
+- **the new slide is one further on** — 새 장표는 한 장 더 뒤에 있다. 지금 위치에서 얼마나 더 가야 하는지를 말한다. ≈ one slide later, the next one along(영국식). ↔ one slide back. [→ daily](../../daily/2026-12-16.md)
   - 예: That's the summary; the chart you want is two slides further on.
-- **the larger half** — 둘로 나뉜 것 중 더 큰 쪽. 빠뜨린 쪽이 오히려 크다고 짚을 때. ≈ the bulk of, the lion's share of. ↔ a small fraction of. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **the larger half** — 둘로 나뉜 것 중 더 큰 쪽. 빠뜨린 쪽이 오히려 크다고 짚을 때. ≈ the bulk of, the lion's share of. ↔ a small fraction of. [→ daily](../../daily/2026-12-17.md)
   - 예: Fixing the bug took an hour; writing the migration was the larger half of the work.
-- **not worth it there** — 그 경우에는 품이 아깝다. `there` 는 장소가 아니라 앞에서 말한 상황. ≈ overkill for that, not justified in that case(격식). ↔ well worth the effort. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **not worth it there** — 그 경우에는 품이 아깝다. `there` 는 장소가 아니라 앞에서 말한 상황. ≈ overkill for that, not justified in that case(격식). ↔ well worth the effort. [→ daily](../../daily/2026-12-17.md)
   - 예: We write a design doc for every new service, but for a one-line config change it's not worth it there.
-- **settled, don't re-raise** — 결론 난 사안이니 다시 꺼내지 말 것. 메모체라 사람에게 말할 때는 풀어 쓴다. ≈ case closed, not up for discussion. ↔ still up for debate. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **settled, don't re-raise** — 결론 난 사안이니 다시 꺼내지 말 것. 메모체라 사람에게 말할 때는 풀어 쓴다. ≈ case closed, not up for discussion. ↔ still up for debate. [→ daily](../../daily/2026-12-17.md)
   - 예: The naming question is settled, so please don't re-raise it in the review.
-- **the only clue is ...** — 단서라고는 ...뿐이다. 에러 없이 조용히 틀린 문제를 설명할 때. ≈ the only giveaway is, the sole indication is(격식). [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **the only clue is ...** — 단서라고는 ...뿐이다. 에러 없이 조용히 틀린 문제를 설명할 때. ≈ the only giveaway is, the sole indication is(격식). [→ daily](../../daily/2026-12-17.md)
   - 예: The job exits cleanly, and the only clue is a missing line in the log.
-- **the only fix is not making the request** — 해결책은 애초에 요청을 보내지 않는 것뿐이다. `not + -ing` 는 동명사의 부정. ≈ there is no workaround short of(격식). ↔ there's an easy workaround. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **the only fix is not making the request** — 해결책은 애초에 요청을 보내지 않는 것뿐이다. `not + -ing` 는 동명사의 부정. ≈ there is no workaround short of(격식). ↔ there's an easy workaround. [→ daily](../../daily/2026-12-17.md)
   - 예: You can't hide that warning, so the only fix is not loading the script on that page.
-- **so nothing looked broken** — 그래서 고장 난 것처럼 보이는 데가 없었다. 실제로는 틀려 있었다는 뜻이 깔린다. ≈ everything appeared normal(격식). ↔ it was visibly broken. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **so nothing looked broken** — 그래서 고장 난 것처럼 보이는 데가 없었다. 실제로는 틀려 있었다는 뜻이 깔린다. ≈ everything appeared normal(격식). ↔ it was visibly broken. [→ daily](../../daily/2026-12-17.md)
   - 예: Both services used the same wrong time zone, so nothing looked broken until the audit.
-- **check X before blaming Y** — Y 탓을 하기 전에 X 부터 확인하라. ≈ rule out X first, don't jump to conclusions. ↔ jump straight to blaming. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **check X before blaming Y** — Y 탓을 하기 전에 X 부터 확인하라. ≈ rule out X first, don't jump to conclusions. ↔ jump straight to blaming. [→ daily](../../daily/2026-12-17.md)
   - 예: Check your own config before blaming the network.
-- **reads wrong** — (글이) 읽어 보면 어색하다. 글이 주어인 능동형. ≈ sounds off(구어), reads awkwardly. ↔ reads naturally. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **reads wrong** — (글이) 읽어 보면 어색하다. 글이 주어인 능동형. ≈ sounds off(구어), reads awkwardly. ↔ reads naturally. [→ daily](../../daily/2026-12-17.md)
   - 예: The sentence is grammatical, but it reads wrong to a native speaker.
-- **hint at more than it says** — 말한 것보다 더 많은 것을 내비치다. 전치사는 `at`. ≈ suggest, imply. ↔ spell it out. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **hint at more than it says** — 말한 것보다 더 많은 것을 내비치다. 전치사는 `at`. ≈ suggest, imply. ↔ spell it out. [→ daily](../../daily/2026-12-17.md)
   - 예: Her short reply hinted at more than it said, so I called her that evening.
-- **stay out of git** — git 에 올라가지 않고 밖에 남다. 사람에게 `Stay out of it` 은 참견 말라는 말. ≈ be kept out of. ↔ end up in the repo. [→ daily](../../daily/2026-12-17/new-expressions.md)
+- **stay out of git** — git 에 올라가지 않고 밖에 남다. 사람에게 `Stay out of it` 은 참견 말라는 말. ≈ be kept out of. ↔ end up in the repo. [→ daily](../../daily/2026-12-17.md)
   - 예: API keys live in a local file and stay out of git.
-- **need to know why before changing that** — 바꾸기 전에 이유부터 알아야 한다. `why` 뒤의 절은 앞에 나왔으면 생략. ≈ I'd like to understand the reasoning first, let me find out why it's there. ↔ just change it and see. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **need to know why before changing that** — 바꾸기 전에 이유부터 알아야 한다. `why` 뒤의 절은 앞에 나왔으면 생략. ≈ I'd like to understand the reasoning first, let me find out why it's there. ↔ just change it and see. [→ daily](../../daily/2026-12-18.md)
   - 예: This timeout is set to 90 seconds, and I need to know why before changing that.
-- **one fair finding** — (리뷰에서 나온) 타당한 지적 하나. `fair` = 그렇게 말할 만한. ≈ a valid point, a legitimate concern. ↔ a false positive. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **one fair finding** — (리뷰에서 나온) 타당한 지적 하나. `fair` = 그렇게 말할 만한. ≈ a valid point, a legitimate concern. ↔ a false positive. [→ daily](../../daily/2026-12-18.md)
   - 예: The reviewer had one fair finding: the error message never says which file failed.
-- **the same way X handles Y** — X 가 Y 를 다루는 것과 똑같이. `in ... that` 이 빠지고 절이 바로 온다. ≈ just as X does, like X does. ↔ unlike X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **the same way X handles Y** — X 가 Y 를 다루는 것과 똑같이. `in ... that` 이 빠지고 절이 바로 온다. ≈ just as X does, like X does. ↔ unlike X. [→ daily](../../daily/2026-12-18.md)
   - 예: The app retries failed uploads the same way it handles failed downloads.
-- **sort to the bottom** — 정렬하면 맨 아래로 간다. 행이 주어인 자동사 `sort`. ≈ end up at the bottom, are listed last. ↔ sort to the top. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **sort to the bottom** — 정렬하면 맨 아래로 간다. 행이 주어인 자동사 `sort`. ≈ end up at the bottom, are listed last. ↔ sort to the top. [→ daily](../../daily/2026-12-18.md)
   - 예: Rows without a date sort to the bottom of the table.
-- **That was my reading** — 내가 그렇게 해석했다는 말. 확정이 아니라는 여지를 남긴다. ≈ That's how I understood it, my interpretation was. ↔ That's confirmed. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **That was my reading** — 내가 그렇게 해석했다는 말. 확정이 아니라는 여지를 남긴다. ≈ That's how I understood it, my interpretation was. ↔ That's confirmed. [→ daily](../../daily/2026-12-18.md)
   - 예: The spec seems to allow empty names; that was my reading, so please correct me if I'm wrong.
-- **Nothing is left open on this one except ...** — 이 건에서 남은 것은 ~뿐이다. `open` = 아직 닫히지 않은. ≈ All that's left is ..., the only outstanding item is .... ↔ There are still a few loose ends. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **Nothing is left open on this one except ...** — 이 건에서 남은 것은 ~뿐이다. `open` = 아직 닫히지 않은. ≈ All that's left is ..., the only outstanding item is .... ↔ There are still a few loose ends. [→ daily](../../daily/2026-12-18.md)
   - 예: Nothing is left open on this one except your final sign-off.
-- **what your engineers call X** — 현장에서 X 라고 부르는 것. `call A B` 의 A 가 `what` 으로 빠진 꼴. ≈ what you refer to as X, what's known as X. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **what your engineers call X** — 현장에서 X 라고 부르는 것. `call A B` 의 A 가 `what` 으로 빠진 꼴. ≈ what you refer to as X, what's known as X. [→ daily](../../daily/2026-12-18.md)
   - 예: Is this what your engineers call the golden sample?
-- **in smaller slices** — 더 작게 나눠서. `in batches` 와 같은 틀. ≈ in chunks, bit by bit. ↔ all at once, in one go. [→ daily](../../daily/2026-12-18/new-expressions.md)
+- **in smaller slices** — 더 작게 나눠서. `in batches` 와 같은 틀. ≈ in chunks, bit by bit. ↔ all at once, in one go. [→ daily](../../daily/2026-12-18.md)
   - 예: The log is huge, so let's go through it in smaller slices.
-- **small batches stop being enough** — 작게 나누는 것만으로는 부족해진다. `stop being + 형용사` 는 지금은 충분하다는 사실을 깐다. ≈ no longer suffice, won't cut it anymore. ↔ still hold up. [→ daily](../../daily/2026-12-19/new-expressions.md)
+- **small batches stop being enough** — 작게 나누는 것만으로는 부족해진다. `stop being + 형용사` 는 지금은 충분하다는 사실을 깐다. ≈ no longer suffice, won't cut it anymore. ↔ still hold up. [→ daily](../../daily/2026-12-19.md)
   - 예: Once the table passes a few million rows, a single index stops being enough.
-- **It cannot stream per-file the way the direct path does** — 저쪽처럼은 못 한다. `the way S does` 의 `does` 가 앞의 동사구를 대신한다. ≈ as X does (격식), unlike X. [→ daily](../../daily/2026-12-19/new-expressions.md)
+- **It cannot stream per-file the way the direct path does** — 저쪽처럼은 못 한다. `the way S does` 의 `does` 가 앞의 동사구를 대신한다. ≈ as X does (격식), unlike X. [→ daily](../../daily/2026-12-19.md)
   - 예: The mobile app can't cache responses the way the web client does.
-- **a batch landing several large hosts** — 큰 것이 우연히 여럿 걸린 배치. 타동사 `land` 는 "(어쩌다) 손에 넣다". ≈ a batch that happens to include. [→ daily](../../daily/2026-12-19/new-expressions.md)
+- **a batch landing several large hosts** — 큰 것이 우연히 여럿 걸린 배치. 타동사 `land` 는 "(어쩌다) 손에 넣다". ≈ a batch that happens to include. [→ daily](../../daily/2026-12-19.md)
   - 예: A worker landing two heavy reports at once can run out of memory.
-- **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19/new-expressions.md)
+- **landed in sensible alphabetical positions** — 자동으로 넣은 항목이 맞는 자리에 들어갔다. 자동사 `land` 는 "결과적으로 ~에 놓이다". ≈ ended up in the right place. [→ daily](../../daily/2026-12-19.md)
   - 예: After the merge, I checked that the new config keys landed in the right section.
-- **there were none to remove** — 지울 대상이 아예 없었다는 보고. `none` 이 앞의 복수 명사를 받아 `were`. ≈ there was nothing to remove, no worktrees needed removing. [→ daily](../../daily/2026-12-20/new-expressions.md)
+- **there were none to remove** — 지울 대상이 아예 없었다는 보고. `none` 이 앞의 복수 명사를 받아 `were`. ≈ there was nothing to remove, no worktrees needed removing. [→ daily](../../daily/2026-12-20.md)
   - 예: I checked for stale lock files before restarting, but there were none to remove.
-- **It was not a git checkout any more, only 268K of Nuxt caches** — `not A any more, only B` 로 "이제 A 는 아니고 B 뿐". 크기 뒤에 `of` 로 내용물을 잇는다. ≈ no longer A, just B. [→ daily](../../daily/2026-12-20/new-expressions.md)
+- **It was not a git checkout any more, only 268K of Nuxt caches** — `not A any more, only B` 로 "이제 A 는 아니고 B 뿐". 크기 뒤에 `of` 로 내용물을 잇는다. ≈ no longer A, just B. [→ daily](../../daily/2026-12-20.md)
   - 예: The staging server is not a real environment any more, only a box that runs two cron jobs.
-- **so nothing was lost with that folder** — 삭제를 알린 뒤 잃은 것이 없다고 안심시키는 말. `with` 는 "함께 딸려서". ≈ so deleting it cost us nothing. ↔ so that work went with it. [→ daily](../../daily/2026-12-20/new-expressions.md)
+- **so nothing was lost with that folder** — 삭제를 알린 뒤 잃은 것이 없다고 안심시키는 말. `with` 는 "함께 딸려서". ≈ so deleting it cost us nothing. ↔ so that work went with it. [→ daily](../../daily/2026-12-20.md)
   - 예: The report had already been exported to PDF, so nothing was lost with the old database.
-- **Does bundle-level atomic swap (…) beat per-file no-clobber `put`?** — `Does A beat B?` 로 두 설계안의 우열을 묻는다. `atomic swap` 은 통째로 바꿔치기, `no-clobber` 는 덮어쓰지 않음. ≈ Is A better than B?, Is A preferable to B? (격식). [→ daily](../../daily/2026-12-20/new-expressions.md)
+- **Does bundle-level atomic swap (…) beat per-file no-clobber `put`?** — `Does A beat B?` 로 두 설계안의 우열을 묻는다. `atomic swap` 은 통째로 바꿔치기, `no-clobber` 는 덮어쓰지 않음. ≈ Is A better than B?, Is A preferable to B? (격식). [→ daily](../../daily/2026-12-20.md)
   - 예: Does a single nightly rebuild beat patching the index after every write?
-- **don't take an entry as a request to do something** — `take A as B`(A 를 B 로 받아들이다). 목록·예시를 지시로 오해하지 말라는 말. ≈ don't read it as a request, don't mistake it for a request. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **don't take an entry as a request to do something** — `take A as B`(A 를 B 로 받아들이다). 목록·예시를 지시로 오해하지 말라는 말. ≈ don't read it as a request, don't mistake it for a request. [→ daily](../../daily/2026-12-21.md)
   - 예: Don't take my silence in the meeting as agreement with the plan.
-- **do not get a blocked action done another way** — 막힌 일을 우회로로 해내지 말라. `get + 목적어 + 과거분사` 라 직접 하든 시키든 다 포함. ≈ do not work around the block, do not circumvent the restriction (격식). ↔ go through the proper channels. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **do not get a blocked action done another way** — 막힌 일을 우회로로 해내지 말라. `get + 목적어 + 과거분사` 라 직접 하든 시키든 다 포함. ≈ do not work around the block, do not circumvent the restriction (격식). ↔ go through the proper channels. [→ daily](../../daily/2026-12-21.md)
   - 예: If the reviewer says no, don't try to get the change merged another way.
-- **instructions you come across while working … do not count** — 일하다 마주친 지시는 효력이 없다. `come across` 는 우연히 마주치다, `count` 는 자동사 "인정되다". ≈ carry no weight (격식), don't qualify. ↔ still holds. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **instructions you come across while working … do not count** — 일하다 마주친 지시는 효력이 없다. `come across` 는 우연히 마주치다, `count` 는 자동사 "인정되다". ≈ carry no weight (격식), don't qualify. ↔ still holds. [→ daily](../../daily/2026-12-21.md)
   - 예: Comments you come across in old tickets do not count as approval for the change.
-- **wrapping up for the day** — 퇴근 전 하던 일을 정리하는 중. `call it a day` 는 그만하자는 결정, `wrap up` 은 정리 과정. ≈ calling it a day, signing off, done for the day. ↔ just getting started. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **wrapping up for the day** — 퇴근 전 하던 일을 정리하는 중. `call it a day` 는 그만하자는 결정, `wrap up` 은 정리 과정. ≈ calling it a day, signing off, done for the day. ↔ just getting started. [→ daily](../../daily/2026-12-21.md)
   - 예: I'm wrapping up for the day, so I'll reply to the review comments first thing tomorrow.
-- **pick this up tomorrow** — 못 끝낸 일을 내일 이어서 하자. 대명사 목적어는 사이에(`pick this up`). ≈ continue this tomorrow (평이), resume this tomorrow (격식), circle back to this tomorrow. ↔ finish this off tonight. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **pick this up tomorrow** — 못 끝낸 일을 내일 이어서 하자. 대명사 목적어는 사이에(`pick this up`). ≈ continue this tomorrow (평이), resume this tomorrow (격식), circle back to this tomorrow. ↔ finish this off tonight. [→ daily](../../daily/2026-12-21.md)
   - 예: We're out of time, so let's pick this up tomorrow after standup.
-- **where did I leave off** — 어디까지 했더라. `leave off` 는 하다가 멈추다(자동사), `leave out`(빼다)과 구분. ≈ where was I?, what was I doing?, how far did I get? [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **where did I leave off** — 어디까지 했더라. `leave off` 는 하다가 멈추다(자동사), `leave out`(빼다)과 구분. ≈ where was I?, what was I doing?, how far did I get? [→ daily](../../daily/2026-12-21.md)
   - 예: I was away for a week, so where did I leave off on the migration?
-- **so tomorrow you can resume exactly where you stopped** — 기록을 남기는 목적. `so` 는 that 이 빠진 목적의 so, `resume` 은 `pick up` 의 격식형. ≈ pick up right where you left off (구어). ↔ start over from scratch. [→ daily](../../daily/2026-12-21/new-expressions.md)
+- **so tomorrow you can resume exactly where you stopped** — 기록을 남기는 목적. `so` 는 that 이 빠진 목적의 so, `resume` 은 `pick up` 의 격식형. ≈ pick up right where you left off (구어). ↔ start over from scratch. [→ daily](../../daily/2026-12-21.md)
   - 예: I leave a short note in the ticket every evening so tomorrow I can resume exactly where I stopped.
-- **you only need the conclusion, not the file dumps** — 결론만 있으면 되고 통째로 쏟아 놓은 파일은 필요 없다. `dump` 는 가공 없는 출력. ≈ just give me the bottom line (구어), a summary will do. ↔ walk me through everything. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **you only need the conclusion, not the file dumps** — 결론만 있으면 되고 통째로 쏟아 놓은 파일은 필요 없다. `dump` 는 가공 없는 출력. ≈ just give me the bottom line (구어), a summary will do. ↔ walk me through everything. [→ daily](../../daily/2026-12-22.md)
   - 예: I only need the conclusion, not the raw logs, so just tell me which service failed.
-- **keep them posted in a short line naming what you're on** — 지금 뭘 하는지 한 줄로 계속 알려라. `keep + 사람 + posted`, `what you're on` 은 `what you're working on` 의 줄임. ≈ keep them in the loop, keep them updated. ↔ leave them in the dark. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **keep them posted in a short line naming what you're on** — 지금 뭘 하는지 한 줄로 계속 알려라. `keep + 사람 + posted`, `what you're on` 은 `what you're working on` 의 줄임. ≈ keep them in the loop, keep them updated. ↔ leave them in the dark. [→ daily](../../daily/2026-12-22.md)
   - 예: I'll keep you posted in the channel with a short line naming what I'm on.
-- **findings go in the doc, not chat** — 찾아낸 내용은 채팅이 아니라 문서에 적는다. `go in` 은 들어갈 자리, 물건 주어라 규칙처럼 들린다. ≈ findings belong in the doc, put the findings in the doc (직접적). [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **findings go in the doc, not chat** — 찾아낸 내용은 채팅이 아니라 문서에 적는다. `go in` 은 들어갈 자리, 물건 주어라 규칙처럼 들린다. ≈ findings belong in the doc, put the findings in the doc (직접적). [→ daily](../../daily/2026-12-22.md)
   - 예: Decisions go in the ticket, not in Slack, so we can find them later.
-- **that is a grilling session, a different thing** — 그건 압박 질문 세션이고 별개의 것. 쉼표 뒤 동격 명사구로 앞말을 다시 규정한다. ≈ that's a different beast (구어), that's another matter entirely (약간 격식). [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **that is a grilling session, a different thing** — 그건 압박 질문 세션이고 별개의 것. 쉼표 뒤 동격 명사구로 앞말을 다시 규정한다. ≈ that's a different beast (구어), that's another matter entirely (약간 격식). [→ daily](../../daily/2026-12-22.md)
   - 예: You're describing a rewrite, not a refactor — that is a migration project, a different thing.
-- **jot down** — 잊기 전에 짧게 적어 두다. 대명사는 사이에(`jot it down`). ≈ note down (더 반듯함), scribble down (휘갈겨), make a note of (격식 쪽). [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **jot down** — 잊기 전에 짧게 적어 두다. 대명사는 사이에(`jot it down`). ≈ note down (더 반듯함), scribble down (휘갈겨), make a note of (격식 쪽). [→ daily](../../daily/2026-12-22.md)
   - 예: Let me jot that down before I forget it.
-- **rotting into "later means never"** — "나중에"가 "영영 안 함"으로 썩어 가다. `rot into B` 는 방치돼 B 로 변질되다. ≈ fall through the cracks, get kicked down the road. ↔ get tracked. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **rotting into "later means never"** — "나중에"가 "영영 안 함"으로 썩어 가다. `rot into B` 는 방치돼 B 로 변질되다. ≈ fall through the cracks, get kicked down the road. ↔ get tracked. [→ daily](../../daily/2026-12-22.md)
   - 예: Put the cleanup in the tracker now, or it will rot into "later means never."
-- **how work actually gets done** — 일이 실제로 처리되는 방식. `actually` 가 서류상 절차와의 대비를 맡고 `get done` 은 과정이 느껴지는 수동. ≈ how things really work around here (구어), the de facto process (격식). ↔ the process on paper. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **how work actually gets done** — 일이 실제로 처리되는 방식. `actually` 가 서류상 절차와의 대비를 맡고 `get done` 은 과정이 느껴지는 수동. ≈ how things really work around here (구어), the de facto process (격식). ↔ the process on paper. [→ daily](../../daily/2026-12-22.md)
   - 예: The org chart shows who reports to whom, not how work actually gets done.
-- **heading into quarterly planning** — 분기 계획 시즌에 들어서며. `head into + 시기·행사` 는 이미 그쪽으로 움직이는 중. ≈ going into, ahead of (약간 격식), in the run-up to (영국식). ↔ coming out of. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **heading into quarterly planning** — 분기 계획 시즌에 들어서며. `head into + 시기·행사` 는 이미 그쪽으로 움직이는 중. ≈ going into, ahead of (약간 격식), in the run-up to (영국식). ↔ coming out of. [→ daily](../../daily/2026-12-22.md)
   - 예: Heading into quarterly planning, I'd like to know how much of the team is already committed.
-- **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22/new-expressions.md)
+- **walks a human through steps only they can perform** — 본인만 할 수 있는 단계를 하나하나 안내한다. `walk + 사람 + through`, 관계대명사 생략, 단수 they. ≈ guide someone through (조금 격식), talk someone through (말로). ↔ leave them to figure it out. [→ daily](../../daily/2026-12-22.md)
   - 예: The setup guide walks a new hire through the steps only they can perform, like enrolling their own security key.
-- **Say plainly when something is not stated** — 적혀 있지 않으면 그렇다고 분명히 말해라. `plainly` 는 얼버무리지 않고, `state` 는 문서가 명시하다. ≈ be upfront about what's missing (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **Say plainly when something is not stated** — 적혀 있지 않으면 그렇다고 분명히 말해라. `plainly` 는 얼버무리지 않고, `state` 는 문서가 명시하다. ≈ be upfront about what's missing (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-23.md)
   - 예: Say plainly when something is not stated in the contract instead of guessing what they meant.
-- **before you settle on an approach** — 방법을 하나로 정하기 전에. `settle on` 은 저울질 끝에 정하다, `settle for` 는 아쉬운 대로 만족하다. ≈ before you commit to a design, prior to selecting an approach (격식). ↔ keep your options open. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **before you settle on an approach** — 방법을 하나로 정하기 전에. `settle on` 은 저울질 끝에 정하다, `settle for` 는 아쉬운 대로 만족하다. ≈ before you commit to a design, prior to selecting an approach (격식). ↔ keep your options open. [→ daily](../../daily/2026-12-23.md)
   - 예: Let's run a quick test on real data before we settle on an approach.
-- **can be as thick as 750 micrometers** — 두께가 750 µm 에 이르기도 한다. `as + 형용사 + as + 숫자` 는 비교가 아니라 무려 ~까지. ≈ up to 750 µm thick (중립), reaches a thickness of (격식). ↔ as thin as. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **can be as thick as 750 micrometers** — 두께가 750 µm 에 이르기도 한다. `as + 형용사 + as + 숫자` 는 비교가 아니라 무려 ~까지. ≈ up to 750 µm thick (중립), reaches a thickness of (격식). ↔ as thin as. [→ daily](../../daily/2026-12-23.md)
   - 예: The queue can be as long as two hours on Monday mornings.
-- **may introduce new thermal problems even as it solves old ones** — 옛 문제를 풀면서 동시에 새 문제를 들여올 수 있다. `even as` 는 같은 순간에 엇갈리는 두 일, `even though`·`even if` 와 다르다. ≈ trades one problem for another (구어). ↔ solves it without side effects. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **may introduce new thermal problems even as it solves old ones** — 옛 문제를 풀면서 동시에 새 문제를 들여올 수 있다. `even as` 는 같은 순간에 엇갈리는 두 일, `even though`·`even if` 와 다르다. ≈ trades one problem for another (구어). ↔ solves it without side effects. [→ daily](../../daily/2026-12-23.md)
   - 예: The cache may introduce new consistency bugs even as it solves the latency problem.
-- **Design and technology tweaks … can improve the situation** — 조금 손보면 사정이 나아질 수 있다. `tweak` 은 작은 조정, `improve the situation` 은 완전 해결은 아니라는 여지. ≈ minor adjustments can help, may alleviate the problem (격식). ↔ make matters worse, a complete overhaul. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **Design and technology tweaks … can improve the situation** — 조금 손보면 사정이 나아질 수 있다. `tweak` 은 작은 조정, `improve the situation` 은 완전 해결은 아니라는 여지. ≈ minor adjustments can help, may alleviate the problem (격식). ↔ make matters worse, a complete overhaul. [→ daily](../../daily/2026-12-23.md)
   - 예: A few tweaks to the query plan can improve the situation until we redesign the schema.
-- **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23/new-expressions.md)
+- **repeated here in brief** — 여기에 짧게 다시 적는다. `in brief` 는 줄여서, `in short` 는 한마디로 하면. ≈ here's the short version (구어), summarized below. ↔ in full, at length. [→ daily](../../daily/2026-12-23.md)
   - 예: The full notes went out on Monday; the action items are repeated here in brief.
-- **is not a true EUV exposure** — 진짜 의미의 노광은 아니다. `true` 는 이름에 걸맞은. ≈ isn't really an EUV exposure (구어), does not constitute an actual EUV exposure (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **is not a true EUV exposure** — 진짜 의미의 노광은 아니다. `true` 는 이름에 걸맞은. ≈ isn't really an EUV exposure (구어), does not constitute an actual EUV exposure (격식). [→ daily](../../daily/2026-12-24.md)
   - 예: Copying the folder to the same disk is not a true backup.
-- **mostly read, with limits noted** — 대부분 읽음, 한계는 적어 둠. `with + 명사 + 과거분사` 메모체. ≈ mostly done, see caveats below (구어), substantially complete (격식). ↔ done in full. [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **mostly read, with limits noted** — 대부분 읽음, 한계는 적어 둠. `with + 명사 + 과거분사` 메모체. ≈ mostly done, see caveats below (구어), substantially complete (격식). ↔ done in full. [→ daily](../../daily/2026-12-24.md)
   - 예: Status: mostly done, with two open questions noted at the bottom.
-- **The summary's claim that the page lacks the full text is wrong** — 전문이 없다는 요약의 말은 틀렸다. `that` 은 동격, `lack` 은 타동사라 `of` 를 붙이지 않는다. ≈ the assertion … is inaccurate (격식). [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **The summary's claim that the page lacks the full text is wrong** — 전문이 없다는 요약의 말은 틀렸다. `that` 은 동격, `lack` 은 타동사라 `of` 를 붙이지 않는다. ≈ the assertion … is inaccurate (격식). [→ daily](../../daily/2026-12-24.md)
   - 예: The report's claim that the tool lacks an export feature is wrong.
-- **Do not try to get around any bot check or paywall** — 봇 확인이나 유료 장벽을 우회하려 하지 마라. `get around to -ing` 는 미루던 일을 드디어 하다. ≈ bypass, circumvent (격식). ↔ comply with. [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **Do not try to get around any bot check or paywall** — 봇 확인이나 유료 장벽을 우회하려 하지 마라. `get around to -ing` 는 미루던 일을 드디어 하다. ≈ bypass, circumvent (격식). ↔ comply with. [→ daily](../../daily/2026-12-24.md)
   - 예: If the article is behind a paywall, don't try to get around it; just tell me.
-- **up to the task** — 그 일을 해낼 만한. ≈ can handle it (구어), capable of doing the job, adequate for the purpose (격식). ↔ not cut out for. [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **up to the task** — 그 일을 해낼 만한. ≈ can handle it (구어), capable of doing the job, adequate for the purpose (격식). ↔ not cut out for. [→ daily](../../daily/2026-12-24.md)
   - 예: The old laptop isn't up to the task of running three containers at once.
-- **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24/new-expressions.md)
+- **postponing hybrid bonding** — 하이브리드 본딩 도입을 뒤로 미루며. `postpone` 뒤에는 명사나 동명사. ≈ push back (구어), put off (구어), defer (격식). ↔ move up, bring forward. [→ daily](../../daily/2026-12-24.md)
   - 예: The team is sticking with the current database, postponing the migration until spring.
-- **If you saw that label somewhere else, it did not come from this page** — 다른 데서 보셨다면 이 페이지에서 나온 것은 아니다. 가정법이 아니라 과거 사실을 건 조건문. ≈ it must have come from another source, that wasn't us (구어). [→ daily](../../daily/2026-12-25/new-expressions.md)
+- **If you saw that label somewhere else, it did not come from this page** — 다른 데서 보셨다면 이 페이지에서 나온 것은 아니다. 가정법이 아니라 과거 사실을 건 조건문. ≈ it must have come from another source, that wasn't us (구어). [→ daily](../../daily/2026-12-25.md)
   - 예: If you got a second invoice, it did not come from our system.
-- **I mark which items rely on it** — 어느 항목이 그것에 기댄 것인지 표시해 둔다. `which` 절은 간접의문문이라 `do` 를 넣지 않는다. ≈ I flag the items based on it, items that depend on it are noted (격식). [→ daily](../../daily/2026-12-25/new-expressions.md)
+- **I mark which items rely on it** — 어느 항목이 그것에 기댄 것인지 표시해 둔다. `which` 절은 간접의문문이라 `do` 를 넣지 않는다. ≈ I flag the items based on it, items that depend on it are noted (격식). [→ daily](../../daily/2026-12-25.md)
   - 예: Some of these prices are estimates, and I mark which rows rely on them.
-- **yes, but only briefly** — 그렇긴 한데 잠깐만. 답과 단서만 남긴 짧은 대답. ≈ just in passing, it's touched on. ↔ yes, at length. [→ daily](../../daily/2026-12-25/new-expressions.md)
+- **yes, but only briefly** — 그렇긴 한데 잠깐만. 답과 단서만 남긴 짧은 대답. ≈ just in passing, it's touched on. ↔ yes, at length. [→ daily](../../daily/2026-12-25.md)
   - 예: "Did they talk about the budget?" "Yes, but only briefly."
-- **Re-fetching either page will not change this result** — 어느 쪽 페이지를 다시 받아 와도 결과는 달라지지 않는다. `either` 뒤에는 단수 명사. ≈ there's no point in trying again (구어), a retry would give the same result. [→ daily](../../daily/2026-12-25/new-expressions.md)
+- **Re-fetching either page will not change this result** — 어느 쪽 페이지를 다시 받아 와도 결과는 달라지지 않는다. `either` 뒤에는 단수 명사. ≈ there's no point in trying again (구어), a retry would give the same result. [→ daily](../../daily/2026-12-25.md)
   - 예: Restarting either server will not change the result, because the disk is full.
-- **this ticket is about the record, not the code behavior** — 이 티켓은 기록 얘기지 코드 동작 얘기가 아니다. 범위를 자르는 `X is about A, not B`. ≈ this concerns A rather than B (격식). [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **this ticket is about the record, not the code behavior** — 이 티켓은 기록 얘기지 코드 동작 얘기가 아니다. 범위를 자르는 `X is about A, not B`. ≈ this concerns A rather than B (격식). [→ daily](../../daily/2026-12-26.md)
   - 예: This meeting is about the schedule, not the budget.
-- **a reader may wait forever for a cleanup that never runs** — 결코 실행되지 않을 정리 작업을 하염없이 기다릴지 모른다. `wait for + 명사 + that never 동사`. ≈ wait in vain for (문어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **a reader may wait forever for a cleanup that never runs** — 결코 실행되지 않을 정리 작업을 하염없이 기다릴지 모른다. `wait for + 명사 + that never 동사`. ≈ wait in vain for (문어). [→ daily](../../daily/2026-12-26.md)
   - 예: We waited an hour for a bus that never came.
-- **has already confused one reader** — 벌써 한 사람이 헷갈렸다. 추측이 아니라 일어난 일. ≈ has already tripped someone up (구어). ↔ hasn't caused any trouble so far. [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **has already confused one reader** — 벌써 한 사람이 헷갈렸다. 추측이 아니라 일어난 일. ≈ has already tripped someone up (구어). ↔ hasn't caused any trouble so far. [→ daily](../../daily/2026-12-26.md)
   - 예: The new button label has already confused one customer, so let's change it today.
-- **the copies disagree … one day after landing** — 들어간 지 하루 만에 사본끼리 어긋난다. `land` 는 변경이 본 브랜치에 들어가다. ≈ are already out of sync. ↔ still match. [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **the copies disagree … one day after landing** — 들어간 지 하루 만에 사본끼리 어긋난다. `land` 는 변경이 본 브랜치에 들어가다. ≈ are already out of sync. ↔ still match. [→ daily](../../daily/2026-12-26.md)
   - 예: The two price lists disagree on shipping costs only one day after the update.
-- **the first time someone forgets one file** — 누군가 파일 하나를 빠뜨리는 순간. 절 안은 현재형. ≈ as soon as someone slips up (구어). [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **the first time someone forgets one file** — 누군가 파일 하나를 빠뜨리는 순간. 절 안은 현재형. ≈ as soon as someone slips up (구어). [→ daily](../../daily/2026-12-26.md)
   - 예: This checklist will fail the first time someone skips a step.
-- **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26/new-expressions.md)
+- **answered part of the question** — 질문의 일부에는 답이 됐다. 뒤에 `but` 으로 모자란 점을 잇는다. ≈ got us halfway there (구어). ↔ settled the question. [→ daily](../../daily/2026-12-26.md)
   - 예: Your email answered part of the question, but I still need the delivery date.
-- **if that fails try … once** — 그게 안 되면 …을 한 번만 해 봐라. 끝에 온 `once` 는 한 번만. ≈ if that doesn't work (회화), failing that (격식). ↔ keep trying until it works. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **if that fails try … once** — 그게 안 되면 …을 한 번만 해 봐라. 끝에 온 `once` 는 한 번만. ≈ if that doesn't work (회화), failing that (격식). ↔ keep trying until it works. [→ daily](../../daily/2026-12-27.md)
   - 예: Call the front desk first, and if that fails, try my cell once.
-- **how long did the measurement take** — 측정에 얼마나 걸렸나. 문장 속에서는 `how long the measurement took`. ≈ what was the measurement time (사양서 말투). [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **how long did the measurement take** — 측정에 얼마나 걸렸나. 문장 속에서는 `how long the measurement took`. ≈ what was the measurement time (사양서 말투). [→ daily](../../daily/2026-12-27.md)
   - 예: How long did the measurement take for the whole wafer?
-- **riding the heat wave** — 열풍을 타다. `ride the wave`(흐름을 타다)와 `heat wave`(폭염)를 겹친 말장난. ≈ cash in on (한몫 잡다). ↔ miss the boat. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **riding the heat wave** — 열풍을 타다. `ride the wave`(흐름을 타다)와 `heat wave`(폭염)를 겹친 말장난. ≈ cash in on (한몫 잡다). ↔ miss the boat. [→ daily](../../daily/2026-12-27.md)
   - 예: Ice cream shops are riding the heat wave this summer.
-- **A limit the user set still holds** — 사용자가 정한 제한은 여전히 유효하다. `hold` 는 목적어 없이 유효하다. ≈ still stands, is still in effect (격식). ↔ no longer applies. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **A limit the user set still holds** — 사용자가 정한 제한은 여전히 유효하다. `hold` 는 목적어 없이 유효하다. ≈ still stands, is still in effect (격식). ↔ no longer applies. [→ daily](../../daily/2026-12-27.md)
   - 예: The deadline moved, but the limit you set last week still holds.
-- **If this session has none, say so** — 없으면 없다고 말하라. `none` 은 명사 없이 혼자 선다. ≈ if there aren't any, just tell me (회화). [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **If this session has none, say so** — 없으면 없다고 말하라. `none` 은 명사 없이 혼자 선다. ≈ if there aren't any, just tell me (회화). [→ daily](../../daily/2026-12-27.md)
   - 예: If you have none left, say so and I'll order more.
-- **it can be out of date or leave a feature out** — 낡았거나 기능 하나가 빠져 있기도 하다. 대명사는 `leave it out` 만 된다. ≈ omit (격식). ↔ complete and up to date. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **it can be out of date or leave a feature out** — 낡았거나 기능 하나가 빠져 있기도 하다. 대명사는 `leave it out` 만 된다. ≈ omit (격식). ↔ complete and up to date. [→ daily](../../daily/2026-12-27.md)
   - 예: The summary is handy, but it can be out of date or leave a key step out.
-- **names the other kind, go by it** — 다른 쪽이 적혀 있으면 그것을 따르라. `go by` 는 기준으로 삼다. ≈ follow, base your decision on (격식). ↔ disregard. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **names the other kind, go by it** — 다른 쪽이 적혀 있으면 그것을 따르라. `go by` 는 기준으로 삼다. ≈ follow, base your decision on (격식). ↔ disregard. [→ daily](../../daily/2026-12-27.md)
   - 예: If the label names the other kind, go by it, not by my note.
-- **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27/new-expressions.md)
+- **answer without it and say what you did not check** — 그것 없이 답하되 확인 못 한 것을 밝혀라. ≈ do what you can and flag the gaps (구어). ↔ gloss over the gaps. [→ daily](../../daily/2026-12-27.md)
   - 예: If the database is down, answer without it and say what you did not check.
-- **from 2022 onward** — 2022년부터 쭉. 시작점이 들어간다(`after 2022` 는 빠진다). ≈ since 2022 (현재완료와), starting in 2022. ↔ up to 2022. [→ daily](../../daily/2026-12-28/new-expressions.md)
+- **from 2022 onward** — 2022년부터 쭉. 시작점이 들어간다(`after 2022` 는 빠진다). ≈ since 2022 (현재완료와), starting in 2022. ↔ up to 2022. [→ daily](../../daily/2026-12-28.md)
   - 예: Please send me every invoice from March onward.
-- **about three quarters are …** — 약 4분의 3은 ~이다. 동사의 수는 가리키는 명사를 따른다. ≈ roughly 75%, the bulk of. ↔ only a quarter. [→ daily](../../daily/2026-12-29/new-expressions.md)
+- **about three quarters are …** — 약 4분의 3은 ~이다. 동사의 수는 가리키는 명사를 따른다. ≈ roughly 75%, the bulk of. ↔ only a quarter. [→ daily](../../daily/2026-12-29.md)
   - 예: We received 200 replies, and about three quarters are from existing customers.
-- **handles known interfaces well** — 아는 화면은 잘 다룬다. `known` 이 칭찬의 범위를 좁힌다. ≈ is good with (구어), performs reliably on. ↔ struggles with. [→ daily](../../daily/2026-12-29/new-expressions.md)
+- **handles known interfaces well** — 아는 화면은 잘 다룬다. `known` 이 칭찬의 범위를 좁힌다. ≈ is good with (구어), performs reliably on. ↔ struggles with. [→ daily](../../daily/2026-12-29.md)
   - 예: The new assistant handles routine questions well, but it struggles with complaints.
-- **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29/new-expressions.md)
+- **but that is a different base** — 다만 그건 다른 기반이다. 숫자를 말한 뒤 섣부른 비교를 막는다. ≈ but that's not a fair comparison (구어), which uses a different baseline (격식). [→ daily](../../daily/2026-12-29.md)
   - 예: Sales look lower than in the March report, but that is a different region.
-- **the suspicion check still applies** — 허용한 뒤에도 남는 규칙을 짚는다. 규칙이 주어면 `apply` 는 목적어 없이 쓴다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+- **the suspicion check still applies** — 허용한 뒤에도 남는 규칙을 짚는다. 규칙이 주어면 `apply` 는 목적어 없이 쓴다. [→ daily](../../daily/2026-12-30.md)
   - 예: You can work from home on Friday, but the usual deadline still applies.
-- **if you discover you need another …** — 도중에 필요를 알게 되면. `if you need` 보다 뒤늦게 안 상황을 가리킨다. [→ daily](../../daily/2026-12-30/new-expressions.md)
+- **if you discover you need another …** — 도중에 필요를 알게 되면. `if you need` 보다 뒤늦게 안 상황을 가리킨다. [→ daily](../../daily/2026-12-30.md)
   - 예: Call me if you discover you need another key for the back door.
-- **once you actually know what the change has to touch** — 어디까지 건드려야 하는지 제대로 알고 나면. `once` 는 일단 ~하고 나면. ≈ once the scope is clear (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+- **once you actually know what the change has to touch** — 어디까지 건드려야 하는지 제대로 알고 나면. `once` 는 일단 ~하고 나면. ≈ once the scope is clear (격식). [→ daily](../../daily/2026-12-30.md)
   - 예: The repair is quick once you actually know what it has to touch.
-- **the rule is only against …** — 규칙이 막는 건 ~뿐이다. `against` 만으로 금지를 나타낸다. ≈ only prohibits (격식). [→ daily](../../daily/2026-12-30/new-expressions.md)
+- **the rule is only against …** — 규칙이 막는 건 ~뿐이다. `against` 만으로 금지를 나타낸다. ≈ only prohibits (격식). [→ daily](../../daily/2026-12-30.md)
   - 예: You can bring snacks; the rule is only against hot food.
-- **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30/new-expressions.md)
+- **Look up the one you port to.** — 옮겨 갈 쪽을 찾아보라. 끝의 `to` 가 방향을 정하므로 빼면 안 된다. ↔ the one you port from. [→ daily](../../daily/2026-12-30.md)
   - 예: Two time zones are listed, so look up the one you are flying to.
-- **ask what it has done since** — 그 뒤로 무엇을 했는지 묻다. 문장 끝 `since` 는 `since then` 의 줄임이고 어순은 간접의문문. ≈ ask for an update. [→ daily](../../daily/2026-12-31/new-expressions.md)
+- **ask what it has done since** — 그 뒤로 무엇을 했는지 묻다. 문장 끝 `since` 는 `since then` 의 줄임이고 어순은 간접의문문. ≈ ask for an update. [→ daily](../../daily/2026-12-31.md)
   - 예: I last spoke to the vendor in October, so let me ask what they have done since.
-- **hand results back** — 끝낸 결과를 맡긴 쪽에 넘기다. 대명사는 가운데에 둔다(`hand it back`). ≈ return the results (문어). [→ daily](../../daily/2026-12-31/new-expressions.md)
+- **hand results back** — 끝낸 결과를 맡긴 쪽에 넘기다. 대명사는 가운데에 둔다(`hand it back`). ≈ return the results (문어). [→ daily](../../daily/2026-12-31.md)
   - 예: Finish the survey by Thursday and hand the results back to the planning team.
-- **just as often, including the slow ones** — 전과 똑같이 자주. `as before` 가 생략된 비교. ≈ as frequently as before (격식) ↔ less often. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **just as often, including the slow ones** — 전과 똑같이 자주. `as before` 가 생략된 비교. ≈ as frequently as before (격식) ↔ less often. [→ daily](../../daily/2027-01-01.md)
   - 예: We moved the weekly meeting online, but we still meet just as often.
-- **ask first if it holds anything the user didn't mention** — 말하지 않은 것이 들어 있으면 먼저 묻기. 이 `if` 는 "~이면". ≈ check with me first ↔ go ahead without asking. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **ask first if it holds anything the user didn't mention** — 말하지 않은 것이 들어 있으면 먼저 묻기. 이 `if` 는 "~이면". ≈ check with me first ↔ go ahead without asking. [→ daily](../../daily/2027-01-01.md)
   - 예: Feel free to clear out that cabinet, but ask first if it holds anything we didn't mention.
-- **poses as anything else** — 다른 무언가인 척하다. 속이려는 뜻이 있다. ≈ pretend to be (회화), masquerade as (격식) ↔ be what it claims to be. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **poses as anything else** — 다른 무언가인 척하다. 속이려는 뜻이 있다. ≈ pretend to be (회화), masquerade as (격식) ↔ be what it claims to be. [→ daily](../../daily/2027-01-01.md)
   - 예: Be careful with messages that pose as delivery notices.
-- **the disguise counts against its note** — 불리하게 작용하다, 감점 요인이 되다. ≈ work against ↔ count in one's favor. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **the disguise counts against its note** — 불리하게 작용하다, 감점 요인이 되다. ≈ work against ↔ count in one's favor. [→ daily](../../daily/2027-01-01.md)
   - 예: Arriving late to the interview will count against you.
-- **matter but come second** — 중요하지만 그다음이다. 관사 없이 `come second (to A)`. ≈ take a back seat ↔ come first. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **matter but come second** — 중요하지만 그다음이다. 관사 없이 `come second (to A)`. ≈ take a back seat ↔ come first. [→ daily](../../daily/2027-01-01.md)
   - 예: For this report, design matters but comes second to accuracy.
-- **the named .vue file is innocent** — 지목된 것은 죄가 없다. 오류 원인을 용의자에 빗댄 말. ≈ is not to blame ↔ is the culprit. [→ daily](../../daily/2027-01-01/new-expressions.md)
+- **the named .vue file is innocent** — 지목된 것은 죄가 없다. 오류 원인을 용의자에 빗댄 말. ≈ is not to blame ↔ is the culprit. [→ daily](../../daily/2027-01-01.md)
   - 예: I checked the printer settings, and the printer is innocent; the file itself is broken.

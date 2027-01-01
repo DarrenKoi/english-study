@@ -4,7 +4,7 @@ import subprocess
 from datetime import date, timedelta
 from pathlib import Path
 
-from pipeline import config, review
+from pipeline import config, notes, review
 
 def _git_commit_push(root: Path, msg: str) -> None:
     subprocess.run(["git", "-C", str(root), "add", "-A"], check=False)
@@ -12,26 +12,24 @@ def _git_commit_push(root: Path, msg: str) -> None:
     subprocess.run(["git", "-C", str(root), "push"], check=False)
 
 def prune_old_daily(root: Path, today: str, retention_days: int = 20) -> list[str]:
-    """`daily/<YYYY-MM-DD>/` 중 today 보다 retention_days 넘게 오래된 폴더를 지운다.
+    """`daily/<YYYY-MM-DD>.md` 중 today 보다 retention_days 넘게 오래된 파일을 지운다.
 
-    경계(정확히 retention_days 전)는 보존하고, 날짜로 못 읽는 폴더는 건드리지 않는다.
-    지운 폴더 이름(날짜)을 정렬해 돌려준다.
+    경계(정확히 retention_days 전)는 보존하고, 이름이 날짜가 아닌 파일은 건드리지 않는다.
+    지운 날짜를 정렬해 돌려준다.
     """
     daily = Path(root) / "daily"
     if not daily.is_dir():
         return []
     cutoff = date.fromisoformat(today) - timedelta(days=retention_days)
     removed: list[str] = []
-    for child in sorted(daily.iterdir()):
-        if not child.is_dir():
-            continue
+    for f in sorted(daily.glob("*.md")):
         try:
-            folder_date = date.fromisoformat(child.name)
+            file_date = date.fromisoformat(f.stem)
         except ValueError:
             continue
-        if folder_date < cutoff:
-            shutil.rmtree(child)
-            removed.append(child.name)
+        if file_date < cutoff:
+            f.unlink()
+            removed.append(f.stem)
     return removed
 
 def finalize(root: Path | None = None, today: str | None = None) -> dict:
@@ -71,7 +69,10 @@ def finalize(root: Path | None = None, today: str | None = None) -> dict:
             n += 1
         shutil.move(str(src), str(dest))
 
-    # 오래된 daily 폴더 정리 (다시 안 볼 자료). config 없으면 기본 20일.
+    # 오늘 파일의 새 표현을 notes/ 에 누적한다.
+    recorded = notes.record(root, today)
+
+    # 오래된 daily 파일 정리 (다시 안 볼 자료). config 없으면 기본 20일.
     try:
         cfg = config.load_config(root / "config" / "sources.json")
         retention = int(cfg.get("daily_retention_days", 20))
@@ -82,7 +83,7 @@ def finalize(root: Path | None = None, today: str | None = None) -> dict:
     pruned_index = review.prune_dead_index_links(root)
 
     _git_commit_push(root, f"study: nightly digest {today}")
-    return {"committed": True, "today": today, "pruned": pruned,
+    return {"committed": True, "today": today, "recorded": recorded, "pruned": pruned,
             "pruned_index": pruned_index}
 
 if __name__ == "__main__":

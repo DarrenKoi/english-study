@@ -235,8 +235,8 @@ def test_empty_day_review_pass_when_no_backlog(tmp_path, monkeypatch):
     _no_transcripts(monkeypatch)
     _no_git(monkeypatch)
     _index(root,
-           "- [backstop](daily/2026-06-17/new-expressions.md) — 2026-06-17\n"
-           "- [blast radius](daily/2026-06-20/new-expressions.md) — 2026-06-20\n")
+           "- [backstop](daily/2026-06-17.md) — 2026-06-17\n"
+           "- [blast radius](daily/2026-06-20.md) — 2026-06-20\n")
 
     result = collect.collect(root=root)
     assert result["mode"] == "review"
@@ -263,8 +263,8 @@ def test_review_pass_skips_already_reviewed(tmp_path, monkeypatch):
     _no_transcripts(monkeypatch)
     _no_git(monkeypatch)
     _index(root,
-           "- [backstop](daily/2026-06-17/new-expressions.md) — 2026-06-17\n"
-           "- [blast radius](daily/2026-06-20/new-expressions.md) — 2026-06-20\n")
+           "- [backstop](daily/2026-06-17.md) — 2026-06-17\n"
+           "- [blast radius](daily/2026-06-20.md) — 2026-06-20\n")
     (root / "state").mkdir(parents=True, exist_ok=True)
     (root / "state" / "reviewed.json").write_text(
         json.dumps({"backstop": "2026-06-19"}), encoding="utf-8")

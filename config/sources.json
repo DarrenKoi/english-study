@@ -1,7 +1,7 @@
 {
   "base_path": "~/Codes",
   "transcripts_dir": "~/.claude/projects",
-  "char_budget": 200000,
+  "char_budget": 100000,
   "digest_min": 5,
   "digest_max": 7,
   "doc_dirs": ["doc", "docs", "shared_docs"],

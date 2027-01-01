@@ -41,6 +41,9 @@ def new_messages(transcripts_dir: Path, offsets: dict) -> tuple[list[dict], dict
                 obj = json.loads(line)
             except json.JSONDecodeError:
                 continue
+            # 실제 대화만. api-request-blob 은 시스템 프롬프트 사본이라 배치를 잡음으로 채운다.
+            if obj.get("type") not in ("user", "assistant") or obj.get("isMeta"):
+                continue
             text = _extract_text(obj)
             if text.strip():
                 role = (obj.get("message") or {}).get("role", obj.get("type", "?"))

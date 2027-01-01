@@ -2,7 +2,7 @@ import json
 import re
 from pathlib import Path
 
-# notes/index.md 한 줄: "- [표현](daily/.../new-expressions.md) — YYYY-MM-DD"
+# notes/index.md 한 줄: "- [표현](daily/YYYY-MM-DD.md) — YYYY-MM-DD"
 # 표현 안에는 ']' 가 없으므로 마지막 ']' 까지를 표현으로, 그 뒤 (...) 를 링크로 본다.
 _LINE = re.compile(r"^- \[(?P<expr>.+)\]\((?P<link>[^)]+)\)\s*—\s*(?P<date>\d{4}-\d{2}-\d{2})\s*$")
 
@@ -48,7 +48,7 @@ def mark_reviewed(root: Path, exprs: list[str], today: str) -> None:
 
 
 def prune_dead_index_links(root: Path) -> list[str]:
-    """notes/index.md 에서 링크 대상이 사라졌고(=daily 폴더가 prune됨) **이미 복습한**
+    """notes/index.md 에서 링크 대상이 사라졌고(=daily 파일이 prune됨) **이미 복습한**
     표현의 줄을 지운다. 미복습 표현은 죽은 링크여도 보존한다 — index 가 복습 큐라,
     지우면 그 표현이 복습 대상에서 영영 빠지기 때문(맥락은 notes/by-register 에서 옴).
     비-인덱스 줄(헤더 등)은 그대로 둔다. 지운 줄의 표현명을 반환한다.

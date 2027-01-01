@@ -1,9 +1,16 @@
+# OS·에디터
+.DS_Store
+
+# Python
 __pycache__/
 .pytest_cache/
 .venv/
-state/batch-*.md
-state/consumed-*.json
-state/run.log
-state/launchd.out.log
-state/launchd.err.log
+
+# 이 Mac 의 실행 상태·로그 (진행 오프셋, 배치, 토큰 기록)
+state/
+
+# 에이전트 작업 흔적
 _workspace/
+.remember/
+.superpowers/
+.claude/settings.local.json

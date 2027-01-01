@@ -15,6 +15,8 @@ def test_run_skips_llm_when_no_items(tmp_path, monkeypatch):
 
 def test_run_invokes_llm_and_logs_tokens(tmp_path, monkeypatch):
     (tmp_path / "state").mkdir()
+    (tmp_path / "daily").mkdir()
+    (tmp_path / "daily" / "2026-06-14.md").write_text("x", encoding="utf-8")
     monkeypatch.setattr(runmod, "collect",
                         lambda root, today=None: {"item_count": 2, "deferred": 1,
                                                   "batch_path": str(tmp_path / "b.md"),
@@ -78,3 +80,30 @@ def test_run_uses_review_prompt_for_review_mode(tmp_path, monkeypatch):
     runmod.run(root=tmp_path)
     assert "REVIEW-PROMPT" in seen["prompt"]
     assert "PROCESS-PROMPT" not in seen["prompt"]
+
+
+def test_run_skips_finalize_when_daily_file_missing(tmp_path, monkeypatch):
+    # LLM 이 응답은 했지만 파일을 안 썼다면 spool·오프셋을 소비하지 않는다.
+    monkeypatch.setattr(runmod, "collect",
+                        lambda root, today=None: {"item_count": 1, "deferred": 0,
+                                                  "batch_path": "b", "today": "2026-06-14"})
+    monkeypatch.setattr(runmod, "_invoke_claude", lambda prompt, root: "{}")
+    called = []
+    monkeypatch.setattr(runmod, "finalize", lambda root, today=None: called.append(1))
+    assert runmod.run(root=tmp_path)["status"] == "no_output"
+    assert called == []
+
+
+def test_invoke_claude_restricts_available_tools(tmp_path, monkeypatch):
+    # --allowedTools 만으로는 auto 모드에서 Bash 가 열린다. --tools 와 MCP 차단이 실제 방어선.
+    seen = {}
+
+    def fake_run(cmd, **kw):
+        seen["cmd"] = cmd
+        return runmod.subprocess.CompletedProcess(cmd, 0, stdout="{}", stderr="")
+
+    monkeypatch.setattr(runmod.subprocess, "run", fake_run)
+    runmod._invoke_claude("p", tmp_path)
+    cmd = seen["cmd"]
+    assert cmd[cmd.index("--tools") + 1] == "Read,Edit,Write,Glob,Grep"
+    assert "--strict-mcp-config" in cmd

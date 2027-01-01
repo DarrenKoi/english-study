@@ -54,15 +54,14 @@ def _seed(root: Path) -> None:
         "- **beta** — 베타 설명.\n  - 예: This is a beta example sentence.\n", encoding="utf-8")
     (notes / "index.md").write_text("\n".join([
         "# 표현 인덱스", "",
-        "- [alpha](daily/2026-04-01/new-expressions.md) — 2026-04-01",   # reviewed + dead → 제거
-        "- [beta](daily/2026-04-02/new-expressions.md) — 2026-04-02",    # unreviewed + dead → 보존
-        "- [gamma](daily/2026-06-20/new-expressions.md) — 2026-06-20",   # reviewed + live → 보존
+        "- [alpha](daily/2026-04-01.md) — 2026-04-01",   # reviewed + dead → 제거
+        "- [beta](daily/2026-04-02.md) — 2026-04-02",    # unreviewed + dead → 보존
+        "- [gamma](daily/2026-06-20.md) — 2026-06-20",   # reviewed + live → 보존
     ]) + "\n", encoding="utf-8")
 
-    (root / "daily" / "2026-05-01").mkdir(parents=True)      # 오래된 폴더 → prune 대상
-    (root / "daily" / "2026-05-01" / "digest.md").write_text("old", encoding="utf-8")
-    (root / "daily" / "2026-06-20").mkdir(parents=True)      # 최근 → 보존 + gamma 의 live 타깃
-    (root / "daily" / "2026-06-20" / "new-expressions.md").write_text("g", encoding="utf-8")
+    (root / "daily").mkdir()
+    (root / "daily" / "2026-05-01.md").write_text("old", encoding="utf-8")   # 오래됨 → prune 대상
+    (root / "daily" / "2026-06-20.md").write_text("g", encoding="utf-8")     # 최근 → 보존 + gamma 의 live 타깃
 
     (root / "state").mkdir()
     config.save_state({"transcripts": {}, "docs_seen": {}, "last_run": None},
@@ -80,9 +79,9 @@ def test_e2e_full_pipeline_normal_mode(tmp_path, monkeypatch):
 
     def fake_claude(prompt, _root):
         captured["prompt"] = prompt
-        day = Path(_root) / "daily" / TODAY
-        day.mkdir(parents=True, exist_ok=True)
-        (day / "digest.md").write_text("# e2e digest\n", encoding="utf-8")
+        (Path(_root) / "daily" / f"{TODAY}.md").write_text(
+            '# e2e\n\n## 표현\n### "delta"\n- 레지스터: technical\n'
+            '- 한국어: 델타\n- 예문: This is a delta.\n', encoding="utf-8")
         return json.dumps({"usage": {"input_tokens": 10, "output_tokens": 20,
                                      "cache_read_input_tokens": 0}, "total_cost_usd": 0.01})
 
@@ -99,8 +98,8 @@ def test_e2e_full_pipeline_normal_mode(tmp_path, monkeypatch):
     assert result["status"] == "done"
     assert (root / "state" / f"batch-{TODAY}.md").exists()
     assert (root / "state" / "token-log.jsonl").exists()
-    assert (root / "daily" / TODAY / "digest.md").exists()      # LLM(스텁)이 산출물 작성
-    assert "표현 추출" in captured["prompt"]                     # normal 모드 = process.md 지침
+    assert (root / "daily" / f"{TODAY}.md").exists()            # LLM(스텁)이 산출물 작성
+    assert "영어 학습 튜터" in captured["prompt"]                # normal 모드 = process.md 지침
     assert "복습 가공 지침" not in captured["prompt"]            # review.md 가 아님
 
     # finalize: 상태 전진
@@ -113,15 +112,20 @@ def test_e2e_full_pipeline_normal_mode(tmp_path, monkeypatch):
     assert not (root / "spool" / "q1.txt").exists()
 
     # finalize: 오래된 daily prune
-    assert not (root / "daily" / "2026-05-01").exists()
-    assert (root / "daily" / "2026-06-20").exists()
+    assert not (root / "daily" / "2026-05-01.md").exists()
+    assert (root / "daily" / "2026-06-20.md").exists()
 
     # finalize: notes/index 죽은 링크 청소 (복습 끝난 것만; 미복습은 보존)
+    notes_dir = root / "notes" / "by-register"
     idx = (root / "notes" / "index.md").read_text(encoding="utf-8")
     assert "alpha" not in idx          # reviewed + dead → 제거
     assert "beta" in idx               # unreviewed + dead → 보존(복습 큐 유지)
     assert "gamma" in idx              # reviewed + live → 보존
     assert "# 표현 인덱스" in idx       # 비-인덱스 줄 보존
+
+    # finalize: 오늘 파일의 표현을 notes 에 누적
+    assert f"- [delta](daily/{TODAY}.md) — {TODAY}" in idx
+    assert "- **delta** — 델타." in (notes_dir / "technical.md").read_text(encoding="utf-8")
 
     # commit&push 1회 (push 자체는 스텁)
     assert len(git_calls) == 1
