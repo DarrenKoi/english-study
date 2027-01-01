@@ -90,6 +90,18 @@ def test_prune_old_daily_removes_files_past_retention(tmp_path):
     assert (daily / "README.md").exists()                    # 비-날짜 파일 보존
 
 
+def test_prune_old_state_removes_only_old_dated_files(tmp_path):
+    state = tmp_path / "state"
+    state.mkdir()
+    old = ["batch-2026-06-06.md", "consumed-2026-06-06.json"]
+    keep = ["batch-2026-06-07.md", "consumed-2026-06-21.json",     # 정확히 14일 → 보존
+            "progress.json", "reviewed.json", "token-log.jsonl", "run.log"]
+    for name in old + keep:
+        (state / name).write_text("x", encoding="utf-8")
+    finalize.prune_old_state(tmp_path, today="2026-06-21", retention_days=14)
+    assert sorted(p.name for p in state.iterdir()) == sorted(keep)
+
+
 def test_prune_old_daily_noop_when_dir_missing(tmp_path):
     assert finalize.prune_old_daily(tmp_path, today="2026-06-21", retention_days=20) == []
 

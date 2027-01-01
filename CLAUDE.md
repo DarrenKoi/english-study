@@ -21,7 +21,8 @@
 3. `finalize` — 그 파일의 `## 표현` 섹션을 파싱해 `notes/by-register/`·`notes/index.md` 에 누적하고
    (`notes.py`; 제목·필드 형식을 바꾸면 파서도 함께 고칠 것), 소비한 만큼만 `state/progress.json` 을
    전진시키고, 처리한 spool 노트를 `spool/done/<날짜>-<이름>` 으로 아카이브하고, `daily/` 에서
-   `daily_retention_days`(기본 14일) 넘게 오래된 파일을 지운다. 그로 인해 죽은 `notes/index.md` 링크 중 **복습 끝난** 항목만
+   `daily_retention_days`(기본 14일) 넘게 오래된 파일을 지운다
+   (`state/` 의 `batch-*`·`consumed-*` 도 같은 기간). 그로 인해 죽은 `notes/index.md` 링크 중 **복습 끝난** 항목만
    정리하고(미복습 표현은 복습 큐로 보존), commit & push.
 
 ## 직접 쓰는 법

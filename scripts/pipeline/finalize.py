@@ -11,26 +11,33 @@ def _git_commit_push(root: Path, msg: str) -> None:
     subprocess.run(["git", "-C", str(root), "commit", "-m", msg], check=False)
     subprocess.run(["git", "-C", str(root), "push"], check=False)
 
-def prune_old_daily(root: Path, today: str, retention_days: int = 14) -> list[str]:
-    """`daily/<YYYY-MM-DD>.md` 중 today 보다 retention_days 넘게 오래된 파일을 지운다.
+def _prune_dated(files, today: str, retention_days: int) -> list[str]:
+    """이름이 `[batch-|consumed-]YYYY-MM-DD` 인 파일 중 today 보다 retention_days 넘게 오래된 것을 지운다.
 
     경계(정확히 retention_days 전)는 보존하고, 이름이 날짜가 아닌 파일은 건드리지 않는다.
-    지운 날짜를 정렬해 돌려준다.
+    지운 파일의 stem 을 정렬해 돌려준다.
     """
-    daily = Path(root) / "daily"
-    if not daily.is_dir():
-        return []
     cutoff = date.fromisoformat(today) - timedelta(days=retention_days)
     removed: list[str] = []
-    for f in sorted(daily.glob("*.md")):
+    for f in sorted(files):
         try:
-            file_date = date.fromisoformat(f.stem)
+            file_date = date.fromisoformat(f.stem.removeprefix("batch-").removeprefix("consumed-"))
         except ValueError:
             continue
         if file_date < cutoff:
             f.unlink()
             removed.append(f.stem)
     return removed
+
+def prune_old_daily(root: Path, today: str, retention_days: int = 14) -> list[str]:
+    """오래된 `daily/<날짜>.md` 를 지운다."""
+    return _prune_dated((Path(root) / "daily").glob("*.md"), today, retention_days)
+
+def prune_old_state(root: Path, today: str, retention_days: int = 14) -> list[str]:
+    """오래된 `state/` 의 일별 임시 파일(배치·매니페스트)만 지운다. progress.json 등은 그대로 둔다."""
+    state = Path(root) / "state"
+    return _prune_dated([*state.glob("batch-*.md"), *state.glob("consumed-*.json")],
+                        today, retention_days)
 
 def finalize(root: Path | None = None, today: str | None = None) -> dict:
     root = Path(root) if root else config.root()
@@ -79,6 +86,7 @@ def finalize(root: Path | None = None, today: str | None = None) -> dict:
     except FileNotFoundError:
         retention = 14
     pruned = prune_old_daily(root, today, retention)
+    prune_old_state(root, today, retention)
     # prune 로 죽은 notes/index.md 링크 중 복습 끝난 것 정리(미복습은 복습 큐로 보존).
     pruned_index = review.prune_dead_index_links(root)
 
