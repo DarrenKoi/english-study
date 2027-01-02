@@ -1790,3 +1790,7 @@
   - 예: I'll extract the code straight from the edited documents and run it against fakes.
 - **without touching** — ~은 건드리지 않고. ≈ without affecting (결과에 영향이 없음을 강조, 격식), leaving X as is (그대로 둔 채) [→ daily](../../daily/2027-01-02.md)
   - 예: The deletions have their own commit, so you can undo them without touching the RAG work.
+- **from now on** — 앞으로는, 이제부터. ≈ going forward (회의·공지에서 즐겨 씀), from here on out (구어), henceforth (법률·공문) ↔ until now (지금까지는) [→ daily](../../daily/2027-01-03.md)
+  - 예: From now on, split slow commands into independent parts and run them concurrently.
+- **recap** — (지난 일을) 간추려 다시 말하다, 그 요약. ≈ sum up (결론을 묶는 쪽), summarize (격식, 처음 요약할 때도 씀), go over again (회화) [→ daily](../../daily/2027-01-03.md)
+  - 예: Resume directly and do not recap what was happening.

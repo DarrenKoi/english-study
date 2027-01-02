@@ -3104,3 +3104,7 @@
   - 예: I'll extract the code straight from the edited documents and run it against fakes.
 - **without touching** — ~은 건드리지 않고. ≈ without affecting (결과에 영향이 없음을 강조, 격식), leaving X as is (그대로 둔 채) [→ daily](../../daily/2027-01-02.md)
   - 예: The deletions have their own commit, so you can undo them without touching the RAG work.
+- **if desired** — 원하면, 필요하면. ≈ if you like (회화), optionally (동사 앞에 두는 부사), as needed (필요에 따라) [→ daily](../../daily/2027-01-03.md)
+  - 예: Apply the long-line guard if desired.
+- **a second pass** — 두 번째 검토, 한 번 더 훑기. ≈ another look (회화), a re-review (리뷰 도구 용어), a follow-up review (격식) ↔ a first pass (초벌 검토) [→ daily](../../daily/2027-01-03.md)
+  - 예: Fix the valid findings, then ask Codex for a second pass.

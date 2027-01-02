@@ -3736,3 +3736,13 @@
   - 예: The search-and-retry graph was written out in four docs.
 - **read through** — 처음부터 끝까지 읽어 보다. ≈ go over (검토하다, 회화), look through (훑어보다, 더 가벼움), review (격식) ↔ skim (대충 훑다) [→ daily](../../daily/2027-01-02.md)
   - 예: Before publishing I'll read through the docs I haven't opened yet.
+- **in line with** — ~에 맞춰, ~에 따라. ≈ in accordance with (규정·계약 문서, 더 딱딱함), as requested (짧은 메일), per (메모체) ↔ contrary to (~에 반해) [→ daily](../../daily/2027-01-03.md)
+  - 예: In line with the user's latest request, I'll read the review first and then fix the valid findings.
+- **from now on** — 앞으로는, 이제부터. ≈ going forward (회의·공지에서 즐겨 씀), from here on out (구어), henceforth (법률·공문) ↔ until now (지금까지는) [→ daily](../../daily/2027-01-03.md)
+  - 예: From now on, split slow commands into independent parts and run them concurrently.
+- **if desired** — 원하면, 필요하면. ≈ if you like (회화), optionally (동사 앞에 두는 부사), as needed (필요에 따라) [→ daily](../../daily/2027-01-03.md)
+  - 예: Apply the long-line guard if desired.
+- **recap** — (지난 일을) 간추려 다시 말하다, 그 요약. ≈ sum up (결론을 묶는 쪽), summarize (격식, 처음 요약할 때도 씀), go over again (회화) [→ daily](../../daily/2027-01-03.md)
+  - 예: Resume directly and do not recap what was happening.
+- **a second pass** — 두 번째 검토, 한 번 더 훑기. ≈ another look (회화), a re-review (리뷰 도구 용어), a follow-up review (격식) ↔ a first pass (초벌 검토) [→ daily](../../daily/2027-01-03.md)
+  - 예: Fix the valid findings, then ask Codex for a second pass.

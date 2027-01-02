@@ -336,6 +336,7 @@
 - [as decisions crystallise](daily/2026-06-17.md) — 2026-06-17
 - [a second opinion](daily/2026-06-28.md) — 2026-06-28
 - [a second-opinion review](daily/2026-07-19.md) — 2026-07-19
+- [a second pass](daily/2027-01-03.md) — 2027-01-03
 - [a selling point](daily/2026-10-15.md) — 2026-10-15
 - [a separate refactor, not this diff](daily/2026-10-03.md) — 2026-10-03
 - [as fast as the network and the GPU allow](daily/2026-12-16.md) — 2026-12-16
@@ -1096,6 +1097,7 @@
 - [from a (memory) standpoint](daily/2026-06-19.md) — 2026-06-19
 - [from helpful to actively dangerous](daily/2026-08-13.md) — 2026-08-13
 - [from here on](daily/2026-12-13.md) — 2026-12-13
+- [from now on](daily/2027-01-03.md) — 2027-01-03
 - [from start to finish](daily/2026-12-07.md) — 2026-12-07
 - [from their respective vantage points](daily/2026-07-15.md) — 2026-07-15
 - [from your boss's point of view](daily/2026-10-20.md) — 2026-10-20
@@ -1279,6 +1281,7 @@
 - [If any film pinches off at the top, a void will form](daily/2026-12-26.md) — 2026-12-26
 - [If any one of them is false, ...](daily/2026-09-05.md) — 2026-09-05
 - [If a wait times out, inspect … before deciding what to do.](daily/2026-11-12.md) — 2026-11-12
+- [if desired](daily/2027-01-03.md) — 2027-01-03
 - [if it is at all unfamiliar](daily/2026-11-05.md) — 2026-11-05
 - [if it misbehaves](daily/2026-09-22.md) — 2026-09-22
 - [if it reads oddly](daily/2026-10-14.md) — 2026-10-14
@@ -1347,6 +1350,7 @@
 - [in-flight](daily/2026-07-18.md) — 2026-07-18
 - [ingest (X) and turn it into (Y)](daily/2026-06-28.md) — 2026-06-28
 - [inherited, not introduced](daily/2026-08-17.md) — 2026-08-17
+- [in line with](daily/2027-01-03.md) — 2027-01-03
 - [in lockstep with](daily/2026-06-24.md) — 2026-06-24
 - [in neither X nor Y](daily/2026-10-17.md) — 2026-10-17
 - [in one shot](daily/2026-10-05.md) — 2026-10-05
@@ -2226,6 +2230,7 @@
 - [reality overtook the plan](daily/2026-07-19.md) — 2026-07-19
 - [Reasonable, but invented.](daily/2026-08-26.md) — 2026-08-26
 - [reasoned from the spec, not observed](daily/2026-08-05.md) — 2026-08-05
+- [recap](daily/2027-01-03.md) — 2027-01-03
 - [recommend, don't just offer](daily/2026-09-08.md) — 2026-09-08
 - [reconcile (the three)](daily/2026-10-26.md) — 2026-10-26
 - [record-and-replay](daily/2026-11-29.md) — 2026-11-29
